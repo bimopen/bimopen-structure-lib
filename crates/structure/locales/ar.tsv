@@ -1,0 +1,1034 @@
+Acciaio	فولاذ
+Acciaio per armature	فولاذ التسليح
+Altezza [mm]	الارتفاع [مم]
+Altezza richiesta/presente [-]	الارتفاع المطلوب/الموجود [-]
+Amplificazione [-]	التضخيم [-]
+Amplificazione del sisma [-]	تضخيم الزلزال [-]
+Angolo [°]	الزاوية [°]
+Angolo asola [°]	زاوية الشق [°]
+Aperture saldate	فتحات اللحام
+Aperture saldate: {count}	فتحات اللحام: {count}
+Architrave rinforzato: momento della muratura sospesa/capacità	عتبة مقواة: عزم البناء المعلق/السعة
+Architrave rinforzato: trazione dei carichi sovrastanti con il momento/capacità	عتبة مقواة: شد الأحمال العلوية مع العزم/السعة
+Area aperture saldate: {value} mm²	مساحة فتحات اللحام: {value} mm²
+Area di gola: {value} mm²	مساحة الحلق: {value} mm²
+Area di taglio Anv: {value} mm²	مساحة القص Anv: {value} mm²
+Area di taglio delle nervature: {value} mm²	مساحة قص الأضلاع: {value} mm²
+Area efficace [m²]	المساحة الفعالة [m²]
+Area efficace fondazione	المساحة الفعالة للأساس
+Area netta: {value} mm²	المساحة الصافية: {value} mm²
+Area resistente/lorda [-]	المساحة المقاومة/الإجمالية [-]
+Area tesa Ant: {value} mm²	مساحة الشد Ant: {value} mm²
+Armatura longitudinale [m²]	التسليح الطولي [m²]
+Asola	لحام شق
+Asta governante: {name}	العنصر الحاكم: {name}
+Asta per compressione: {name}	العنصر الحاكم للضغط: {name}
+Asta {index}: altezza geometrica non valida per theta	العنصر {index}: الارتفاع الهندسي غير صالح لثيتا
+Asta {index}: estremi duplicati dell'asta {previous}	العضو {index}: أطراف مكررة للعضو {previous}
+Asta {index}: fondazione elastica non valida	العضو {index}: أساس مرن غير صالح
+Asta {index}: lunghezza nulla	العضو {index}: طول صفري
+Asta {index}: pre-deformazione su elemento non biella	العضو {index}: تشوه مسبق على عنصر ليس عضو شد
+Asta {index}: riferimenti non validi	العضو {index}: مراجع غير صالحة
+Asta {index}: spostamenti o sollecitazioni non validi per theta	العنصر {index}: الإزاحات أو القوى غير صالحة لثيتا
+Asta {index}: taglio orizzontale nullo, theta non definito	العنصر {index}: القص الأفقي صفر، ثيتا غير محددة
+Asta {member}: condizioni di estremità non supportate dal controllo di Eulero	العضو {member}: شروط النهاية غير مدعومة في فحص أويلر
+Asta {member}: lunghezza nulla	العضو {member}: الطول صفر
+Asta {member}: {error}	العضو {member}: {error}
+Asta {name}: ancoraggio alla base non disegnato, manca la fondazione sotto il nodo	العنصر {name}: لم يُرسم التثبيت عند القاعدة، لا يوجد أساس تحت العقدة
+Asta {name}: dati del calcestruzzo o dell'acciaio mancanti, ferri non generati	العنصر {name}: بيانات الخرسانة أو الفولاذ ناقصة، لم تُولَّد القضبان
+Asta {name}: ferri piegati a taglio non disegnati, la loro posizione non è nei dati	العنصر {name}: لم تُرسم قضبان القص المثنية، موضعها غير موجود في البيانات
+Asta {name}: sezione non rettangolare o non valida, ferri non generati	العنصر {name}: المقطع غير مستطيل أو غير صالح، لم تُولَّد القضبان
+Aste	أعضاء
+Avviso	تحذير
+Azioni combinate legno	تأثيرات مجتمعة للخشب
+Azioni nel piano muratura	الأفعال في مستوى البناء بالطوب
+Base del pilastro: N–M con Mc,Rd della sommità	قاعدة العمود: N–M بقيمة Mc,Rd للقمة
+Biella	عضو شبكي
+Diametro del vuoto [mm]	قطر الفراغ [mm]
+Blocco	كتلة
+Bottone	لحام سدادة
+Bullone {bolt}: fascia di rispetto interferente con la nervatura {rib}	المسمار {bolt}: منطقة الأمان تتداخل مع العصيبة {rib}
+Bullone {index}: distanza dal bordo oltre il massimo	المسمار {index}: المسافة إلى الحافة أكبر من الحد الأقصى
+Bullone {index}: fascia di rispetto oltre il bordo della piastra	المسمار {index}: منطقة الأمان تتجاوز حافة اللوح
+Bullone {index}: interasse insufficiente rispetto al foro precedente	المسمار {index}: التباعد عن الثقب السابق غير كافٍ
+Bullone {index}: interasse oltre il massimo	المسمار {index}: التباعد أكبر من الحد الأقصى
+Bullone {index}: posizione fuori dalla piastra	المسمار {index}: الموضع خارج اللوح
+C30/37 — valori dimostrativi	C30/37 — قيم توضيحية
+Calcestruzzo	الخرسانة
+Capacità [N·m]	السعة [N·m]
+Capacità [Pa]	السعة [Pa]
+Capacità assiale [N]	السعة المحورية [N]
+Capacità assiale palo	القدرة المحورية للوتد
+Capacità dei piatti di rinforzo [N]	سعة ألواح التقوية [N]
+Capacità per instabilità [N]	سعة الانبعاج [N]
+Capacità plastica [N]	السعة اللدنة [N]
+Capacità richiesta [N]	السعة المطلوبة [N]
+Capacità richiesta [N·m]	السعة المطلوبة [N·m]
+Capriata 1	جمالون 1
+Carico concentrato muratura	حمل مركز على البناء بالطوب
+Carico concentrato sull'elemento {element}: la posizione deve stare tra inizio e fine	حمل مركّز على العنصر {element}: يجب أن يقع الموضع بين البداية والنهاية
+Carico concentrato: l'elemento {element} non ha aste nel modello di calcolo	حمل مركّز: العنصر {element} ليس له قضبان في نموذج الحساب
+Carico concentrato: la condizione di carico {case} non esiste	حمل مركّز: حالة التحميل {case} غير موجودة
+Carico distribuito {index}: riferimento o valore non valido	الحمل الموزع {index}: مرجع أو قيمة غير صالحة
+Carico nodale {index}: riferimento o valore non valido	الحمل العقدي {index}: مرجع أو قيمة غير صالحة
+Carico sul bordo shell {index}: riferimento o valore non valido	حمل حافة العنصر {index}: مرجع أو قيمة غير صالحة
+Carico superficiale {index}: riferimento o valore non valido	الحمل السطحي {index}: مرجع أو قيمة غير صالحة
+Carico termico shell {index}: riferimento o valore non valido	الحمل الحراري للعنصر {index}: مرجع أو قيمة غير صالحة
+Carico termico {index}: riferimento o valore non valido	الحمل الحراري {index}: مرجع أو قيمة غير صالحة
+Caso {n}	الحالة {n}
+Cedimento differenziale	الهبوط التفاضلي
+Cedimento fondazione	هبوط الأساس
+Cedimento {index}: grado di libertà non vincolato	الهبوط {index}: درجة حرية غير مقيدة
+Cedimento {index}: riferimento o valore non valido	الهبوط {index}: مرجع أو قيمة غير صالحة
+Cerniere dell'asta {member}: camicia in acciaio non contata nelle rotazioni: {reason}	مفاصل العنصر {member}: لم يُحتسب القميص الفولاذي في الدورانات: {reason}
+Circolare	دائري
+Classe del bullone non riconosciuta: {class}	فئة البرغي غير معروفة: {class}
+Classe della sezione [-]	فئة المقطع [-]
+Classe massima [-]	الفئة القصوى [-]
+Coefficiente [-]	معامل [-]
+Collegamenti bullonati: area resistente della diagonale	الوصلات بالبراغي: المساحة المقاومة للقطر
+Collegamenti colonna-fondazione in acciaio	وصلات العمود الفولاذي بالأساس
+Collegamenti dei link in acciaio	وصلات الوصلات
+Collegamenti del link: momento	وصلات الوصلة: العزم
+Collegamenti del link: sforzo normale	وصلات الوصلة: القوة المحورية
+Collegamenti del link: taglio	وصلات الوصلة: القص
+Collegamenti delle diagonali	وصلات الأقطار
+Collegamenti trave-colonna in acciaio	وصلات الكمرة والعمود الفولاذية
+Collegamenti trave-colonna: cerniera della trave/capacità a flessione	وصلات الكمرة والعمود: مفصل الكمرة/سعة الانحناء
+Collegamenti trave-colonna: cerniera della trave/capacità a taglio	وصلات الكمرة والعمود: مفصل الكمرة/سعة القص
+Collegamenti: plasticizzazione della diagonale/capacità	الوصلات: تلدن القطر/السعة
+Collegamento colonna-fondazione: cerniera della colonna/capacità	وصلة العمود بالأساس: مفصل العمود/السعة
+Colonna 1	القطاع 1
+Colonne dei telai in acciaio	أعمدة الإطارات الفولاذية
+Combinazione {index}: vuota o con riferimenti non validi	المجموعة {index}: فارغة أو مراجع غير صالحة
+Combinazione {n}	التركيبة {n}
+Completo ripristino: taglio lordo	الاختراق الكامل: القص الإجمالي
+Completo ripristino: taglio netto	الاختراق الكامل: القص الصافي
+Completo ripristino: trazione lorda	الاختراق الكامل: الشد الإجمالي
+Completo ripristino: trazione netta	الاختراق الكامل: الشد الصافي
+Compressione nodo	ضغط العقدة
+Compressione sismica c.a.	ضغط زلزالي خرسانة مسلحة
+Compressione sismica: domanda/capacità	الضغط الزلزالي: الطلب/السعة
+Compressione totale: {value} kN	إجمالي الضغط: {value} kN
+Condizione di carico non valida: {case}	حالة حمل غير صالحة: {case}
+Condizione: {name}	الحالة: {name}
+Confinamento al posto della duttilità c.a.	التطويق بدل المطيلية للخرسانة المسلحة
+Confinamento parete	تقييد الجدار
+Confinamento: richiesta/capacità	التقييد: الطلب/السعة
+Controventi eccentrici: sforzo normale quando i link si plasticizzano	التكتيف اللامركزي: القوة المحورية عند تلدن الوصلات
+Controvento	تدعيم
+Copriferro minimo [m]	الغطاء الأدنى [m]
+Cordolo di sommità con FRCM: flessione fuori piano	الحزام العلوي مع FRCM: الانحناء خارج المستوى
+Cordolo di sommità con FRCM: sovrapposizione agli incroci	الحزام العلوي مع FRCM: التراكب عند التقاطعات
+Cordolo di sommità con FRCM: taglio fuori piano	الحزام العلوي مع FRCM: القص خارج المستوى
+Cordolo di sommità con FRCM: trazione	الحزام العلوي مع FRCM: الشد
+Corona circolare	حلقة دائرية
+Curvatura parete	انحناء الجدار
+Curvatura: domanda/capacità	الانحناء: الطلب/السعة
+Dati dell'armatura a taglio-punzonamento non validi	بيانات تسليح القص والثقب غير صالحة
+Dati dell'armatura di base non validi	بيانات التسليح الأساسي غير صالحة
+Dati dell'armatura parete non validi	بيانات تسليح الجدار غير صالحة
+Dati dell'irrigiditore longitudinale non validi	بيانات المقوى الطولي غير صالحة
+Dati di calcolo del progetto non leggibili: {detail}	تعذّرت قراءة بيانات الحساب في المشروع: {detail}
+Dati di calcolo in formato {found}: questa versione legge il formato {supported}	بيانات الحساب بالصيغة {found}: هذا الإصدار يقرأ الصيغة {supported}
+Dati di calcolo non scrivibili nel progetto: {detail}	تعذّرت كتابة بيانات الحساب في المشروع: {detail}
+Dati della zona di barre aggiuntive non validi	بيانات منطقة القضبان الإضافية غير صالحة
+Dati non validi per le verifiche dei bulloni	بيانات غير صالحة لتحققات البراغي
+Dato di domanda non disponibile nel report	بيانات الطلب غير متاحة في التقرير
+Deformabilità acciaio	القابلية للخدمة للفولاذ
+Deformabilità c.a.	القابلية للخدمة للخرسانة المسلحة
+Deformabilità legno	القابلية للخدمة للخشب
+Deformabilità: freccia totale e finale	القابلية للخدمة: الترخيم الكلي والنهائي
+Dettagli di armatura c.a.	تفاصيل تسليح الخرسانة المسلحة
+Dettagli di armatura della muratura	تفاصيل تسليح البناء الحجري
+Dettagli di armatura: {rule}	تفاصيل التسليح: {rule}
+Diagonali cicliche c.a.	الأقطار الدورية للخرسانة المسلحة
+Diagonali cicliche: richiesta e capacità	الأقطار الدورية: الطلب والسعة
+Diagonali dissipative: Ω massimo/minimo su limite	الأقطار المبددة: Ω الأقصى/الأدنى على الحد
+Diagonali nell'analisi	الأقطار في التحليل
+Diagonali tese in un verso, area sul piano [m²]	الأقطار المشدودة في اتجاه، المساحة في المسقط [m²]
+Diagonali tese nei due versi in direzione {way}, piano da {lower} a {upper} m	الأقطار المشدودة في الاتجاهين وفق {way}، الطابق من {lower} إلى {upper} m
+Diagonali tese nell'altro verso, area sul piano [m²]	الأقطار المشدودة في الاتجاه الآخر، المساحة في المسقط [m²]
+Diametro apertura [mm]	قطر الفتحة [mm]
+Diametro medio dm: {value} mm	متوسط القطر dm: {value} mm
+Differenza massima [-]	الفرق الأقصى [-]
+Differenza sulla somma [-]	الفرق على المجموع [-]
+Disegno esecutivo	الرسم التنفيذي
+Distanza presente/massima [-]	المسافة الموجودة/القصوى [-]
+Documento geometrico: le verifiche normative dei componenti non sono eseguite.	مستند هندسي: لا يتم تنفيذ التحقق المعياري للمكونات.
+Domanda [N]	الطلب [N]
+Durabilità	المتانة
+Durabilità 1	المتانة 1
+Durabilità: copriferro minimo/copriferro	الديمومة: الغطاء الأدنى/الغطاء الخرساني
+Duttilità acciaio	ليونة الفولاذ
+Duttilità dei controventi: classe, snellezza e spessori	مطيلية التكتيفات: الصنف والنحافة والسماكات
+Duttilità parete	ليونة الجدار
+Duttilità: classe e rapporto assiale	الليونة: الفئة والنسبة المحورية
+Duttilità: fattore di curvatura richiesto	الليونة: معامل الانحناء المطلوب
+Duttilità: q0 dell'edificio/q0 dell'asta	الممطولية: q0 للمبنى/q0 للعنصر
+Eccentricità X [m]	الإزاحة المركزية X [m]
+Eccentricità Y [m]	الإزاحة المركزية Y [m]
+Eccentricità [m]	اللامركزية [m]
+Edificio	المبنى
+Edificio in muratura	مبنى من البناء الحجري
+Elementi T-STUB	عناصر T-STUB
+Elementi secondari	العناصر الثانوية
+Elementi secondari: i collegamenti con gli altri elementi non sono verificati	العناصر الثانوية: لم يُتحقق من الوصلات مع العناصر الأخرى
+Elementi secondari: in questa analisi hanno la loro rigidezza e resistono al sisma come gli altri	العناصر الثانوية: في هذا التحليل لها صلابتها وتقاوم الزلزال كغيرها
+Elementi secondari: in una costruzione esistente si trascurano solo se il loro contributo è favorevole, non verificato	العناصر الثانوية: في مبنى قائم لا تُهمل إلا إذا كانت مساهمتها مفيدة، ولم يُتحقق من ذلك
+Elementi secondari: la loro quota di resistenza alle azioni orizzontali non è calcolata	العناصر الثانوية: لم تُحسب حصتها من المقاومة للأفعال الأفقية
+Elementi secondari: la regolarità dichiarata va giudicata contando anche loro, non verificato	العناصر الثانوية: يجب الحكم على الانتظام المعلن باحتسابها أيضًا، ولم يُتحقق من ذلك
+Elementi secondari: quota di rigidezza del piano a quota {lower} m non calcolabile	العناصر الثانوية: تعذر حساب حصة الصلابة للطابق عند المنسوب {lower} م
+Elementi secondari: rigidezza/limite	العناصر الثانوية: الصلابة/الحد
+Errore	خطأ
+Esercizio: ampiezza delle fessure	الخدمة: عرض الشقوق
+Esercizio: deformazione massima	الخدمة: أقصى ترخيم
+Esercizio: tensioni di calcestruzzo e acciaio	الخدمة: إجهادات الخرسانة والفولاذ
+Esito: {result}	النتيجة: {result}
+Eurocodici	اليوروكود
+Faccia inferiore	الوجه السفلي
+Faccia superiore	الوجه العلوي
+Falda	الميل
+Fattore 1	المعامل 1
+Fattore di comportamento [-]	معامل السلوك [-]
+Fattore di comportamento massimo [-]	معامل السلوك الأقصى [-]
+Fessurazione c.a.	تشقق الخرسانة المسلحة
+Fine cordone [%]	نهاية اللحام [%]
+Fondazione	الأساس
+Fondazione: area efficace (informativo)	الأساس: المساحة الفعالة (معلومات)
+Fondazione: cedimento totale/limite	الأساس: الهبوط الكلي/الحد
+Fondazione: coesione + sovraccarico + peso	الأساس: التماسك + الحمل الإضافي + الوزن
+Fondazione: eccentricità oltre il dominio efficace	القاعدة: الإزاحة المركزية خارج النطاق الفعال
+Fondazione: momento ribaltante/stabilizzante	الأساس: عزم الانقلاب/عزم التثبيت
+Fondazione: momento senza compressione verticale	القاعدة: عزم دون ضغط رأسي
+Fondazione: pressione massima/capacità	الأساس: أقصى ضغط/السعة
+Fondazione: pressione media/capacità	الأساس: متوسط الضغط/السعة
+Fondazione: scorrimento sul piano di posa	الأساس: الانزلاق على مستوى التأسيس
+Fondazione: sollevamento, il terreno non reagisce a trazione	الأساس: رفع، التربة لا تقاوم الشد
+Fondazioni: rotazione differenziale/limite	الأساسات: الدوران التفاضلي/الحد
+Forma della piastra	شكل اللوح
+Forza verticale delle diagonali [N]	القوة الرأسية للأقطار [N]
+Freccia massima	أقصى إزاحة
+Geometria del disegno delle nervature non valida	هندسة رسم الأضلاع غير صالحة
+Geometria della parete non valida per l'armatura	هندسة الجدار غير صالحة للتسليح
+Geometria della piastra non valida per l'anteprima	هندسة العنصر القشري غير صالحة للمعاينة
+Gerarchia acciaio	التسلسل الهرمي للفولاذ
+Gerarchia c.a.	التسلسل الهرمي للخرسانة المسلحة
+Gerarchia delle resistenze: azione sismica non distinta dai carichi verticali in questa analisi	تصميم السعة: لا يميز هذا التحليل الفعل الزلزالي عن الأحمال الرأسية
+Gerarchia: colonne e travi	التسلسل الهرمي: الأعمدة والجسور
+Gerarchia: colonne e travi in acciaio	التسلسل الهرمي: الأعمدة والجسور الفولاذية
+Gruppo {n}	مجموعة {n}
+Guscio {index}: area nulla	العنصر {index}: مساحة صفرية
+Guscio {index}: fondazione elastica non valida	العنصر {index}: أساس مرن غير صالح
+Guscio {index}: riferimenti non validi	العنصر {index}: مراجع غير صالحة
+Guscio {index}: servono quattro nodi di una parete rettangolare verticale	عنصر القشرة {index}: مطلوب أربع عقد لجدار مستطيل رأسي
+Guscio {index}: spessore non valido	العنصر {index}: سماكة غير صالحة
+Guscio {index}: vertici non complanari	العنصر {index}: رؤوس غير مستوية
+Guscio {name}: geometria non valida, rete non generata	القشرة {name}: هندسة غير صالحة، لم تُولَّد الشبكة
+Guscio {name}: zone rinforzate della parete non disegnate	القشرة {name}: المناطق المقوّاة للجدار غير مرسومة
+Guscio {name}: barre aggiuntive e a punzonamento non disegnate	القشرة {name}: القضبان الإضافية وقضبان الثقب غير مرسومة
+H [N]	H [ن]
+H resistente [N]	مقاومة H [ن]
+I nodi di riferimento non definiscono un piano valido	عقد المرجع لا تحدد مستوى صالحا
+I nodi non individuano un piano non degenere	العقد لا تحدد مستوى غير منحل
+I risultati combinati appartengono a modelli diversi	تنتمي النتائج المجمعة إلى نماذج مختلفة
+Il confinamento non basta: serve la verifica di duttilità in curvatura	التطويق غير كافٍ: يلزم التحقق من مطيلية الانحناء
+Il contenuto copiato non è compatibile con il modello corrente	المحتوى المنسوخ غير متوافق مع النموذج الحالي
+Il gruppo contiene riferimenti non validi	تحتوي المجموعة على مراجع غير صالحة
+Il modello non contiene condizioni di carico	لا يحتوي النموذج على حالات تحميل
+Il modello non contiene elementi strutturali	لا يحتوي النموذج على عناصر إنشائية
+Il modello non contiene nodi	لا يحتوي النموذج على عقد
+Il modello non contiene nodi o aste	لا يحتوي النموذج على عقد أو أعضاء
+Il piano richiede due o tre nodi di riferimento	يتطلب المستوى عقدتين أو ثلاث عقد مرجعية
+Il poligono della sezione si interseca	يتقاطع مضلع المقطع
+Il poligono della sezione è degenere	مضلع المقطع منحل
+Il solutore sparse non ha raggiunto la convergenza in {iterations} iterazioni	لم يتقارب الحلّال المتفرق خلال {iterations} تكراراً
+Inizio cordone [%]	بداية اللحام [%]
+Instabilità locale dei link in acciaio	الانبعاج الموضعي للوصلات
+Interazione Y [-]	تفاعل Y [-]
+Interazione Z [-]	تفاعل Z [-]
+Interpiano: deriva/limite	الطابق: الانجراف/الحد
+Irrigidimenti dei link in acciaio	مقويات الوصلات
+Istanza {index}: riferimenti non validi	المثيل {index}: مراجع غير صالحة
+L'asse di rotazione deve avere lunghezza non nulla	يجب أن يكون طول محور الدوران غير صفري
+La combinazione di carico è vuota o contiene fattori non finiti	مجموعة الأحمال فارغة أو تحتوي على معاملات غير منتهية
+La forma della sezione non è descritta dai dati	البيانات لا تصف شكل المقطع
+La mesh torsionale non converge	شبكة الالتواء لا تتقارب
+La norma chiama pendolo inverso una struttura con il {share}% della massa nel terzo superiore: qui sono verificati i telai e i controventi, non il fattore di comportamento di un pendolo	تسمي المدونة بندولاً مقلوباً المنشأ الذي تقع {share}% من كتلته في الثلث العلوي: هنا تُتحقق الإطارات والتكتيفات، لا معامل السلوك لبندول
+La norma {id} di {file} è già nel programma	كود التصميم {id} من {file} موجود بالفعل في البرنامج
+La parete non si può seguire dalla base alla sommità	لا يمكن تتبع الجدار من القاعدة إلى القمة
+La rotazione non conserva le zone di armatura piane dei gusci	الدوران لا يحافظ على مناطق التسليح المستوية للقشرة
+La rotazione porta vincoli, molle, masse, collegamenti o cerniere plastiche fuori dagli assi globali	الدوران يُخرج المساند أو النوابض أو الكتل أو الوصلات أو المفاصل اللدنة عن المحاور العامة
+La verifica dei cordoni non è disponibile per saldature a piena penetrazione	التحقق من درزات اللحام غير متاح للحام كامل الاختراق
+Larghezza efficace [m]	العرض الفعال [m]
+Larghezza richiesta/presente [-]	العرض المطلوب/الموجود [-]
+Larghezza/spessore [-]	العرض/السماكة [-]
+Larghezza/spessore massimo [-]	العرض/السماكة الأقصى [-]
+Lati richiesti/presenti [-]	الجوانب المطلوبة/الموجودة [-]
+Le aste di un gruppo devono avere lo stesso tipo	يجب أن تكون العناصر في المجموعة من النوع نفسه
+Le condizioni di carico {first} e {second} si escludono: una combinazione ne prende una sola	حالتا التحميل {first} و{second} متنافيتان: التركيبة تأخذ واحدة منهما فقط
+Le coordinate della sezione devono essere finite	يجب أن تكون إحداثيات المقطع منتهية
+Le sezioni e i pannelli non sono allineati	المقاطع والألواح غير متوافقة
+Le verifiche a taglio e trazione sono disponibili solo per bulloni e tirafondi	التحقق من القص والشد متاح فقط للبراغي وقضبان التثبيت
+Legame rigido {index}: riferimento non valido	الرابط الصلب {index}: مرجع غير صالح
+Legno	خشب
+Legno: compressione con instabilità	الخشب: ضغط مع انبعاج
+Legno: frecce istantanea, finale e netta	الخشب: الترخيم اللحظي والنهائي والصافي
+Legno: interazione assiale e flessione	الخشب: تفاعل محوري وانحناء
+Legno: momento con instabilità flesso-torsionale	الخشب: عزم مع انبعاج جانبي التوائي
+Legno: sbandamento e svergolamento insieme, somma lineare dei rapporti (scelta della libreria)	الخشب: الانبعاج والالتواء الجانبي معًا، مجموع خطي للنسب (اختيار هذه المكتبة)
+Legno: taglio² + torsione	الخشب: القص² + الالتواء
+Limite [-]	الحد [-]
+Limite [SI]	الحد [SI]
+Link 1	الرابط 1
+Link {index}: riferimento non valido	الرابط {index}: مرجع غير صالح
+Link: instabilità locale prima della plasticizzazione	الوصلة: انبعاج موضعي قبل التلدن
+Link: irrigidimenti	الوصلة: المقويات
+Link: irrigidimenti intermedi	الوصلة: مقويات وسطية
+Link: lunghezza con sforzo normale	الوصلة: الطول مع القوة المحورية
+Link: omogeneità Ω	الوصلة: تجانس Ω
+Link: rotazione richiesta/limite	الوصلة: الدوران المطلوب/الحد
+Link: taglio e momento all'estremità	الوصلة: القص والعزم عند الطرف
+Link: Ω massimo/minimo su limite	الوصلات: Ω الأقصى/الأدنى على الحد
+Livello 1	المستوى 1
+Livello 2	المستوى 2
+Livello {level}: i vincoli o i collegamenti impediscono l'impalcato rigido	المستوى {level}: المساند أو الوصلات تمنع الغشاء الصلب
+Luce di riferimento [m]	البحر المرجعي [م]
+Lunghezza [m]	الطول [m]
+Lunghezza compressa [m]	طول المنطقة المضغوطة [m]
+Lunghezza dell'asta non valida	طول العضو غير صالح
+Lunghezza massima [m]	الطول الأقصى [m]
+Lunghezza totale asola [mm]	الطول الكلي للشق [mm]
+Lunghezze libere lette dal modello: {about_y} m attorno a y, tra gli impalcati a quota {low_y} e {high_y} m; {about_z} m attorno a z, tra quelli a quota {low_z} e {high_z} m. Valgono perché è dichiarato il controventamento che impedisce lo sbandamento dei piani	الأطوال الحرة المقروءة من النموذج: {about_y} م حول y، بين الأرضيتين عند المنسوبين {low_y} و{high_y} م؛ {about_z} م حول z، بين الأرضيتين عند المنسوبين {low_z} و{high_z} م. وهي صالحة لأن التكتيف الذي يمنع الإزاحة الجانبية للأرضيات مصرَّح به
+M [N·m]	M [N·m]
+M capacità [N·m]	سعة M [N·m]
+Gioco del foro [mm]	خلوص الثقب [mm]
+Manca un dato necessario alla verifica	يوجد نقص في بيان لازم للتحقق
+Materiale piastra	مادة اللوحة
+Materiale uniassiale 1	مادة أحادية المحور 1
+Materiale {index}: non assegnato	المادة {index}: غير مخصصة
+Materiale {index}: proprietà non valide	المادة {index}: خصائص غير صالحة
+Meccanismo T-STUB: {mode}	نمط الانهيار T-STUB: {mode}
+Meccanismo locale: calcolare il periodo fondamentale prima della verifica	آلية محلية: احسب الدور الأساسي قبل التحقق
+Meccanismo locale: guscio {index} non valido	آلية محلية: عنصر القشرة {index} غير صالح
+Meccanismo locale: tamponatura {index} non valida	آلية محلية: الحشوة {index} غير صالحة
+Membrature dei controventi eccentrici	عناصر التكتيف اللامركزي
+Mezzi di unione	وسائل الربط
+Mezzo di unione 1	أداة الربط 1
+Modello labile o matrice singolare al nodo {node}, direzione {direction}	نموذج غير مستقر أو مصفوفة منفردة عند العقدة {node}، الاتجاه {direction}
+Modello strutturale	النموذج الإنشائي
+Momento X [N·m]	العزم X [N·m]
+Momento Y [N·m]	العزم Y [N·m]
+Momento [N·m]	العزم [N·m]
+Momento alla cerniera del piede [N·m]	العزم عند مفصل القدم [N·m]
+Momento alla cerniera della sommità [N·m]	العزم عند مفصل القمة [N·m]
+Momento assiale associato al taglio non disponibile	القوة المحورية المرتبطة بالقص غير متاحة
+Momento fuori piano [N·m]	العزم خارج المستوى [N·m]
+Momento resistente fuori piano [N·m]	عزم المقاومة خارج المستوى [N·m]
+Momento/capacità plastica [-]	العزم/السعة اللدنة [-]
+Muratura armata: N e M fuori piano	البناء الحجري المسلح: N وM خارج المستوى
+Muratura armata: N e M nel piano	البناء الحجري المسلح: N وM في المستوى
+Muratura confinata: le sue verifiche non ci sono, i pannelli sono verificati senza gli elementi che li confinano	البناء الحجري المحصور: تحققاته غير متوفرة، والألواح تُتحقق دون العناصر التي تحصرها
+Muratura: N e M nel piano	البناء بالطوب: N وM في المستوى
+Muratura: carico concentrato/area efficace	البناء بالطوب: الحمل المركز/المساحة الفعالة
+Muratura: compressione e taglio	البناء بالطابوق: ضغط وقص
+Muratura: eccentricità esecuzione e mezzeria	البناء بالطوب: لا مركزية التنفيذ ومنتصف الارتفاع
+Muratura: flessione e taglio trave di accoppiamento	البناء بالطوب: انحناء وقص جسر الربط
+My [N·m]	My [ن·م]
+My capacità [N·m]	سعة My [ن·م]
+Mz [N·m]	Mz [ن·م]
+Mz capacità [N·m]	سعة Mz [ن·م]
+N [N]	N [N]
+N capacità [N]	سعة N [N]
+Nervatura {rib}: posizione non valida o duplicata	المقوى {rib}: موضع غير صالح أو مكرر
+Nervature	المقويات
+Nervature attive: {count}	الأضلاع النشطة: {count}
+Nessun carico applicato: verifica peso proprio e condizioni	لا يوجد حمل مطبق: تحقق من الوزن الذاتي وحالات التحميل
+Nessun cordone di saldatura attivo	لا توجد درزات لحام نشطة
+Nessun elemento T-STUB attivo	لا يوجد عنصر T-STUB نشط
+Nessun elemento in c.a. da riprogettare	لا توجد عناصر خرسانية مسلحة لإعادة تصميمها
+Nessun mezzo di unione posizionato	لم تُحدد مواضع وسائل الربط
+Nessun modo di instabilità calcolabile con i carichi assegnati	لا يمكن حساب نمط انبعاج باستخدام الأحمال المعيّنة
+Nessun nodo nel campo di applicazione	لا توجد عقد في نطاق التطبيق
+Nessun vincolo: il modello può avere moti rigidi liberi	لا توجد قيود: يمكن أن يتحرك النموذج حركة جسم صلب حرة
+Nessuna nervatura attiva per la verifica a taglio	لا توجد أضلاع نشطة للتحقق من القص
+Nessuna verifica {code} attiva per questa unione	لا يوجد تحقق {code} نشط لهذه الوصلة
+Neve	ثلج
+Nodi	العقد
+Nodo	عقدة
+Nodo esistente	عقدة قائمة
+Nodo esistente: capacità a trazione	العقدة القائمة: سعة الشد
+Nodo fessurato	عقدة متشققة
+Nodo fessurato: tensione richiesta/disponibile	العقدة المتشققة: الإجهاد المطلوب/المتاح
+Nodo non valido: {index}	عقدة غير صالحة: {index}
+Nodo {index}: coordinate o proprietà non valide	العقدة {index}: إحداثيات أو خصائص غير صالحة
+Nodo {index}: elemento isolato	العقدة {index}: عنصر منعزل
+Nodo {index}: posizione duplicata del nodo {previous}	العقدة {index}: موضع مكرر للعقدة {previous}
+Nodo {name}: armatura del plinto non definita	العقدة {name}: تسليح القاعدة غير معرَّف
+Nodo {name}: armature dei pali non disegnate	العقدة {name}: لم يُرسم تسليح الأوتاد
+Nodo {name}: plinto su palo singolo, armature non disegnate	العقدة {name}: قاعدة على وتد واحد، لم يُرسم التسليح
+Nodo {name}: staffe di nodo senza pilastro o senza trave, non disegnate	العقدة {name}: كانات العقدة بلا عمود أو بلا جسر، لم تُرسم
+Nodo: armatura orizzontale a trazione	العقدة: تسليح أفقي للشد
+Nodo: compressione diagonale	العقدة: الضغط القطري
+Nome unione	اسم الوصلة
+Non assegnato	غير معين
+Non soddisfatta	غير مستوفى
+Nucleo dentro la camicia: permanente presente alla posa	النواة داخل القميص: الحمل الدائم الموجود عند التنفيذ
+N–M con l'eccentricità minima: domanda/capacità	N–M مع أدنى لامركزية: الطلب/السعة
+N–M: domanda/capacità	N–M: الطلب/السعة
+Omogeneità delle diagonali	تجانس الأقطار
+Omogeneità link acciaio	تجانس الوصلات الفولاذية
+Palo	وتد
+Palo: capacità di punta Terzaghi e Lancellotta	الخازوق: سعة القاعدة وفق تيرزاغي ولانتشيلوتا
+Palo: domanda assiale/capacità	الوتد: الطلب المحوري/السعة
+Palo: forza orizzontale/capacità	الركيزة: القوة الأفقية/السعة
+Palo: integrazione adesione e attrito laterale	الخازوق: تكامل الالتصاق والاحتكاك الجانبي
+Pannelli d'anima dei nodi in acciaio	ألواح الجذع في العقد الفولاذية
+Pannello a taglio acciaio	لوح قص فولاذي
+Pannello a taglio: domanda/capacità	لوح القص: الطلب/السعة
+Pannello d'anima del nodo: cerniere delle travi/capacità	لوح جذع العقدة: مفاصل الكمرات/السعة
+Pannello non reticolabile: la dimensione della maglia deve essere positiva	تعذّر تشبيك اللوح: يجب أن يكون حجم الشبكة موجبًا
+Pannello non reticolabile: materiale o spessore non validi	تعذّر تشبيك اللوح: المادة أو السماكة غير صالحة
+Pannello non reticolabile: servono quattro vertici distinti, complanari e in ordine	تعذّر تشبيك اللوح: يلزم أربعة رؤوس مختلفة في مستوٍ واحد وبالترتيب
+Parametri di trasformazione non finiti	معاملات تحويل غير منتهية
+Parete	جدار
+Parete rinforzata fuori piano	جدار مقوّى خارج مستواه
+Parete rinforzata: flessione della fascia di sommità tra i muri ortogonali	جدار مقوّى: انحناء الشريحة العلوية بين الجدران المتعامدة
+Parete rinforzata: flessione fuori piano tra i solai	جدار مقوّى: الانحناء خارج المستوى بين البلاطات
+Parete rinforzata: muri ortogonali tirati dalla fascia di sommità	جدار مقوى: جدران متعامدة مشدودة من الشريط العلوي
+Parete rinforzata: ribaltamento con il cuneo dei muri ortogonali	جدار مقوّى: الانقلاب مع إسفين الجدران المتعامدة
+Parete rinforzata: ribaltamento, distacco della fascia	جدار مقوّى: الانقلاب، انفصال الشريط
+Parete rinforzata: ribaltamento, trazione della fascia	جدار مقوّى: الانقلاب، شد الشريط
+Parete rinforzata: taglio della fascia di sommità ai muri ortogonali	جدار مقوّى: قص الشريحة العلوية عند الجدران المتعامدة
+Parete rinforzata: taglio fuori piano tra i solai	جدار مقوّى: القص خارج المستوى بين البلاطات
+Parete: N–M con momento traslato e N dinamica	الجدار: N–M بالعزم المُزاح وN الديناميكية
+Parete: taglio amplificato/capacità; scelte della libreria: γRd {whole},{cents} anche in {class}, q maggiore, piano lordo, ρl tese e ρv d'anima	الجدار: القص المضخم/السعة؛ اختيارات هذه المكتبة: γRd {whole}.{cents} أيضًا في {class}، وq الأكبر، وارتفاع الطابق من بلاطة إلى بلاطة، وρl للأسياخ المشدودة وρv للجذع
+Parete: taglio amplificato/capacità; scelte della libreria: q maggiore, piano lordo, ρl tese e ρv d'anima	الجدار: القص المضخم/السعة؛ اختيارات هذه المكتبة: q الأكبر، وارتفاع الطابق من بلاطة إلى بلاطة، وρl للأسياخ المشدودة وρv للجذع
+Parete: taglio fuori piano senza staffe	الجدار: القص خارج المستوى بدون كانات
+Parete: variazione locale e azione totale ridistribuita	الجدار: التغير المحلي والفعل الكلي المعاد توزيعه
+Passo presente/massimo [-]	التباعد الموجود/الأقصى [-]
+Pendoli inversi in acciaio	البندولات المقلوبة الفولاذية
+Pendolo inverso: colonna quando il piede si plasticizza	بندول مقلوب: العمود عند تلدن قاعدته
+Pendolo inverso: effetti del secondo ordine	بندول مقلوب: تأثيرات الرتبة الثانية
+Pendolo inverso: fattore di comportamento in direzione {way}	بندول مقلوب: معامل السلوك وفق {way}
+Pendolo inverso: snellezza della colonna	بندول مقلوب: نحافة العمود
+Pendolo inverso: θ dei piani non calcolato in questa analisi	بندول مقلوب: θ للطوابق غير محسوب في هذا التحليل
+Penetrazione [mm]	الاختراق [mm]
+Perimetro [m]	المحيط [m]
+Permanenti	الدائمة
+Piano {n}	مستوى {n}
+Pilastro	عمود
+Plastica: interazione N–M–V	اللدونة: تفاعل N–M–V
+Plinto 1	الأساس 1
+Plinto {name}	قاعدة {name}
+Portanza fondazione	قدرة تحمل الأساس
+Distanza dal centro [mm]	المسافة عن المركز [mm]
+Lati della piastra [mm]	أضلاع اللوح [mm]
+Diametro della piastra [mm]	قطر اللوح [mm]
+Posizione dei mezzi di unione	مواضع أدوات الربط
+Pre-deformazione {index}: riferimento o valore non valido	التشوه المسبق {index}: مرجع أو قيمة غير صالحة
+Presente [SI]	المتوفر [SI]
+Pressione [Pa]	الضغط [Pa]
+Pressioni di contatto	ضغوط التماس
+Pressoflessione c.a.	ضغط وانحناء خرسانة مسلحة
+Pressoflessione muratura	الانحناء مع القوة المحورية للبناء بالطوب
+Pressoflessione: nessuno stato ultimo trovato lungo la sollecitazione	الانحناء مع القوة المحورية: لم يُعثر على حالة حدية على امتداد الإجهاد المطبق
+Proprietà non valide: {entity} {index}	خصائص غير صالحة: {entity} {index}
+Punzonamento	الثقب
+Punzonamento con staffe	الثقب مع الأقواس
+Punzonamento faccia colonna	الثقب عند وجه العمود
+Punzonamento: faccia colonna	الثقب: وجه العمود
+Punzonamento: perimetro 2d	الثقب: محيط 2d
+Punzonamento: staffe e calcestruzzo	الثقب: الأقواس والخرسانة
+Pushover della muratura in direzione {axis}: forze principali {forces}, massa partecipante del modo fondamentale {mass}%	تحليل الدفع الجانبي للبناء الحجري في الاتجاه {axis}: القوى الرئيسية {forces}، الكتلة المشاركة للنمط الأساسي {mass}%
+Pushover della muratura: condizione su tutti i maschi di un piano omessa, solai infinitamente rigidi o parete singola dichiarati dal progettista	تحليل الدفع الجانبي للبناء الحجري: أُهمل الشرط الخاص بجميع الأكتاف في الطابق، بلاطات لا نهائية الصلابة أو جدار منفرد حسب تصريح المصمم
+Pushover della muratura: la capacità è entro uno spostamento di interpiano di {drift} volte l'altezza del piano	تحليل الدفع الجانبي للبناء الحجري: السعة ضمن إزاحة بين الطوابق قدرها {drift} من ارتفاع الطابق
+Pushover della muratura: la capacità è dello spostamento dell'edificio; un pannello alla rotazione limite perde il taglio e conserva lo sforzo normale	تحليل الدفع الجانبي للبناء الحجري: القدرة هي قدرة إزاحة المبنى؛ واللوح عند دورانه الحدّي يفقد قوة القص ويحتفظ بالقوة المحورية
+Pushover della muratura: q*/q* limite	تحليل الدفع الجانبي للبناء الحجري: q*/q* الحدّي
+Pushover: spostamenti di interpiano che limitano la capacità della muratura non verificati allo {state}	تحليل الدفع الجانبي: إزاحات الطوابق النسبية التي تحد من قدرة البناء الحجري لم يُتحقق منها عند {state}
+Quota X [-]	الحصة X [-]
+Quota Y [-]	الحصة Y [-]
+Quota del momento [-]	حصة العزم [-]
+Rapporto assiale [-]	النسبة المحورية [-]
+Rapporto assiale massimo [-]	النسبة المحورية القصوى [-]
+Rapporto di taglio [-]	نسبة القص [-]
+Rapporto di taglio massimo [-]	نسبة القص القصوى [-]
+Rapporto minimo [-]	النسبة الدنيا [-]
+Relazione geometrica e verifiche {code} disponibili; gli altri componenti non sono verificati.	تقرير هندسي وتحققات {code} متاحة؛ المكونات الأخرى غير متحققة.
+Relazione geometrica: {name}	التقرير الهندسي: {name}
+Residuo relativo	الباقي النسبي
+Resistenza Bp,Rd: {value} kN	مقاومة الثقب Bp,Rd: {value} kN
+Resistenza Fb,Rd: {value} kN	مقاومة الانضغاط Fb,Rd: {value} kN
+Resistenza Ft,Rd: {value} kN	مقاومة الشد Ft,Rd: {value} kN
+Resistenza Fv,Rd: {value} kN	مقاومة القص Fv,Rd: {value} kN
+Resistenza Fw,Rd: {value} kN	مقاومة اللحام Fw,Rd: {value} kN
+Resistenza Nnet,Rd: {value} kN	مقاومة المقطع الصافي Nnet,Rd: {value} kN
+Resistenza Npl,Rd: {value} kN	مقاومة الخضوع للمقطع الإجمالي Npl,Rd: {value} kN
+Resistenza T-STUB: {value} kN	مقاومة T-STUB: {value} kN
+Resistenza Veff,2,Rd: {value} kN	مقاومة تمزق الكتلة Veff,2,Rd: {value} kN
+Resistenza Vnet,Rd: {value} kN	مقاومة القص للمقطع الصافي Vnet,Rd: {value} kN
+Resistenza Vpl,Rd: {value} kN	مقاومة القص للمقطع الإجمالي Vpl,Rd: {value} kN
+Resistenza [Pa]	المقاومة [Pa]
+Resistenza a compressione Nc,Rd: {value} kN	مقاومة الضغط Nc,Rd: {value} kN
+Resistenza a taglio delle nervature: {value} kN	مقاومة قص الأضلاع: {value} kN
+Resistenza dei link in acciaio	مقاومة الوصلات الفولاذية
+Resistenza di aderenza Nb,Rd: {value} kN	مقاومة الترابط Nb,Rd: {value} kN
+Resistenza di punta palo	مقاومة قاعدة الخازوق
+Resistenza elastica acciaio	مقاومة الفولاذ المرنة
+Resistenza laterale palo	مقاومة جانب الخازوق
+Resistenza muratura	مقاومة البناء بالطابوق
+Resistenza plastica acciaio	المقاومة اللدنة للفولاذ
+Resistenze Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN	المقاومات Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN
+Rettangolare	مستطيل
+Ribaltamento fondazione	انقلاب الأساس
+Ribaltamento globale: momento stabilizzante nullo	الانقلاب العام: العزم المثبت صفر
+Ribaltamento globale: nessuna reazione alla base disponibile	الانقلاب العام: لا توجد ردود فعل للقاعدة
+Ribaltamento globale: punto o asse di rotazione non validi	الانقلاب العام: نقطة أو محور دوران غير صالحين
+Ribaltamento globale: reazioni non valide o non finite	الانقلاب العام: ردود فعل غير صالحة أو غير منتهية
+Ridistribuzione parete	إعادة توزيع الجدار
+Ridistribuzione trave di accoppiamento	إعادة توزيع جسر الربط
+Riduzione di gruppo [-]	تخفيض المجموعة [-]
+Riferimento al nodo non valido	مرجع عقدة غير صالح
+Riferimento non valido: {entity} {index}	مرجع غير صالح: {entity} {index}
+Riprogettazione barre piegate: dati di sezione o armatura non validi	إعادة تصميم القضبان المثنية: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione barre piegate: il puntone di calcestruzzo non è sufficiente; aumentare l'armatura non basta	إعادة تصميم القضبان المثنية: دعامة الخرسانة غير كافية؛ زيادة التسليح لا تكفي
+Riprogettazione barre piegate: nessun layout disponibile soddisfa la verifica	إعادة تصميم القضبان المثنية: لا يوجد تخطيط متاح يجتاز التحقق
+Riprogettazione confinamento: dati geometrici o materiali non validi	إعادة تصميم التقييد: بيانات الشكل أو المواد غير صالحة
+Riprogettazione confinamento: nessun passo delle staffe disponibile soddisfa la verifica	إعادة تصميم التقييد: لا يوجد تباعد أقواس متاح يجتاز التحقق
+Riprogettazione diagonali cicliche: dati di sezione o armatura non validi	إعادة تصميم الأقطار الدورية: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione diagonali cicliche: nessun layout di barre disponibile soddisfa la verifica	إعادة تصميم الأقطار الدورية: لا يوجد تخطيط قضبان متاح يجتاز التحقق
+Riprogettazione longitudinale: dati di sezione, armatura o interferro non validi	إعادة تصميم التسليح الطولي: بيانات المقطع أو التسليح أو المسافة الخالية غير صالحة
+Riprogettazione longitudinale: nessun layout di barre compatibile con gli ingombri soddisfa la verifica	إعادة تصميم التسليح الطولي: لا يوجد تخطيط قضبان متوافق مع الأبعاد يجتاز التحقق
+Riprogettazione nodo esistente: dati geometrici o materiali non validi	إعادة تصميم العقدة القائمة: بيانات الشكل أو المواد غير صالحة
+Riprogettazione nodo esistente: nessun layout di barre normali disponibile soddisfa la verifica	إعادة تصميم العقدة القائمة: لا يوجد تخطيط قضبان عادية متاح يجتاز التحقق
+Riprogettazione nodo fessurato: dati geometrici o materiali non validi	إعادة تصميم العقدة المتشققة: بيانات الشكل أو المواد غير صالحة
+Riprogettazione nodo fessurato: nessun layout di staffe disponibile soddisfa la verifica	إعادة تصميم العقدة المتشققة: لا يوجد تخطيط أقواس متاح يجتاز التحقق
+Riprogettazione nodo: dati geometrici o materiali non validi	إعادة تصميم العقدة: بيانات الشكل أو المواد غير صالحة
+Riprogettazione nodo: nessun layout di staffe orizzontali disponibile soddisfa la verifica	إعادة تصميم العقدة: لا يوجد تخطيط أقواس أفقية متاح يجتاز التحقق
+Riprogettazione parete: aumentare prima l'armatura verticale; le staffe orizzontali non governano	إعادة تصميم الجدار: زد التسليح الرأسي أولاً؛ الأقواس الأفقية لا تحكم
+Riprogettazione parete: aumentare prima le staffe orizzontali; l'armatura verticale non governa	إعادة تصميم الجدار: زد الأقواس الأفقية أولاً؛ التسليح الرأسي لا يحكم
+Riprogettazione parete: dati di sezione o armatura non validi	إعادة تصميم الجدار: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione parete: nessun layout di staffe orizzontali disponibile soddisfa la verifica	إعادة تصميم الجدار: لا يوجد تخطيط أقواس أفقية متاح يجتاز التحقق
+Riprogettazione punzonamento: dati di sezione o armatura non validi	إعادة تصميم التثقيب: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione punzonamento: la faccia colonna non è sufficiente; aumentare le staffe non basta	إعادة تصميم التثقيب: وجه العمود غير كافٍ؛ زيادة الأقواس لا تكفي
+Riprogettazione punzonamento: nessun layout di staffe disponibile soddisfa la verifica	إعادة تصميم التثقيب: لا يوجد تخطيط أقواس متاح يجتاز التحقق
+Riprogettazione scorrimento: dati di sezione o armatura non validi	إعادة تصميم الانزلاق: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione scorrimento: nessun layout di barre inclinate disponibile soddisfa la verifica	إعادة تصميم الانزلاق: لا يوجد تخطيط متاح للقضبان المائلة يجتاز التحقق
+Riprogettazione taglio ciclico: dati di sezione o armatura non validi	إعادة تصميم القص الدوري: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione taglio ciclico: nessun layout di staffe disponibile soddisfa la verifica	إعادة تصميم القص الدوري: لا يوجد تخطيط أقواس متاح يجتاز التحقق
+Riprogettazione taglio: dati di sezione o armatura non validi	إعادة تصميم القص: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione taglio: il puntone di calcestruzzo non è sufficiente; aumentare le staffe non basta	إعادة تصميم القص: دعامة الخرسانة غير كافية؛ زيادة الأقواس لا تكفي
+Riprogettazione taglio: nessun layout di staffe disponibile soddisfa la verifica	إعادة تصميم القص: لا يوجد تخطيط أقواس متاح يجتاز التحقق
+Riprogettazione torsione: aumentare prima l'armatura longitudinale; le staffe non governano	إعادة تصميم الالتواء: زد التسليح الطولي أولاً؛ الأقواس لا تحكم
+Riprogettazione torsione: aumentare prima le staffe; l'armatura longitudinale non governa	إعادة تصميم الالتواء: زد الأقواس أولاً؛ التسليح الطولي لا يحكم
+Riprogettazione torsione: dati di sezione o armatura non validi	إعادة تصميم الالتواء: بيانات المقطع أو التسليح غير صالحة
+Riprogettazione torsione: il calcestruzzo non è sufficiente; aumentare le armature non basta	إعادة تصميم الالتواء: الخرسانة غير كافية؛ زيادة التسليح لا تكفي
+Riprogettazione torsione: nessun layout di staffe disponibile soddisfa la verifica	إعادة تصميم الالتواء: لا يوجد تخطيط أقواس متاح يجتاز التحقق
+Riprogettazione torsione: nessuna area longitudinale disponibile soddisfa la verifica	إعادة تصميم الالتواء: لا توجد مساحة تسليح طولي متاحة تجتاز التحقق
+Rotazione link acciaio	دوران الوصلة الفولاذية
+SLD	SLD
+SLE	SLE
+SLE frequente	SLE متكررة
+SLE quasi permanente	SLE شبه دائمة
+SLE rara	SLE نادرة
+SLO	SLO
+SLU	SLU
+SLV	SLV
+Saldatura a piena penetrazione	لحام كامل الاختراق
+Saldature	اللحامات
+Saldature all'anima, domanda/capacità [-]	لحامات الجذع، الطلب/السعة [-]
+Saldature alle piattabande, domanda/capacità [-]	لحامات الشفاه، الطلب/السعة [-]
+Sbalzo della piastra: {value} mm	بروز لوحة القاعدة: {value} mm
+Scala 1	درج 1
+Scorrimento fondazione	انزلاق الأساس
+Scorrimento globale: definire attrito, aderenza o spinta passiva	الانزلاق العام: حدد الاحتكاك أو الالتصاق أو الدفع السلبي
+Scorrimento globale: nessuna reazione alla base disponibile	الانزلاق العام: لا توجد ردود أفعال عند القاعدة
+Scorrimento globale: parametri di contatto non validi	الانزلاق العام: معاملات التلامس غير صالحة
+Scorrimento globale: reazioni non valide o non finite	الانزلاق العام: ردود الأفعال غير صالحة أو غير منتهية
+Scorrimento parete	انزلاق الجدار
+Scorrimento: domanda/capacità	الانزلاق: الطلب/السعة
+Seleziona almeno un elemento per il gruppo	اختر عنصرًا واحدًا على الأقل للمجموعة
+Seleziona almeno un nodo da allineare	حدد عقدة واحدة على الأقل للمحاذاة
+Servono almeno due sezioni per definire un pannello	يلزم مقطعان على الأقل لتحديد اللوح
+Servono almeno tre punti per la sezione poligonale	يلزم ثلاث نقاط على الأقل للمقطع المضلع
+Sezione con la camicia: N–M	المقطع مع القميص: N–M
+Sezione con la camicia: N–M senza il permanente del nucleo	المقطع مع القميص: N–M دون الحمل الدائم للنواة
+Sezione con la camicia: taglio	المقطع مع القميص: القص
+Sezione di classe 4 senza sezione efficace	مقطع من الفئة 4 بدون مقطع فعّال
+Sezione {index}: non assegnata	المقطع {index}: غير مخصص
+Sezione {index}: proprietà non valide	المقطع {index}: خصائص غير صالحة
+Sezione {section}: quota o spessore non valido	المقطع {section}: الموضع أو السماكة غير صالحة
+Shell	قشرة
+Snellezza [-]	النحافة [-]
+Snellezza acciaio	نحافة الفولاذ
+Snellezza adimensionale [-]	النحافة اللابعدية [-]
+Snellezza adimensionale massima [-]	النحافة اللابعدية القصوى [-]
+Snellezza dell'anima [-]	نحافة الجذع [-]
+Snellezza massima [-]	النحافة القصوى [-]
+Snellezza massima dell'anima [-]	النحافة القصوى للجذع [-]
+Snellezza minima [-]	النحافة الدنيا [-]
+Snellezza: valore/limite	النحافة: القيمة/الحد
+Soddisfatta	مستوفى
+Solaio	بلاطة
+Sovrapposizione [m]	التراكب [m]
+Sovrapposizione minima [m]	أقل تراكب [m]
+Spessore [mm]	السماكة [mm]
+Spessore disponibile: {value} mm	السماكة المتاحة: {value} mm
+Spessore piastra [mm]	سماكة اللوح [mm]
+Spessore richiesto/presente [-]	السمك المطلوب/الموجود [-]
+Spessore richiesto: {value} mm	السماكة المطلوبة: {value} mm
+Spostamento di interpiano	انجراف ما بين الطوابق
+Stabilità a pressoflessione acciaio	استقرار الفولاذ تحت الضغط والانحناء
+Stabilità a pressoflessione legno	استقرار الخشب تحت الضغط والانحناء
+Stabilità a pressoflessione, metodo A: N, My e Mz	الاستقرار تحت الضغط والانحناء، الطريقة A: ‏N وMy وMz
+Stabilità acciaio	استقرار الفولاذ
+Stabilità c.a.	استقرار الخرسانة المسلحة
+Stabilità colonna legno	استقرار العمود الخشبي
+Stabilità trave legno	استقرار الجسر الخشبي
+Stabilità: carico assiale/capacità	الاستقرار: الحمل المحوري/السعة
+Stabilità: momento di secondo ordine e N–M	الاستقرار: عزم الرتبة الثانية وN–M
+Strato 1	الطبقة 1
+Supporto: area efficace di compressione non definita	الدعم: المساحة الفعالة للضغط غير محددة
+Supporto: resistenza di progetto non definita	الدعم: مقاومة التصميم غير محددة
+Supporto: sbalzo della piastra non definito	الدعم: بروز لوحة القاعدة غير محدد
+Svergolamento acciaio	الانبعاج الجانبي الالتوائي للفولاذ
+Svergolamento: momento/capacità	الانبعاج الجانبي الالتوائي: العزم/السعة
+T-STUB governante: {index}	عنصر T-STUB الحاكم: {index}
+Taglio c.a.	قص خرسانة مسلحة
+Taglio ciclico c.a.	القص الدوري للخرسانة المسلحة
+Taglio ciclico: contributi calcestruzzo, assiale e staffe	القص الدوري: مساهمات الخرسانة والقوة المحورية والأقواس
+Taglio e torsione c.a.	القص والالتواء للخرسانة المسلحة
+Taglio e torsione legno	القص والالتواء للخشب
+Taglio e torsione: interazione	القص والالتواء: التفاعل
+Taglio fuori piano [N]	القص خارج المستوى [N]
+Taglio nel pannello [N]	القص في اللوح [N]
+Taglio parete	قص الجدار
+Taglio per bullone: {value} kN	القص لكل برغي: {value} kN
+Taglio per tirafondo: {value} kN	القص لكل قضيب تثبيت: {value} kN
+Taglio resistente fuori piano [N]	مقاومة القص خارج المستوى [N]
+Taglio senza staffe: domanda/capacità	القص بدون أقواس: الطلب/السعة
+Taglio totale: {value} kN	إجمالي القص: {value} kN
+Taglio-compressione parete	القص والضغط للجدار
+Taglio-compressione: domanda/capacità	القص والضغط: الطلب/السعة
+Taglio/capacità [-]	القص/السعة [-]
+Taglio: domanda/capacità	القص: الطلب/السعة
+Tamponatura 1	الحشوة 1
+Tamponatura {index}: spessore connesso, peso o resistenza non validi	الحشوة {index}: السماكة المتصلة أو الوزن أو المقاومة غير صالحة
+Telai controventati: stabilità quando le diagonali si plasticizzano	الإطارات المكتفة: الاستقرار عند تلدن الأقطار
+Telai: colonna quando le travi si plasticizzano	الإطارات: العمود عند تلدن الكمرات
+Telai: momento, sforzo normale e taglio alla cerniera della trave	الإطارات: العزم والقوة المحورية والقص عند مفصل الكمرة
+Telai: stabilità della trave con la cerniera plastica	الإطارات: استقرار الكمرة مع المفصل اللدن
+Telai: taglio della colonna quando le travi si plasticizzano	الإطارات: قص العمود عند تلدن الكمرات
+Telaio	إطار
+Telaio dimostrativo	إطار توضيحي
+Telaio {n}	إطار {n}
+Tensione di distacco [Pa]	إجهاد الانفصال [Pa]
+Tensione equivalente [Pa]	الإجهاد المكافئ [Pa]
+Tensione resistente al distacco [Pa]	الإجهاد المقاوم للانفصال [Pa]
+Tensioni in esercizio c.a.	إجهادات الخدمة للخرسانة المسلحة
+Termine My [-]	حد My ‏[-]
+Termine Mz [-]	حد Mz ‏[-]
+Termine assiale [-]	حد القوة المحورية [-]
+Theta geometrico: asta {index} non valida	ثيتا الهندسية: العنصر {index} غير صالح
+Tipo apertura	نوع الفتحة
+Collegamento	وسيلة التثبيت
+Tirafondi: estrazione solo per aderenza; rifollamento non è simulato.	قضبان التثبيت: السحب بالترابط فقط؛ الضغط الجانبي غير محاكى.
+Tirafondi: resistenza di aderenza non definita	قضبان التثبيت: مقاومة الترابط غير محددة
+Torsione c.a.	التواء الخرسانة المسلحة
+Torsione: domanda/capacità	الالتواء: الطلب/السعة
+Trave	جائز
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali	كمرة التكتيف على شكل V: بعد تلدن الأقطار
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali, momenti d'estremità dell'analisi	كمرة التكتيف على شكل V: بعد تلدن الأقطار، عزوم الأطراف من التحليل
+Trave dei controventi a V: senza il sostegno delle diagonali	كمرة التكتيف على شكل V: دون سند الأقطار
+Trave dei controventi a V: senza il sostegno delle diagonali, momenti d'estremità dell'analisi	كمرة التكتيف على شكل V: دون سند الأقطار، عزوم الأطراف من التحليل
+Trave di accoppiamento muratura	جسر ربط البناء بالطوب
+Trave di accoppiamento: variazione e assiale alla base	جسر الربط: التغير والقوة المحورية عند القاعدة
+Travi	الجسور
+Travi dei controventi a V	كمرات التكتيف على شكل V
+Travi dei telai in acciaio	كمرات الإطارات الفولاذية
+Travi e colonne dei telai controventati	كمرات وأعمدة الإطارات المكتفة
+Trazione [N]	الشد [ن]
+Trazione nel muro ortogonale [N]	الشد في الجدار المتعامد [N]
+Trazione nella fascia [N]	الشد في الشريط [N]
+Trazione nodo	شد العقدة
+Trazione per T-STUB: {value} kN	الشد لكل T-STUB: {value} kN
+Trazione per bullone: {value} kN	الشد لكل برغي: {value} kN
+Trazione per tirafondo: {value} kN	الشد لكل قضيب تثبيت: {value} kN
+Trazione resistente [N]	مقاومة الشد [N]
+Trazione resistente del muro ortogonale [N]	مقاومة الشد للجدار المتعامد [N]
+Trazione resistente della fascia [N]	مقاومة الشد للشريط [N]
+Trazione totale: {value} kN	إجمالي الشد: {value} kN
+Trinomio portanza	ثلاثية قدرة التحمل
+Troppe barre nell'anteprima: aumenta il passo	عدد قضبان المعاينة كبير جداً: زد التباعد
+Troppe barre nell'armatura a taglio-punzonamento	عدد كبير جداً من القضبان في تسليح القص والثقب
+Troppe barre nell'armatura parete	عدد كبير جداً من القضبان في تسليح الجدار
+Troppe barre nella zona di barre aggiuntive	عدد القضبان كبير جدًا في منطقة القضبان الإضافية
+Unione 1	الاتصال 1
+Unione di forza 1	وصلة قوة 1
+Unione {index}: riferimento non valido	الوصلة {index}: مرجع غير صالح
+Utilizzo T-STUB: {value}	استغلال T-STUB: {value}
+Utilizzo compressione: {value}	استغلال الضغط: {value}
+Utilizzo estrazione: {value}	استغلال الاستخراج: {value}
+Utilizzo flessione piastra: {value}	استغلال انحناء اللوحة: {value}
+Utilizzo punzonamento: {value}	استغلال الثقب: {value}
+Utilizzo rifollamento: {value}	استغلال الانضغاط: {value}
+Utilizzo saldature: {value}	استغلال اللحام: {value}
+Utilizzo sezione netta: {value}	استغلال المقطع الصافي: {value}
+Utilizzo snervamento sezione lorda: {value}	استغلال خضوع المقطع الإجمالي: {value}
+Utilizzo strappo di blocco: {value}	استغلال تمزق الكتلة: {value}
+Utilizzo taglio nervature: {value}	استغلال قص الأضلاع: {value}
+Utilizzo taglio sezione lorda: {value}	استغلال القص للمقطع الإجمالي: {value}
+Utilizzo taglio sezione netta: {value}	استغلال القص للمقطع الصافي: {value}
+Utilizzo verticale [-]	الاستخدام الرأسي [-]
+Utilizzo: {value}	الاستغلال: {value}
+V [N]	V [N]
+V amplificato [N]	V المضخم [N]
+V capacità [N]	سعة V [N]
+V dalla progettazione in capacità [N]	V من التصميم بالسعة [N]
+V fessurazione diagonale [N]	V للتشقق القطري [N]
+V massima [N]	القص الأقصى [N]
+V minima [N]	القص الأدنى [N]
+Valore non finito: {entity} {index}	قيمة غير منتهية: {entity} {index}
+Vento	رياح
+Vento: coefficienti globali, per la struttura; rivestimenti e fissaggi richiedono i coefficienti locali cpe,10 e cpe,1, non applicati	الرياح: معاملات إجمالية للمنشأ؛ تتطلب الكسوات ومثبتاتها المعاملات الموضعية cpe,10 وcpe,1، وهي غير مطبقة
+Vento: cono o piramide senza coefficienti, gusci senza carico: {shells}	الرياح: مخروط أو هرم دون معاملات، قشريات دون حمل: {shells}
+Vento: cupola o cono con la sommità piana senza coefficienti, gusci senza carico: {shells}	الرياح: قبة أو مخروط بقمة مستوية دون معاملات، قشريات دون حمل: {shells}
+Vento: cupola su pianta poligonale senza coefficienti, gusci senza carico: {shells}	الرياح: قبة على مسقط مضلع دون معاملات، قشريات دون حمل: {shells}
+Vento: gusci senza carico: {shells}	الرياح: قشريات دون حمل: {shells}
+Vento: senza pressione interna, mancano le aperture o un coefficiente	الرياح: دون ضغط داخلي، تنقص الفتحات أو أحد المعاملات
+Verifica non disponibile per questa forma di sezione	التحقق غير متاح لشكل المقطع هذا
+Verifiche {code}	تحققات {code}
+Vincolo piastra {index}: riferimento non valido	مسند اللوح {index}: مرجع غير صالح
+Volta rinforzata: distacco per curvatura alla fessurazione della matrice	قبو مقوّى: الانفصال بسبب الانحناء عند تشقق المصفوفة
+Volta rinforzata: distacco sotto i carichi	قبو مقوّى: الانفصال تحت الأحمال
+Volta rinforzata: flessione con sforzo normale	قبو مقوّى: الانحناء مع القوة المحورية
+Volta rinforzata: taglio sulla parte compressa	قبو مقوّى: القص على الجزء المضغوط
+Von Mises: tensione equivalente/resistenza	فون ميزس: الإجهاد المكافئ/المقاومة
+Vy capacità [N]	سعة Vy [ن]
+Zone rinforzate fuori dalla parete	المناطق المقوّاة خارج الجدار
+Zona di barre aggiuntive inesistente	منطقة القضبان الإضافية غير موجودة
+Zona {n}	المنطقة {n}
+altezza del cordolo di sommità	ارتفاع الحزام العلوي
+altezza del plinto	ارتفاع القاعدة
+altezza della sezione	ارتفاع المقطع
+ancoraggio della rete alle estremità dell'architrave	تثبيت الشبكة عند طرفي العتبة
+ancoraggio della rete oltre gli estremi del tratto di volta	تثبيت الشبكة بعد طرفي جزء القبو
+ancoraggio insufficiente oltre il punto verificato	إرساء غير كافٍ بعد النقطة المفحوصة
+angolo d'attrito dei giunti	زاوية احتكاك الفواصل
+armatura a taglio	تسليح القص
+armatura longitudinale	تسليح طولي
+armatura longitudinale della camicia	التسليح الطولي للقميص
+armatura orizzontale	تسليح أفقي
+asta	عضو
+barre delle zone rinforzate non contate	قضبان المناطق المقوّاة غير محتسبة
+blocco	كتلة
+braccio interno dell'architrave, entro la luce e l'altezza della fascia	ذراع العزم الداخلي للعتبة، ضمن البحر وارتفاع الحزام
+capacità a flessione del collegamento colonna-fondazione	سعة انحناء وصلة العمود بالأساس
+capacità a flessione del collegamento del link	سعة انحناء وصلة الوصلة
+capacità a flessione del collegamento trave-colonna	سعة انحناء وصلة الكمرة والعمود
+capacità a sforzo normale del collegamento del link	السعة المحورية لوصلة الوصلة
+capacità a taglio del collegamento del link	سعة قص وصلة الوصلة
+capacità a taglio del collegamento trave-colonna	سعة قص وصلة الكمرة والعمود
+capacità a trazione dell'elemento teso della fascia	مقاومة الشد للعنصر المشدود في الحزام الحجري
+capacità dei collegamenti della diagonale	سعة وصلات القطر
+capacità del palo	قدرة الوتد
+capacità delle saldature degli irrigidimenti	سعة لحامات المقويات
+capacità portante	قدرة التحمل
+carico di pre-deformazione	حمل التشوه المسبق
+carico di progetto sull'architrave	الحمل التصميمي على العتبة
+carico distribuito	حمل موزع
+carico nodale	حمل عقدي
+carico sul bordo shell	حمل حافة القشرة
+carico superficiale	حمل سطحي
+carico termico	حمل حراري
+carico termico shell	حمل حراري للقشرة
+centro di curvatura della volta, fuori dal suo spessore	مركز انحناء القبو خارج سمكه
+classe di duttilità e q0 del link	فئة المطيلية وq0 للوصلة
+coefficiente del distacco intermedio	معامل الانفصال الوسيط
+compressione nel tratto di volta	الضغط في جزء القبو
+compressione permanente presente alla posa della camicia	الضغط الدائم الموجود عند تنفيذ القميص
+condizione di carico	حالة حمل
+confinamento, duttilità e scorrimento non verificati per le pareti di gusci	لم يتم التحقق من الحصر والمطيلية والانزلاق لجدران العناصر القشرية
+cordoli o catene ai piani	كمرات رابطة أو شدادات عند الطوابق
+cordolo o architrave resistente a flessione e ammorsato alle estremità, per il taglio della fascia	حزام ربط أو عتبة مقاومة للانحناء ومثبتة عند الطرفين، لقص الحزام الحجري
+dati mancanti o fuori dai limiti della norma	بيانات ناقصة أو خارج حدود الكود
+dell'analisi statica lineare	من التحليل الاستاتيكي الخطي
+di piano dell'analisi dinamica lineare	للطوابق من التحليل الديناميكي الخطي
+dimensione dei blocchi attraverso le strisce	بُعد الوحدات عبر الشرائط
+distanza degli irrigidimenti dall'estremità	مسافة المقويات من الطرف
+distanza minima tra le barre non definita	المسافة الدنيا بين القضبان غير محددة
+distanza tra i muri ortogonali	المسافة بين الجدران المتعامدة
+edificio esistente, per la camicia in cemento armato	مبنى قائم، للقميص الخرساني المسلح
+effetto dei compositi insieme a ciò che regge la fascia	أثر المواد المركبة مع ما يحمل الحزام الحجري
+effetto dei compositi insieme ad altri interventi sulla parete	تأثير المواد المركبة مع أعمال أخرى على الجدار
+elemento shell	عنصر قشرة
+faccia della volta con la rete	وجه القبو ذو الشبكة
+fascia in muratura alta {height} m, luce {span} m, sorretta da un cordolo o da un architrave ammorsato alle estremità	حزام حجري من البناء بارتفاع {height} م وبحر {span} م، يحمله حزام ربط أو عتبة مثبتة عند الطرفين
+fascia in muratura alta {height} m, luce {span} m: conta solo se la sorregge un cordolo o un architrave ammorsato alle estremità	حزام حجري بارتفاع {height} م وبحر {span} م: لا يُحتسب إلا إذا حمله حزام ربط أو عتبة مثبتة عند الطرفين
+fascia in sommità della parete e sua altezza	شريط أعلى الجدار وارتفاعه
+fascia tagliata da un livello, o senza una mesh regolare	حزام يقطعه أحد المستويات، أو بلا شبكة منتظمة
+fascia tra aperture sfalsate: la sua luce non è definita	حزام بين فتحات غير متحاذية: بحره غير محدد
+fattore di comportamento	معامل السلوك
+fuori dal suo piano una parete in muratura non ha cerniere	خارج مستواه ليس لجدار البناء مفاصل
+geometria del nucleo di confinamento non definita	شكل نواة التقييد غير محدد
+i dati della fascia non contano su un'asta che non è una trave di accoppiamento	بيانات الحزام الحجري لا تُحتسب لعنصر ليس كمرة ربط
+i dati della fascia non contano: il guscio non è tra due aperture né sopra una	بيانات الحزام الحجري لا تُحتسب: العنصر القشري ليس بين فتحتين ولا فوق إحداها
+il testo non dà una legge per la muratura con un rinforzo composito	لا يعطي النص قانونا للبناء ذي التقوية المركبة
+imperniature verticali del cordolo di sommità	أوتاد رأسية للحزام العلوي
+impostazioni del solutore	إعدادات الحلّال
+irrigidimenti del link	مقويات الوصلة
+irrigidimenti intermedi del link	المقويات الوسطية للوصلة
+istanza di blocco	مثيل كتلة
+kmod [-]	kmod [-]
+l'elemento teso della fascia non è tenuto alle estremità e non conta	العنصر المشدود في الحزام الحجري غير مثبت عند طرفيه ولا يُحتسب
+la compressione è quella a metà altezza di ogni fila di gusci	قوة الضغط هي القيمة عند منتصف ارتفاع كل صف من العناصر القشرية
+la parete in muratura non è, tra due livelli, un rettangolo di gusci a quattro nodi con aperture rettangolari	الجدار الحجري ليس بين مستويين مستطيلاً من عناصر قشرية رباعية العقد بفتحات مستطيلة
+la parete non è un rettangolo pieno di gusci a quattro nodi con armatura da parete	الجدار ليس مستطيلاً كاملاً من عناصر قشرية رباعية العقد بتسليح جدار
+la sovrapposizione delle barre non è trattenuta come chiede la norma	تراكب القضبان غير مثبت كما يطلب الكود
+la tensione verticale dei maschi accanto alla fascia è letta dai gusci, la minore dei due: {stress} MPa	الإجهاد الرأسي للأكتاف المجاورة للحزام الحجري مقروء من القشريات، وهو الأصغر بينهما: {stress} MPa
+larghezza della fascia in sommità	عرض الشريط العلوي
+le ali delle pareti che la incontrano non sono contate	لا تُحتسب أجنحة الجدران التي تلتقي به
+le verifiche dei gusci in muratura sono delle sole pareti verticali	فحوص العناصر القشرية من البناء الحجري للجدران الرأسية فقط
+legame rigido	رباط صلب
+lo sforzo normale non lascia resistenza a flessione alla muratura	لا تترك القوة المحورية للبناء مقاومة للانحناء
+lunghezza della fascia sui muri ortogonali e loro spessore	طول الشريط على الجدران المتعامدة وسماكتها
+lunghezza efficace di svergolamento tra i ritegni torsionali	الطول الفعال للانبعاج الجانبي بين مقيدات الالتواء
+lunghezza libera di inflessione	طول الانبعاج
+lunghezza nulla	طول معدوم
+lunghezze libere di inflessione	أطوال الانبعاج الحرة
+lunghezze libere di inflessione, o controventamento che impedisce lo sbandamento dei piani	أطوال الانبعاج الحرة، أو تكتيف يمنع الانزياح الجانبي للطوابق
+manca la faccia su cui stanno	الوجه الذي توجد عليه غير محدد
+manca la resistenza τ0 della muratura, o l'ingranamento e la resistenza dei blocchi se è regolare	مقاومة البناء τ0 غير معطاة، أو التشابك ومقاومة الوحدات إذا كان منتظما
+manca la tipologia della muratura esistente	نوع البناء القائم غير معطى
+mancano dati dell'armatura della muratura, o il testo non ne dà la legge	بيانات تسليح البناء الحجري ناقصة، أو أن النص لا يعطي قانونه
+mancano dati di ciò che regge la fascia	بيانات ما يسند الحزام الحجري ناقصة
+mancano le resistenze medie della muratura nuova	المقاومات المتوسطة للبناء الحجري الجديد غير متوفرة
+materiale	مادة
+materiale delle fibre sulla parete	مادة الألياف على الجدار
+materiale esistente, per la camicia in acciaio	مادة قائمة، للقميص الفولاذي
+materiale esistente, per lo stato della muratura	مادة قائمة، لحالة البناء
+materiali in esercizio	مواد حالة الخدمة
+mezzo di unione	أداة الربط
+misure del plinto	أبعاد القاعدة
+interventi del rinforzo della parete	أعمال تقوية الجدار
+modulo plastico intorno all'asse debole	معامل المقطع اللدن حول المحور الضعيف
+modulo plastico intorno all'asse forte	معامل المقطع اللدن حول المحور القوي
+momento di progetto della muratura sospesa sull'architrave	العزم التصميمي للبناء المعلق على العتبة
+muratura sotto un'apertura che poggia a terra: non è una fascia	بناء حجري تحت فتحة يستند إلى الأرض: ليس حزاماً
+nella forma del modo fondamentale	بشكل النمط الأساسي
+nodo	عقدة
+oblique alla rete	مائلة على الشبكة
+parete in muratura di {count} gusci, altezza libera {height} m	جدار حجري من {count} عناصر قشرية، الارتفاع الحر {height} م
+passo degli irrigidimenti intermedi	تباعد المقويات الوسطية
+pressione laterale limite del terreno sul palo	الضغط الجانبي الحدي للتربة على الركيزة
+q* limite [-]	q* الحدّي [-]
+q0 dell'asta [-]	q0 للعنصر [-]
+q0 dell'edificio [-]	q0 للمبنى [-]
+rapporto tra carichi orizzontali e verticali	نسبة الأحمال الأفقية إلى الرأسية
+resistenza a compressione data oltre la massima della tipologia: controllare che non contenga già i miglioramenti	مقاومة الضغط المعطاة تتجاوز أقصى قيمة للنوع: يجب التحقق من أنها لا تتضمن التحسينات بالفعل
+resistenza a compressione dei blocchi	مقاومة الضغط للوحدات
+resistenza a compressione della muratura lungo i giunti	مقاومة انضغاط البناء على طول الفواصل
+resistenza a trazione minima tra la matrice e il supporto della volta	أدنى مقاومة شد بين المصفوفة وسطح القبو
+resistenza dei muri ortogonali tirati dal pannello	مقاومة الجدران المتعامدة المشدودة من اللوح
+resistenza media dei blocchi	المقاومة المتوسطة للوحدات
+resistenze, copriferro e barre del pilastro dentro la camicia	مقاومات وغطاء وقضبان العمود داخل القميص
+riduzione di gruppo dei pali alla forza orizzontale, tra 0 e 1	تخفيض مجموعة الركائز تحت القوة الأفقية، بين 0 و1
+rinforzo composito non contato: non prosegue uguale fino ai due livelli, o il tratto è più basso che lungo	لم تُحتسب التقوية المركبة: لا تستمر متماثلة حتى المستويين، أو الجزء أطول من ارتفاعه
+rinforzo uguale sulle due facce	تقوية متماثلة على الوجهين
+schema dei controventi	ترتيب التكتيفات
+sezione	مقطع
+sezione rettangolare non valida	مقطع مستطيل غير صالح
+sovrapposizione del tessuto agli incroci del cordolo di sommità	تراكب النسيج عند تقاطعات الحزام العلوي
+spessore della camicia in cemento armato	سمك القميص الخرساني المسلح
+spessore della parete rettangolare	سمك الجدار المستطيل
+spessore e modulo elastico dello strato di regolarizzazione	سماكة طبقة التسوية ومعامل مرونتها
+spessore e resistenza della camicia in acciaio	سمك ومقاومة القميص الفولاذي
+spessore, materiale o copriferro cambiano lungo la stessa fila di gusci	تتغير السماكة أو المادة أو الغطاء الخرساني على طول صف العناصر القشرية نفسه
+spessore, materiale, stato o interventi cambiano nella stessa fascia	يتغير السمك أو المادة أو الحالة أو التدخلات في الحزام الحجري نفسه
+spettro di risposta	طيف الاستجابة
+spinta orizzontale sulla parete e sua altezza	الدفع الأفقي على الجدار وارتفاعه
+staffe della camicia	كانات القميص
+strisce di rinforzo della parete	شرائط تقوية الجدار
+strisce lungo l'asse dell'architrave	شرائط على طول محور العتبة
+strisce orizzontali o diagonali, non entrambe	شرائط أفقية أو قطرية، لا كلتاهما
+strisce verticali che chiudono il traliccio	شرائط رأسية تُغلق الجملون
+tensione di rottura	إجهاد الكسر
+tipo di blocco della muratura	نوع وحدات البناء
+tipologia materiale	نوع المادة
+coefficienti parziali del materiale	المعاملات الجزئية للمادة
+fattore di confidenza	معامل الثقة
+resistenza a taglio τ0 della muratura esistente	مقاومة القص τ0 للبناء القائم
+spessore, materiale, stato o interventi cambiano nella stessa parete in muratura lungo una linea spezzata	يتغير السمك أو المادة أو الحالة أو التدخلات في الجدار الحجري نفسه على طول خط منكسر
+tensione verticale media nei maschi accanto alla fascia	متوسط الإجهاد الرأسي في الأكتاف المجاورة للحزام الحجري
+tipologia plinto	نوع القاعدة
+tratto di parete in muratura di {count} gusci tra le quote {low} e {high} m, altezza libera {height} m	جزء من جدار حجري من {count} عناصر قشرية بين المنسوبين {low} و{high} م، الارتفاع الحر {height} م
+trazione di progetto dei carichi sopra l'architrave	قوة الشد التصميمية للأحمال فوق العتبة
+un livello taglia un guscio con carichi o vincoli tra il piede e la testa	يقطع أحد المستويات عنصراً قشرياً عليه أحمال أو مساند بين أسفله وأعلاه
+vincolo piastra	قيد البلاطة
+{count} bulloni	{count} براغٍ
+{element} e {other}: lavorano insieme nel modello, la norma considera le sole diagonali tese	{element} و{other}: يعملان معًا في النموذج، والكود يعتبر الأقطار المشدودة وحدها
+{element}: dati non validi per la verifica	{element}: بيانات غير صالحة للتحقق
+{element}: diagonale di un controvento a K, che incontra le altre su una colonna tra i suoi estremi: {clause} non lo ammette in una struttura dissipativa	{element}: قطر في تكتيف على شكل K يلتقي بالأقطار الأخرى على عمود بين طرفيه: {clause} لا يسمح به في منشأ مبدد للطاقة
+{element}: diametri, ancoraggi, sovrapposizioni e barre intermedie dell'armatura della muratura non verificati, non sono nei dati	{element}: أقطار تسليح البناء الحجري وإرساؤه ووصلاته وقضبانه الوسطية غير محققة، لأنها ليست في البيانات
+{element}: fasciatura sopra una camicia in cemento armato non considerata	{element}: لم يؤخذ في الحسبان اللف فوق القميص الخرساني المسلح
+{element}: fasciatura «{name}» non considerata: {reason}	{element}: لم يؤخذ التغليف «{name}» في الحسبان: {reason}
+{element}: fessure calcolate con il rapporto dei moduli dato, {given}, maggiore di {code} della norma: risultano più strette	{element}: حُسبت الشقوق بنسبة معاملي المرونة المعطاة {given}، وهي أكبر من {code} في الكود: فتكون أضيق
+{element}: flessione e taglio nel piano sono nelle leggi delle sue cerniere	{element}: الانحناء والقص في المستوى داخلان في قوانين مفاصله
+{element}: guscio secondario, i carichi verticali nella configurazione spostata non sono verificati	{element}: قشرة ثانوية، لم يُتحقق من الأحمال الرأسية في الوضع المُزاح
+{element}: i carichi verticali superano la capacità della cerniera	{element}: الأحمال الرأسية تتجاوز سعة المفصل
+{element}: i coefficienti degli interventi vanno confermati con prove sulla parete	{element}: يجب تأكيد معاملات الأعمال باختبارات على الجدار
+{element}: i dati non dicono la tipologia della struttura, q0 è confrontato con il massimo di tutte	{element}: البيانات لا تحدد نوع المنشأ، وقورن q0 بأكبر قيمة لجميع الأنواع
+{element}: il fattore q in direzione {axis} è di un materiale che il modello non ha	{element}: معامل السلوك q في الاتجاه {axis} يخص مادة لا يحتويها النموذج
+{element}: l'altra diagonale della croce non è nel modello, e il piano non si confronta nei due versi	{element}: القطر الآخر من التقاطع غير موجود في النموذج، ولا يُقارن الطابق في الاتجاهين
+{element}: l'armatura della muratura non conta in queste verifiche, conta per i maschi nuovi sotto sisma con la resistenza caratteristica delle barre	{element}: تسليح البناء الحجري لا يُحتسب في هذه التحققات، بل يُحتسب للأكتاف الجديدة تحت الزلزال مع المقاومة المميزة للقضبان
+{element}: la camicia in cemento armato non è riprogettata	{element}: لا يُعاد تصميم القميص الخرساني المسلح
+{element}: la camicia in cemento armato è verificata solo sui pilastri	{element}: يُتحقق من القميص الخرساني المسلح على الأعمدة فقط
+{element}: la duttilità dell'acciaio si verifica per travi, colonne e controventi	{element}: تُفحص مطيلية الفولاذ للجسور والأعمدة والتكتيفات
+{element}: le colonne non hanno momento resistente al nodo	{element}: ليس للأعمدة عزم مقاوم عند العقدة
+{element}: le verifiche dei gusci valgono solo per il cemento armato	{element}: فحوص العناصر القشرية مخصصة للخرسانة المسلحة فقط
+{element}: manca la posizione delle barre nello spessore, fuori piano conta la sola muratura	{element}: موضع القضبان في السماكة غير معطى، خارج المستوى يُحتسب البناء الحجري وحده
+{element}: mancano le legature tra le due reti	{element}: الروابط بين الشبكتين غير موجودة
+{element}: muratura esistente, le resistenze date sono prese come valori medi e divise per il fattore di confidenza {factor}	{element}: بناء قائم، تؤخذ المقاومات المعطاة كقيم متوسطة وتقسم على معامل الثقة {factor}
+{element}: muratura «{name}», resistenza a compressione per {compression} e a taglio per {shear}; l'analisi tiene i moduli elastici dati, che il codice moltiplica per {moduli}	{element}: بناء «{name}»، مقاومة الضغط مضروبة في {compression} والقص في {shear}؛ يحتفظ التحليل بمعاملات المرونة المعطاة التي يضربها الكود في {moduli}
+{element}: nessun'altra diagonale con cui formare una V	{element}: لا يوجد قطر آخر لتشكيل V
+{element}: nessuna trave in acciaio al vertice della V	{element}: لا توجد كمرة فولاذية عند رأس V
+{element}: nessuna trazione sismica nella diagonale	{element}: لا يوجد شد زلزالي في القطر
+{element}: q = {q} in direzione {axis} di una costruzione esistente supera {greatest}: va giustificato con la duttilità disponibile	{element}: ‏q = {q} في الاتجاه {axis} لمبنى قائم يتجاوز {greatest}: يجب تبريره بالممطولية المتاحة
+{element}: q è dato già composto, senza q0 e αu/α1: non è confrontato con quelli della norma	{element}: أُعطي q مركبًا دون q0 وαu/α1: لم يُقارن بقيم الكود
+{element}: resistenza dei blocchi non data, il limite del taglio è preso sulla resistenza della muratura	{element}: مقاومة الكتل غير معطاة، وحد القص مأخوذ على مقاومة البناء
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto senza la tipologia della muratura	{element}: التقوية «{name}» معيّنة، ولا يأخذها أي تحقق في الحسبان دون نوع البناء
+{element}: secondario, la duttilità per seguire gli spostamenti non è verificata	{element}: عنصر ثانوي، لم يُتحقق من الممطولية اللازمة لمتابعة الإزاحات
+{element}: taglio fuori piano di una fascia senza compressione, la sua resistenza non è definita	{element}: قص خارج المستوى لحزام حجري بلا ضغط، مقاومته غير معرّفة
+{element}: trave al vertice della V senza un appoggio per lato	{element}: كمرة عند رأس V دون مسند في كل جانب
+{element}: verifica non prevista per un pilastro con camicia in cemento armato	{element}: التحقق غير متوفر لعمود ذي قميص خرساني مسلح
+{element}: zona {n}: barre aggiuntive non contate: {reason}	{element}: المنطقة {n}: القضبان الإضافية غير محسوبة: {reason}
+{element}: {clause} chiede il confronto tra colonne e travi a ogni nodo, anche in sommità dell'ultima colonna	{element}: يشترط {clause} مقارنة الأعمدة بالكمرات عند كل عقدة، حتى عند قمة العمود الأخير
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica non regge	{element}: {clause} يعطي {capacity} kN، والنص المطبوع {printed} kN: بهذه القراءة لا يتحقق الشرط
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica regge	{element}: {clause} يعطي {capacity} kN، والنص المطبوع {printed} kN: بهذه القراءة يتحقق الشرط
+{element}: {data} non definito	{element}: {data} غير محدد
+{element}: {other} arriva sull'anima della colonna e il nodo non ha un pannello d'anima da verificare	{element}: يصل {other} إلى جذع العمود ولا يوجد في العقدة لوح جذع للتحقق منه
+{element}: è di un altro materiale e il suo momento resistente al nodo non è calcolato	{element}: من مادة أخرى ولا يُحسب عزمه المقاوم عند العقدة
+{element}: è inclinata tra due piani e non è di tipo controvento: le verifiche dei controventi non la vedono	{element}: مائل بين طابقين وليس من نوع التكتيف: لا تشمله تحققات التكتيف
+{face}, direzione {direction} dell'armatura	{face}، اتجاه التسليح {direction}
+{file} non contiene una norma utilizzabile: {why}	لا يحتوي {file} على كود تصميم قابل للاستخدام: {why}
+{name} [masse: {cases}]	{name} [الكتل: {cases}]
+{name} — copia	{name} — نسخة
+Analisi sismica	التحليل الزلزالي
+Analisi modale: manca il {missing}% della massa in direzione {axis}, tra i modi non calcolati possono essercene di dovuti	التحليل النمطي: ينقص {missing}% من الكتلة في الاتجاه {axis}، وقد يكون بعض الأنماط غير المحسوبة مطلوبًا
+Analisi modale: massa partecipante {total}% in direzione {axis}, meno di quanto richiede la norma	التحليل النمطي: الكتلة المشاركة {total}% في الاتجاه {axis}، أقل مما يطلبه الكود
+Analisi statica lineare non ammessa in direzione {axis}: T1 = {period} s o edificio irregolare in altezza	التحليل الساكن الخطي غير مسموح في الاتجاه {axis}: T1 = {period} ث أو مبنى غير منتظم في الارتفاع
+Periodo proprio {period} s in direzione {axis}, oltre i {last} s dello spettro: l'azione sismica non è definita	الدور الطبيعي {period} ث في الاتجاه {axis} يتجاوز {last} ث من الطيف: الفعل الزلزالي غير معرّف
+La norma non dà i limiti di spostamento di interpiano: non verificati	لا تحدد المدونة حدود الإزاحة بين الطوابق: لم يتم التحقق
+La norma non dice se allo stato limite {state} si verifica la resistenza: non verificata	لا تحدد المدونة ما إذا كانت المقاومة تُتحقق عند الحالة الحدية {state}: لم يتم التحقق
+La norma non dice quando è dovuta la componente verticale del sisma: non considerata	لا تحدد المدونة متى تلزم المركبة الرأسية للزلزال: لم تؤخذ في الاعتبار
+Secondo ordine in direzione {axis}, piano a quota {lower} m: θ = {theta}, serve un'analisi non lineare	الرتبة الثانية في الاتجاه {axis}، الطابق عند المنسوب {lower} م: θ = {theta}، يلزم تحليل لا خطي
+Piano a quota {lower} m: spostamento di interpiano o θ non calcolabili	الطابق عند المنسوب {lower} م: لا يمكن حساب الإزاحة بين الطوابق أو θ
+Nessun piano riconosciuto: spostamenti di interpiano e θ non verificati	لم يتم التعرف على أي طابق: الإزاحات بين الطوابق وθ غير متحقق منها
+Manca lo spettro dello stato limite per gli spostamenti di interpiano	طيف الحالة الحدية للإزاحات بين الطوابق مفقود
+Manca lo spettro {state}: resistenza sismica non verificata	الطيف {state} مفقود: المقاومة الزلزالية غير متحقق منها
+Condizione di carico {case}: ha carichi e manca tra le azioni dell'analisi sismica, non considerata	حالة الحمل {case}: تحتوي على أحمال وليست ضمن أفعال التحليل الزلزالي، غير مأخوذة في الاعتبار
+Isolatori: non considerati nelle verifiche	العوازل: غير مأخوذة في الاعتبار في التحققات
+Pushover: risultati non riportati nelle verifiche	التحليل الدفعي: النتائج غير منقولة إلى التحققات
+Analisi nel tempo: risultati non riportati nelle verifiche	تحليل السجل الزمني: النتائج غير منقولة إلى التحققات
+Analisi nel tempo	تحليل السجل الزمني
+smorzamento	التخميد
+{name}: la norma del progetto non dà ancoraggi e uncini, ferri non generati	{name}: كود المشروع لا يحدد أطوال الإرساء والخطافات، لم يتم إنشاء القضبان
+Ω massimo, {element} [-]	Ω الأقصى، {element} [-]
+Ω massimo/minimo [-]	Ω الأقصى/الأدنى [-]
+Ω minimo [-]	Ω الأدنى [-]
+Ω minimo {least} in direzione {way} e {own} in direzione {other}: tutta la struttura cresce con {least}, e le colonne che servono la direzione {other} crescono meno di quanto chiedono i suoi elementi dissipativi	أصغر Ω هو {least} في الاتجاه {way} و{own} في الاتجاه {other}: يزداد المنشأ كله بالقيمة {least}، وتزداد الأعمدة التي تخدم الاتجاه {other} أقل مما تطلبه عناصره المبددة للطاقة
+Ω minimo, {element} [-]	Ω الأدنى، {element} [-]
+θ [-]	θ [-]
+θ massimo [-]	θ الأقصى [-]
+χ minimo [-]	أدنى χ ‏[-]
+χLT [-]	χLT [-]
+SLC	SLC
+Manca lo spettro SLC: duttilità non verificata	طيف SLC مفقود: لم يتم التحقق من المطيلية
+Pushover in direzione {axis}: curva di capacità non determinabile	التحليل الدفعي في الاتجاه {axis}: تعذر تحديد منحنى السعة
+Pushover in direzione {axis}: nessun collasso entro un decimo dell'altezza	التحليل الدفعي في الاتجاه {axis}: لا انهيار حتى عُشر الارتفاع
+Pushover in direzione {axis}: servono le forze di piano dell'analisi dinamica, non determinabili	التحليل الدفعي في الاتجاه {axis}: قوى الطوابق من التحليل الديناميكي مطلوبة ويتعذر تحديدها
+Pushover in direzione {axis}, piano a quota {lower} m: θ = {theta}, effetti del secondo ordine non inclusi	التحليل الدفعي في الاتجاه {axis}، الطابق على ارتفاع {lower} م: θ = {theta}، تأثيرات الرتبة الثانية غير مشمولة
+Pushover: componente verticale non considerata	التحليل الدفعي: المركبة الرأسية غير مأخوذة في الاعتبار
+Pushover: struttura deformabile torsionalmente, manca la distribuzione adattiva	التحليل الدفعي: منشأ مرن التوائيًا، التوزيع التكيفي مفقود
+La norma non dà le regole dell'analisi statica non lineare: non eseguita	لا يعطي الكود قواعد التحليل الاستاتيكي غير الخطي: لم يُنفَّذ
+Pushover: la norma non dice quando serve la distribuzione adattiva, non verificato	الدفع التدريجي: لا يحدد الكود متى يلزم التوزيع التكيفي، لم يُتحقق منه
+Pushover: spostamento richiesto/ultimo	التحليل الدفعي: الإزاحة المطلوبة/القصوى
+Cerniera plastica: rotazione/rotazione ultima	المفصل اللدن: الدوران/الدوران الأقصى
+Spostamento richiesto [m]	الإزاحة المطلوبة [m]
+Spostamento ultimo [m]	الإزاحة القصوى [m]
+Periodo T* [s]	الدور T* [s]
+Rotazione [rad]	الدوران [rad]
+Rotazione ultima [rad]	الدوران الأقصى [rad]
+q* [-]	q* [-]
+Norma	كود التصميم
+Pushover in direzione {axis}: un'estremità della pianta non segue il moto dell'edificio, curva non determinabile	تحليل الدفع في الاتجاه {axis}: أحد أطراف المسقط لا يتبع حركة المبنى، المنحنى غير قابل للتحديد
+Pushover: livello a quota {level} m considerato torrino, non usato come punto di controllo	تحليل الدفع: المستوى عند المنسوب {level} م اعتُبر برجًا صغيرًا، ولم يُستخدم كنقطة تحكم
+Punto di controllo x [m]	نقطة التحكم x [m]
+Punto di controllo y [m]	نقطة التحكم y [m]
+il testo non dà una legge completa per questo elemento	النص لا يعطي قانونًا كاملًا لهذا العنصر
+asse di flessione fuori dagli assi globali	محور الانحناء خارج المحاور العامة
+luce di taglio non determinabile	تعذر تحديد بحر القص
+la norma non dà le deformazioni limite del calcestruzzo	لا يحدد الكود الانفعالات الحدية للخرسانة
+la norma non dà le rotazioni delle cerniere	لا يحدد الكود دورانات المفاصل
+la sezione non ha riserva plastica dopo lo snervamento	لا يملك المقطع احتياطيًا لدنًا بعد الخضوع
+Cerniere dell'asta {member} non ricavabili dalla sezione: {reason}	مفاصل العنصر {member} لا يمكن استنتاجها من المقطع: {reason}
+Cerniere dell'asta {member}: legge del verso più debole usata in entrambi i versi	مفاصل العنصر {member}: استُخدم قانون الاتجاه الأضعف في كلا الاتجاهين
+Rotazione rispetto alla corda: domanda/capacità	دوران الوتر: الطلب/السعة
+Cerniere dell'asta {member}: con N = {force} kN nel pushover My o θu variano del {change}%, legge ricavata per i carichi verticali	مفاصل العنصر {member}: مع N = {force} kN في التحليل الدفعي تتغير My أو θu بنسبة {change}%، والقانون مأخوذ للأحمال الرأسية
+Cerniere dell'asta {member}: con N = {force} kN nel pushover la sezione non dà una legge, usata quella dei carichi verticali	مفاصل العنصر {member}: مع N = {force} kN في التحليل الدفعي لا يعطي المقطع قانونًا، ويُستعمل قانون الأحمال الرأسية
+Materiali diversi con lo stesso nome, valori salvati non riportati: {names}	مواد مختلفة بالاسم نفسه، القيم المحفوظة لم تُنقل: {names}
+tipologia rinforzo parete	نوع تقوية الجدار
+materiale FRCM	مادة FRCM
+strati e facce del rinforzo FRCM	طبقات وأوجه تقوية FRCM
+coefficiente di amplificazione FRCM	معامل تضخيم FRCM
+livello	مستوى
+Dati salvati non riportati, elementi cambiati o non più nel progetto: {names}	بيانات محفوظة لم تُنقل، عناصر تغيّرت أو لم تعد في المشروع: {names}
+Elementi allungati, dati estesi con i valori dell'estremo più vicino: {names}	عناصر ازداد طولها، مُدّت البيانات بقيم أقرب طرف: {names}
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto	{element}: التقوية «{name}» معيّنة ولا يأخذها أي تحقق في الاعتبار
+Fasciatura 1	تغليف 1
+tipologia della fasciatura	نوع التغليف
+materiale della fasciatura	مادة التغليف
+strati della fasciatura	طبقات التغليف
+larghezza e passo delle strisce	عرض الشرائط وتباعدها
+Resistenza del nucleo confinato [Pa]	مقاومة اللب المحصور [Pa]
+V della fasciatura [N]	V للتغليف [N]
+Vy della fasciatura [N]	Vy للتغليف [N]
+{element}: fasciatura «{name}» con dati mancanti o fuori dai limiti di applicazione; la verifica è quella senza	{element}: التغليف «{name}» ببيانات ناقصة أو خارج حدود التطبيق؛ التحقق هو من دونه
+La norma non dice quanta massa devono avere i modi: non verificata	لا يذكر الكود مقدار الكتلة المطلوبة للأنماط: لم يتم التحقق
+La norma non dice quando è ammessa l'analisi statica lineare: non verificato	لا يذكر الكود متى يُسمح بالتحليل الاستاتيكي الخطي: لم يتم التحقق
+La norma non dà i limiti di θ: effetti del secondo ordine non verificati	لا يعطي الكود حدود θ: لم يتم التحقق من تأثيرات الرتبة الثانية
+Legno: frecce istantanea, finale e netta; scelta della libreria: L/250 per la netta, che la norma non limita	الخشب: الترخيم اللحظي والنهائي والصافي؛ اختيار هذه المكتبة: L/250 للصافي الذي لا يحدّه الكود
+Scorrimento, quota delle barre inclinate: manca l'altezza della parete	الانزلاق، حصة القضبان المائلة: ارتفاع الجدار غير متوفر
+Inclinate sufficienti [-]	القضبان المائلة كافية [-]
+Inclinate richieste [-]	القضبان المائلة مطلوبة [-]
+lw data, sostituita da quella del modello [m]	lw المُدخل، استُبدل بقيمة النموذج [m]
+bw dato, sostituito da quello del modello [m]	bw المُدخل، استُبدل بقيمة النموذج [m]
+Passo dei giunti della muratura non dato: tensione di distacco ridotta al {percent} %	لم يُعطَ تباعد فواصل المبنى الحجري: خُفِّض إجهاد الانفصال إلى {percent} %
+{element}: {clause} non dà γRd per il taglio delle pareti in questa classe di duttilità: {factor} è una scelta della libreria	{element}: لا يعطي {clause} قيمة γRd لقص الجدران في فئة المطيلية هذه: {factor} اختيار من المكتبة
+{element}: nessuna verifica per il suo materiale	{element}: لا يوجد تحقق لمادته
+{element}: interazione fra taglio e torsione non scritta per le pareti dissipative	{element}: تفاعل القص والالتواء غير مكتوب للجدران المبددة للطاقة
+{element}: flessione fuori piano senza compressione, l'eccentricità non è definita	{element}: انحناء خارج المستوى دون ضغط، اللامركزية غير معرّفة
+{element}: rotazione differenziale fra plinti non calcolata	{element}: الدوران التفاضلي بين القواعد غير محسوب
+curva di instabilità	منحنى الانبعاج
+stratigrafia	التتابع الطبقي
+tensione di snervamento	إجهاد الخضوع
+dati di cedimento	بيانات الهبوط
+modulo edometrico	المعامل الأودومتري
+Capacità orizzontale palo	القدرة الأفقية للخازوق
+{element}: non richiesta: {check}	{element}: غير مطلوبة: {check}
+{element}: palo inclinato, resistenza alla forza orizzontale non calcolata	{element}: خازوق مائل، مقاومة القوة الأفقية غير محسوبة
+{element}: palo diviso in più elementi, resistenza alla forza orizzontale non calcolata	{element}: خازوق مقسوم إلى عدة عناصر، مقاومة القوة الأفقية غير محسوبة
+{element}: terreno non uniforme lungo il palo, resistenza alla forza orizzontale non calcolata	{element}: تربة غير متجانسة على طول الخازوق، مقاومة القوة الأفقية غير محسوبة
+dati geotecnici del palo	البيانات الجيوتقنية للخازوق
+vincolo di testa del palo	تقييد رأس الخازوق
+momento plastico del palo	العزم اللدن للخازوق
+peso efficace del terreno	الوزن الفعال للتربة
+coesione non drenata del terreno	التماسك غير المصرف للتربة
+Palo corto [N]	خازوق قصير [N]
+Palo intermedio [N]	خازوق متوسط [N]
+Palo lungo [N]	خازوق طويل [N]
+Braccio [m]	ذراع [m]
+Capacità [N]	القدرة [N]
+{element}: taglio dell'analisi, la progettazione in capacità della muratura armata non è dichiarata	{element}: القص من التحليل، التصميم بالسعة للبناء الحجري المسلح غير مصرح به
+{element}: taglio fuori piano di una muratura armata fessurata, la sua resistenza non è definita	{element}: قص خارج المستوى لبناء حجري مسلح متشقق، مقاومته غير معرّفة
+{element}: αu/α1 = {ratio}, oltre {limit} deve venire da un'analisi statica non lineare	{element}: αu/α1 = {ratio}، ما زاد على {limit} يجب أن ينتج عن تحليل ساكن لاخطي

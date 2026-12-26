@@ -1,0 +1,21 @@
+[package]
+name = "bimopen-structure"
+description = "Structural analysis and code checks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bimopen-structure-mechanics = { path = "../structure-mechanics" }
+bimopen-structure-norm-api = { path = "../structure-norm-api" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+bimopen-structure-norm-eurocode = { path = "../structure-norm-eurocode" }
+bimopen-structure-norm-ntc2018 = { path = "../structure-norm-ntc2018" }
+bimopen-structure-norm-sample = { path = "../structure-norm-sample" }

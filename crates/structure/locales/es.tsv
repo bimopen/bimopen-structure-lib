@@ -1,0 +1,1034 @@
+Acciaio	Acero
+Acciaio per armature	Acero para armaduras
+Altezza [mm]	Alto [mm]
+Altezza richiesta/presente [-]	Altura requerida/existente [-]
+Amplificazione [-]	Amplificación [-]
+Amplificazione del sisma [-]	Amplificación del sismo [-]
+Angolo [°]	Ángulo [°]
+Angolo asola [°]	Ángulo de la ranura [°]
+Aperture saldate	Aberturas soldadas
+Aperture saldate: {count}	Aberturas soldadas: {count}
+Architrave rinforzato: momento della muratura sospesa/capacità	Dintel reforzado: momento de la fábrica suspendida/capacidad
+Architrave rinforzato: trazione dei carichi sovrastanti con il momento/capacità	Dintel reforzado: tracción de las cargas superiores con el momento/capacidad
+Area aperture saldate: {value} mm²	Área de aberturas soldadas: {value} mm²
+Area di gola: {value} mm²	Área de garganta: {value} mm²
+Area di taglio Anv: {value} mm²	Área de cortante Anv: {value} mm²
+Area di taglio delle nervature: {value} mm²	Área de cortante de los rigidizadores: {value} mm²
+Area efficace [m²]	Área eficaz [m²]
+Area efficace fondazione	Área eficaz de cimentación
+Area netta: {value} mm²	Área neta: {value} mm²
+Area resistente/lorda [-]	Área resistente/bruta [-]
+Area tesa Ant: {value} mm²	Área de tracción Ant: {value} mm²
+Armatura longitudinale [m²]	Armadura longitudinal [m²]
+Asola	Ranura soldada
+Asta governante: {name}	Elemento gobernante: {name}
+Asta per compressione: {name}	Elemento para compresión: {name}
+Asta {index}: altezza geometrica non valida per theta	Elemento {index}: altura geométrica no válida para theta
+Asta {index}: estremi duplicati dell'asta {previous}	Barra {index}: extremos duplicados de la barra {previous}
+Asta {index}: fondazione elastica non valida	Barra {index}: cimentación elástica no válida
+Asta {index}: lunghezza nulla	Barra {index}: longitud nula
+Asta {index}: pre-deformazione su elemento non biella	Barra {index}: predeformación en un elemento que no es barra articulada
+Asta {index}: riferimenti non validi	Barra {index}: referencias no válidas
+Asta {index}: spostamenti o sollecitazioni non validi per theta	Elemento {index}: desplazamientos o esfuerzos no válidos para theta
+Asta {index}: taglio orizzontale nullo, theta non definito	Elemento {index}: cortante horizontal nulo, theta no definido
+Asta {member}: condizioni di estremità non supportate dal controllo di Eulero	Barra {member}: condiciones de extremo no admitidas por la comprobación de Euler
+Asta {member}: lunghezza nulla	Barra {member}: longitud nula
+Asta {member}: {error}	Barra {member}: {error}
+Asta {name}: ancoraggio alla base non disegnato, manca la fondazione sotto il nodo	Barra {name}: anclaje en la base no dibujado, no hay cimentación bajo el nudo
+Asta {name}: dati del calcestruzzo o dell'acciaio mancanti, ferri non generati	Barra {name}: faltan datos del hormigón o del acero, armaduras no generadas
+Asta {name}: ferri piegati a taglio non disegnati, la loro posizione non è nei dati	Barra {name}: barras levantadas a cortante no dibujadas, su posición no está en los datos
+Asta {name}: sezione non rettangolare o non valida, ferri non generati	Barra {name}: sección no rectangular o no válida, armaduras no generadas
+Aste	Barras
+Avviso	Advertencia
+Azioni combinate legno	Acciones combinadas madera
+Azioni nel piano muratura	Acciones en el plano de mampostería
+Base del pilastro: N–M con Mc,Rd della sommità	Base del pilar: N–M con Mc,Rd de la cabeza
+Biella	Barra de celosía
+Diametro del vuoto [mm]	Diámetro del hueco [mm]
+Blocco	Bloque
+Bottone	Tapón soldado
+Bullone {bolt}: fascia di rispetto interferente con la nervatura {rib}	Perno {bolt}: zona de respeto interfiere con el rigidizador {rib}
+Bullone {index}: distanza dal bordo oltre il massimo	Perno {index}: distancia al borde superior al máximo
+Bullone {index}: fascia di rispetto oltre il bordo della piastra	Perno {index}: zona de respeto fuera del borde de la placa
+Bullone {index}: interasse insufficiente rispetto al foro precedente	Perno {index}: separación insuficiente respecto al agujero anterior
+Bullone {index}: interasse oltre il massimo	Perno {index}: separación superior al máximo
+Bullone {index}: posizione fuori dalla piastra	Perno {index}: posición fuera de la placa
+C30/37 — valori dimostrativi	C30/37 — valores de demostración
+Calcestruzzo	Hormigón
+Capacità [N·m]	Capacidad [N·m]
+Capacità [Pa]	Capacidad [Pa]
+Capacità assiale [N]	Capacidad axial [N]
+Capacità assiale palo	Capacidad axial pilote
+Capacità dei piatti di rinforzo [N]	Capacidad de las chapas de refuerzo [N]
+Capacità per instabilità [N]	Capacidad por inestabilidad [N]
+Capacità plastica [N]	Capacidad plástica [N]
+Capacità richiesta [N]	Capacidad requerida [N]
+Capacità richiesta [N·m]	Capacidad requerida [N·m]
+Capriata 1	Cercha 1
+Carico concentrato muratura	Carga concentrada en mampostería
+Carico concentrato sull'elemento {element}: la posizione deve stare tra inizio e fine	Carga puntual en el elemento {element}: la posición debe estar entre el inicio y el fin
+Carico concentrato: l'elemento {element} non ha aste nel modello di calcolo	Carga puntual: el elemento {element} no tiene barras en el modelo de cálculo
+Carico concentrato: la condizione di carico {case} non esiste	Carga puntual: el caso de carga {case} no existe
+Carico distribuito {index}: riferimento o valore non valido	Carga distribuida {index}: referencia o valor no válido
+Carico nodale {index}: riferimento o valore non valido	Carga nodal {index}: referencia o valor no válido
+Carico sul bordo shell {index}: riferimento o valore non valido	Carga de borde de elemento {index}: referencia o valor no válido
+Carico superficiale {index}: riferimento o valore non valido	Carga superficial {index}: referencia o valor no válido
+Carico termico shell {index}: riferimento o valore non valido	Carga térmica de elemento {index}: referencia o valor no válido
+Carico termico {index}: riferimento o valore non valido	Carga térmica {index}: referencia o valor no válido
+Caso {n}	Caso {n}
+Cedimento differenziale	Asiento diferencial
+Cedimento fondazione	Asiento de cimentación
+Cedimento {index}: grado di libertà non vincolato	Asiento {index}: grado de libertad no restringido
+Cedimento {index}: riferimento o valore non valido	Asiento {index}: referencia o valor no válido
+Cerniere dell'asta {member}: camicia in acciaio non contata nelle rotazioni: {reason}	Rótulas de la barra {member}: encamisado de acero no contado en las rotaciones: {reason}
+Circolare	Circular
+Classe del bullone non riconosciuta: {class}	Clase de perno no reconocida: {class}
+Classe della sezione [-]	Clase de la sección [-]
+Classe massima [-]	Clase máxima [-]
+Coefficiente [-]	Coeficiente [-]
+Collegamenti bullonati: area resistente della diagonale	Uniones atornilladas: área resistente de la diagonal
+Collegamenti colonna-fondazione in acciaio	Uniones pilar-cimentación de acero
+Collegamenti dei link in acciaio	Uniones de los links
+Collegamenti del link: momento	Uniones del link: momento
+Collegamenti del link: sforzo normale	Uniones del link: axil
+Collegamenti del link: taglio	Uniones del link: cortante
+Collegamenti delle diagonali	Uniones de las diagonales
+Collegamenti trave-colonna in acciaio	Uniones viga-pilar de acero
+Collegamenti trave-colonna: cerniera della trave/capacità a flessione	Uniones viga-pilar: rótula de la viga/capacidad a flexión
+Collegamenti trave-colonna: cerniera della trave/capacità a taglio	Uniones viga-pilar: rótula de la viga/capacidad a cortante
+Collegamenti: plasticizzazione della diagonale/capacità	Uniones: plastificación de la diagonal/capacidad
+Collegamento colonna-fondazione: cerniera della colonna/capacità	Unión pilar-cimentación: rótula del pilar/capacidad
+Colonna 1	Perfil 1
+Colonne dei telai in acciaio	Pilares de los pórticos de acero
+Combinazione {index}: vuota o con riferimenti non validi	Combinación {index}: vacía o con referencias no válidas
+Combinazione {n}	Combinación {n}
+Completo ripristino: taglio lordo	Penetración completa: cortante bruto
+Completo ripristino: taglio netto	Penetración completa: cortante neto
+Completo ripristino: trazione lorda	Penetración completa: tracción bruta
+Completo ripristino: trazione netta	Penetración completa: tracción neta
+Compressione nodo	Compresión del nudo
+Compressione sismica c.a.	Compresión sísmica HA
+Compressione sismica: domanda/capacità	Compresión sísmica: demanda/capacidad
+Compressione totale: {value} kN	Compresión total: {value} kN
+Condizione di carico non valida: {case}	Caso de carga no válido: {case}
+Condizione: {name}	Condición: {name}
+Confinamento al posto della duttilità c.a.	Confinamiento en lugar de ductilidad HA
+Confinamento parete	Confinamiento del muro
+Confinamento: richiesta/capacità	Confinamiento: demanda/capacidad
+Controventi eccentrici: sforzo normale quando i link si plasticizzano	Arriostramientos excéntricos: axil cuando los links plastifican
+Controvento	Arriostramiento
+Copriferro minimo [m]	Recubrimiento mínimo [m]
+Cordolo di sommità con FRCM: flessione fuori piano	Zuncho de coronación con FRCM: flexión fuera del plano
+Cordolo di sommità con FRCM: sovrapposizione agli incroci	Zuncho de coronación con FRCM: solape en los encuentros
+Cordolo di sommità con FRCM: taglio fuori piano	Zuncho de coronación con FRCM: cortante fuera del plano
+Cordolo di sommità con FRCM: trazione	Zuncho de coronación con FRCM: tracción
+Corona circolare	Corona circular
+Curvatura parete	Curvatura del muro
+Curvatura: domanda/capacità	Curvatura: demanda/capacidad
+Dati dell'armatura a taglio-punzonamento non validi	Datos de armadura de punzonamiento no válidos
+Dati dell'armatura di base non validi	Datos de armadura básica no válidos
+Dati dell'armatura parete non validi	Datos de armadura de muro no válidos
+Dati dell'irrigiditore longitudinale non validi	Datos del rigidador longitudinal no válidos
+Dati di calcolo del progetto non leggibili: {detail}	Los datos de cálculo del proyecto no se pueden leer: {detail}
+Dati di calcolo in formato {found}: questa versione legge il formato {supported}	Datos de cálculo en formato {found}: esta versión lee el formato {supported}
+Dati di calcolo non scrivibili nel progetto: {detail}	Los datos de cálculo no se pueden escribir en el proyecto: {detail}
+Dati della zona di barre aggiuntive non validi	Datos no válidos de la zona de barras adicionales
+Dati non validi per le verifiche dei bulloni	Datos no válidos para las verificaciones de pernos
+Dato di domanda non disponibile nel report	Dato de solicitación no disponible en el informe
+Deformabilità acciaio	Aptitud al servicio acero
+Deformabilità c.a.	Aptitud al servicio HA
+Deformabilità legno	Aptitud al servicio madera
+Deformabilità: freccia totale e finale	Aptitud al servicio: flecha total y final
+Dettagli di armatura c.a.	Detalles de armado HA
+Dettagli di armatura della muratura	Detalles de armado de la fábrica
+Dettagli di armatura: {rule}	Detalles de armado: {rule}
+Diagonali cicliche c.a.	Diagonales cíclicas HA
+Diagonali cicliche: richiesta e capacità	Diagonales cíclicas: demanda y capacidad
+Diagonali dissipative: Ω massimo/minimo su limite	Diagonales disipativas: Ω máximo/mínimo sobre el límite
+Diagonali nell'analisi	Diagonales en el análisis
+Diagonali tese in un verso, area sul piano [m²]	Diagonales traccionadas en un sentido, área en planta [m²]
+Diagonali tese nei due versi in direzione {way}, piano da {lower} a {upper} m	Diagonales traccionadas en los dos sentidos en dirección {way}, planta de {lower} a {upper} m
+Diagonali tese nell'altro verso, area sul piano [m²]	Diagonales traccionadas en el otro sentido, área en planta [m²]
+Diametro apertura [mm]	Diámetro de abertura [mm]
+Diametro medio dm: {value} mm	Diámetro medio dm: {value} mm
+Differenza massima [-]	Diferencia máxima [-]
+Differenza sulla somma [-]	Diferencia sobre la suma [-]
+Disegno esecutivo	Plano de ejecución
+Distanza presente/massima [-]	Distancia existente/máxima [-]
+Documento geometrico: le verifiche normative dei componenti non sono eseguite.	Documento geométrico: no se ejecutan comprobaciones normativas de los componentes.
+Domanda [N]	Solicitación [N]
+Durabilità	Durabilidad
+Durabilità 1	Durabilidad 1
+Durabilità: copriferro minimo/copriferro	Durabilidad: recubrimiento mínimo/recubrimiento
+Duttilità acciaio	Ductilidad acero
+Duttilità dei controventi: classe, snellezza e spessori	Ductilidad de los arriostramientos: clase, esbeltez y espesores
+Duttilità parete	Ductilidad del muro
+Duttilità: classe e rapporto assiale	Ductilidad: clase y relación axial
+Duttilità: fattore di curvatura richiesto	Ductilidad: factor de curvatura requerido
+Duttilità: q0 dell'edificio/q0 dell'asta	Ductilidad: q0 del edificio/q0 de la barra
+Eccentricità X [m]	Excentricidad X [m]
+Eccentricità Y [m]	Excentricidad Y [m]
+Eccentricità [m]	Excentricidad [m]
+Edificio	Edificio
+Edificio in muratura	Edificio de fábrica
+Elementi T-STUB	Elementos T-STUB
+Elementi secondari	Elementos secundarios
+Elementi secondari: i collegamenti con gli altri elementi non sono verificati	Elementos secundarios: las uniones con los demás elementos no se verifican
+Elementi secondari: in questa analisi hanno la loro rigidezza e resistono al sisma come gli altri	Elementos secundarios: en este análisis tienen su rigidez y resisten el sismo como los demás
+Elementi secondari: in una costruzione esistente si trascurano solo se il loro contributo è favorevole, non verificato	Elementos secundarios: en una construcción existente se desprecian solo si su contribución es favorable, no verificado
+Elementi secondari: la loro quota di resistenza alle azioni orizzontali non è calcolata	Elementos secundarios: su cuota de resistencia a las acciones horizontales no se calcula
+Elementi secondari: la regolarità dichiarata va giudicata contando anche loro, non verificato	Elementos secundarios: la regularidad declarada debe juzgarse contándolos también, no verificado
+Elementi secondari: quota di rigidezza del piano a quota {lower} m non calcolabile	Elementos secundarios: cuota de rigidez de la planta a cota {lower} m no calculable
+Elementi secondari: rigidezza/limite	Elementos secundarios: rigidez/límite
+Errore	Error
+Esercizio: ampiezza delle fessure	Servicio: abertura de fisuras
+Esercizio: deformazione massima	Servicio: deformación máxima
+Esercizio: tensioni di calcestruzzo e acciaio	Servicio: tensiones de hormigón y acero
+Esito: {result}	Resultado: {result}
+Eurocodici	Eurocódigos
+Faccia inferiore	Cara inferior
+Faccia superiore	Cara superior
+Falda	Pendiente
+Fattore 1	Factor 1
+Fattore di comportamento [-]	Factor de comportamiento [-]
+Fattore di comportamento massimo [-]	Factor de comportamiento máximo [-]
+Fessurazione c.a.	Fisuración HA
+Fine cordone [%]	Fin del cordón [%]
+Fondazione	Cimentación
+Fondazione: area efficace (informativo)	Cimentación: área eficaz (informativo)
+Fondazione: cedimento totale/limite	Cimentación: asiento total/límite
+Fondazione: coesione + sovraccarico + peso	Cimentación: cohesión + sobrecarga + peso
+Fondazione: eccentricità oltre il dominio efficace	Cimentación: excentricidad fuera del dominio efectivo
+Fondazione: momento ribaltante/stabilizzante	Cimentación: momento de vuelco/estabilizador
+Fondazione: momento senza compressione verticale	Cimentación: momento sin compresión vertical
+Fondazione: pressione massima/capacità	Cimentación: presión máxima/capacidad
+Fondazione: pressione media/capacità	Cimentación: presión media/capacidad
+Fondazione: scorrimento sul piano di posa	Cimentación: deslizamiento en el plano de apoyo
+Fondazione: sollevamento, il terreno non reagisce a trazione	Cimentación: levantamiento, el terreno no resiste tracción
+Fondazioni: rotazione differenziale/limite	Cimentaciones: rotación diferencial/límite
+Forma della piastra	Forma de la placa
+Forza verticale delle diagonali [N]	Fuerza vertical de las diagonales [N]
+Freccia massima	Desplazamiento máximo
+Geometria del disegno delle nervature non valida	Geometría del dibujo de nervaduras no válida
+Geometria della parete non valida per l'armatura	Geometría del muro no válida para la armadura
+Geometria della piastra non valida per l'anteprima	Geometría de lámina no válida para la vista previa
+Gerarchia acciaio	Jerarquía acero
+Gerarchia c.a.	Jerarquía HA
+Gerarchia delle resistenze: azione sismica non distinta dai carichi verticali in questa analisi	Diseño por capacidad: este análisis no distingue la acción sísmica de las cargas verticales
+Gerarchia: colonne e travi	Jerarquía: pilares y vigas
+Gerarchia: colonne e travi in acciaio	Jerarquía: pilares y vigas de acero
+Gruppo {n}	Grupo {n}
+Guscio {index}: area nulla	Elemento {index}: área nula
+Guscio {index}: fondazione elastica non valida	Elemento {index}: cimentación elástica no válida
+Guscio {index}: riferimenti non validi	Elemento {index}: referencias no válidas
+Guscio {index}: servono quattro nodi di una parete rettangolare verticale	Elemento shell {index}: se requieren cuatro nodos de un muro rectangular vertical
+Guscio {index}: spessore non valido	Elemento {index}: espesor no válido
+Guscio {index}: vertici non complanari	Elemento {index}: vértices no coplanarios
+Guscio {name}: geometria non valida, rete non generata	Lámina {name}: geometría no válida, malla no generada
+Guscio {name}: zone rinforzate della parete non disegnate	Lámina {name}: zonas reforzadas del muro no dibujadas
+Guscio {name}: barre aggiuntive e a punzonamento non disegnate	Lámina {name}: barras adicionales y de punzonamiento no dibujadas
+H [N]	H [N]
+H resistente [N]	H resistente [N]
+I nodi di riferimento non definiscono un piano valido	Los nudos de referencia no definen un plano válido
+I nodi non individuano un piano non degenere	Los nudos no definen un plano no degenerado
+I risultati combinati appartengono a modelli diversi	Los resultados combinados pertenecen a modelos diferentes
+Il confinamento non basta: serve la verifica di duttilità in curvatura	El confinamiento no basta: hace falta la comprobación de ductilidad en curvatura
+Il contenuto copiato non è compatibile con il modello corrente	El contenido copiado no es compatible con el modelo actual
+Il gruppo contiene riferimenti non validi	El grupo contiene referencias no válidas
+Il modello non contiene condizioni di carico	El modelo no contiene casos de carga
+Il modello non contiene elementi strutturali	El modelo no contiene elementos estructurales
+Il modello non contiene nodi	El modelo no contiene nodos
+Il modello non contiene nodi o aste	El modelo no contiene nudos ni barras
+Il piano richiede due o tre nodi di riferimento	El plano requiere dos o tres nudos de referencia
+Il poligono della sezione si interseca	El polígono de la sección se intersecta
+Il poligono della sezione è degenere	El polígono de la sección es degenerado
+Il solutore sparse non ha raggiunto la convergenza in {iterations} iterazioni	El solucionador disperso no convergió en {iterations} iteraciones
+Inizio cordone [%]	Inicio del cordón [%]
+Instabilità locale dei link in acciaio	Abolladura local de los links
+Interazione Y [-]	Interacción Y [-]
+Interazione Z [-]	Interacción Z [-]
+Interpiano: deriva/limite	Entreplanta: deriva/límite
+Irrigidimenti dei link in acciaio	Rigidizadores de los links
+Istanza {index}: riferimenti non validi	Instancia {index}: referencias no válidas
+L'asse di rotazione deve avere lunghezza non nulla	El eje de rotación debe tener una longitud no nula
+La combinazione di carico è vuota o contiene fattori non finiti	La combinación de cargas está vacía o contiene factores no finitos
+La forma della sezione non è descritta dai dati	Los datos no describen la forma de la sección
+La mesh torsionale non converge	La malla de torsión no converge
+La norma chiama pendolo inverso una struttura con il {share}% della massa nel terzo superiore: qui sono verificati i telai e i controventi, non il fattore di comportamento di un pendolo	La norma llama péndulo invertido a una estructura con el {share}% de la masa en el tercio superior: aquí se comprueban los pórticos y los arriostramientos, no el factor de comportamiento de un péndulo
+La norma {id} di {file} è già nel programma	La norma {id} de {file} ya está en el programa
+La parete non si può seguire dalla base alla sommità	El muro no se puede seguir de la base a la cima
+La rotazione non conserva le zone di armatura piane dei gusci	La rotación no conserva las zonas de armadura planas de las láminas
+La rotazione porta vincoli, molle, masse, collegamenti o cerniere plastiche fuori dagli assi globali	La rotación saca apoyos, muelles, masas, enlaces o rótulas plásticas de los ejes globales
+La verifica dei cordoni non è disponibile per saldature a piena penetrazione	Verificación de cordones no disponible para soldaduras de penetración completa
+Larghezza efficace [m]	Anchura eficaz [m]
+Larghezza richiesta/presente [-]	Anchura requerida/existente [-]
+Larghezza/spessore [-]	Anchura/espesor [-]
+Larghezza/spessore massimo [-]	Anchura/espesor máximo [-]
+Lati richiesti/presenti [-]	Lados requeridos/existentes [-]
+Le aste di un gruppo devono avere lo stesso tipo	Las barras de un grupo deben tener el mismo tipo
+Le condizioni di carico {first} e {second} si escludono: una combinazione ne prende una sola	Las condiciones de carga {first} y {second} se excluyen: una combinación toma solo una
+Le coordinate della sezione devono essere finite	Las coordenadas de la sección deben ser finitas
+Le sezioni e i pannelli non sono allineati	Las secciones y los paneles no están alineados
+Le verifiche a taglio e trazione sono disponibili solo per bulloni e tirafondi	Verificaciones a cortante y tracción disponibles solo para pernos y tirantes
+Legame rigido {index}: riferimento non valido	Enlace rígido {index}: referencia no válida
+Legno	Madera
+Legno: compressione con instabilità	Madera: compresión con pandeo
+Legno: frecce istantanea, finale e netta	Madera: flechas instantánea, final y neta
+Legno: interazione assiale e flessione	Madera: interacción axial-flexión
+Legno: momento con instabilità flesso-torsionale	Madera: momento con pandeo lateral
+Legno: sbandamento e svergolamento insieme, somma lineare dei rapporti (scelta della libreria)	Madera: pandeo y vuelco lateral juntos, suma lineal de las relaciones (elección de esta biblioteca)
+Legno: taglio² + torsione	Madera: cortante² + torsión
+Limite [-]	Límite [-]
+Limite [SI]	Límite [SI]
+Link 1	Enlace 1
+Link {index}: riferimento non valido	Enlace {index}: referencia no válida
+Link: instabilità locale prima della plasticizzazione	Link: abolladura local antes de la plastificación
+Link: irrigidimenti	Link: rigidizadores
+Link: irrigidimenti intermedi	Link: rigidizadores intermedios
+Link: lunghezza con sforzo normale	Link: longitud con axil
+Link: omogeneità Ω	Link: homogeneidad Ω
+Link: rotazione richiesta/limite	Link: rotación requerida/límite
+Link: taglio e momento all'estremità	Link: cortante y momento en el extremo
+Link: Ω massimo/minimo su limite	Links: Ω máximo/mínimo sobre el límite
+Livello 1	Nivel 1
+Livello 2	Nivel 2
+Livello {level}: i vincoli o i collegamenti impediscono l'impalcato rigido	Nivel {level}: los apoyos o los enlaces impiden el diafragma rígido
+Luce di riferimento [m]	Luz de referencia [m]
+Lunghezza [m]	Longitud [m]
+Lunghezza compressa [m]	Longitud comprimida [m]
+Lunghezza dell'asta non valida	Longitud de barra no válida
+Lunghezza massima [m]	Longitud máxima [m]
+Lunghezza totale asola [mm]	Longitud total de la ranura [mm]
+Lunghezze libere lette dal modello: {about_y} m attorno a y, tra gli impalcati a quota {low_y} e {high_y} m; {about_z} m attorno a z, tra quelli a quota {low_z} e {high_z} m. Valgono perché è dichiarato il controventamento che impedisce lo sbandamento dei piani	Longitudes libres leídas del modelo: {about_y} m alrededor de y, entre los forjados en las cotas {low_y} y {high_y} m; {about_z} m alrededor de z, entre los de las cotas {low_z} y {high_z} m. Valen porque está declarado el arriostramiento que impide la traslación de los forjados
+M [N·m]	M [N·m]
+M capacità [N·m]	Capacidad M [N·m]
+Gioco del foro [mm]	Holgura del agujero [mm]
+Manca un dato necessario alla verifica	Falta un dato necesario para la comprobación
+Materiale piastra	Material de la placa
+Materiale uniassiale 1	Material uniaxial 1
+Materiale {index}: non assegnato	Material {index}: no asignado
+Materiale {index}: proprietà non valide	Material {index}: propiedades no válidas
+Meccanismo T-STUB: {mode}	Mecanismo T-STUB: {mode}
+Meccanismo locale: calcolare il periodo fondamentale prima della verifica	Mecanismo local: calcular el período fundamental antes de la verificación
+Meccanismo locale: guscio {index} non valido	Mecanismo local: elemento shell {index} no válido
+Meccanismo locale: tamponatura {index} non valida	Mecanismo local: relleno {index} no válido
+Membrature dei controventi eccentrici	Barras de los arriostramientos excéntricos
+Mezzi di unione	Medios de unión
+Mezzo di unione 1	Conector 1
+Modello labile o matrice singolare al nodo {node}, direzione {direction}	Modelo inestable o matriz singular en el nudo {node}, dirección {direction}
+Modello strutturale	Modelo estructural
+Momento X [N·m]	Momento X [N·m]
+Momento Y [N·m]	Momento Y [N·m]
+Momento [N·m]	Momento [N·m]
+Momento alla cerniera del piede [N·m]	Momento en la rótula del pie [N·m]
+Momento alla cerniera della sommità [N·m]	Momento en la rótula de la cabeza [N·m]
+Momento assiale associato al taglio non disponibile	Esfuerzo axil asociado al cortante no disponible
+Momento fuori piano [N·m]	Momento fuera del plano [N·m]
+Momento resistente fuori piano [N·m]	Momento resistente fuera del plano [N·m]
+Momento/capacità plastica [-]	Momento/capacidad plástica [-]
+Muratura armata: N e M fuori piano	Fábrica armada: N y M fuera del plano
+Muratura armata: N e M nel piano	Fábrica armada: N y M en el plano
+Muratura confinata: le sue verifiche non ci sono, i pannelli sono verificati senza gli elementi che li confinano	Fábrica confinada: sus comprobaciones no existen, los paneles se comprueban sin los elementos que los confinan
+Muratura: N e M nel piano	Mampostería: N y M en el plano
+Muratura: carico concentrato/area efficace	Mampostería: carga concentrada/área eficaz
+Muratura: compressione e taglio	Mampostería: compresión y cortante
+Muratura: eccentricità esecuzione e mezzeria	Mampostería: excentricidad de ejecución y a media altura
+Muratura: flessione e taglio trave di accoppiamento	Mampostería: flexión y cortante de viga de acoplamiento
+My [N·m]	My [N·m]
+My capacità [N·m]	My capacidad [N·m]
+Mz [N·m]	Mz [N·m]
+Mz capacità [N·m]	Mz capacidad [N·m]
+N [N]	N [N]
+N capacità [N]	Capacidad N [N]
+Nervatura {rib}: posizione non valida o duplicata	Nervio {rib}: posición no válida o duplicada
+Nervature	Nervios
+Nervature attive: {count}	Rigidizadores activos: {count}
+Nessun carico applicato: verifica peso proprio e condizioni	No hay carga aplicada: compruebe el peso propio y los casos de carga
+Nessun cordone di saldatura attivo	Ningún cordón de soldadura activo
+Nessun elemento T-STUB attivo	Ningún elemento T-STUB activo
+Nessun elemento in c.a. da riprogettare	Ningún elemento de hormigón armado para rediseñar
+Nessun mezzo di unione posizionato	Ningún medio de unión colocado
+Nessun modo di instabilità calcolabile con i carichi assegnati	No se puede calcular ningún modo de pandeo con las cargas asignadas
+Nessun nodo nel campo di applicazione	Ningún nudo en el ámbito de aplicación
+Nessun vincolo: il modello può avere moti rigidi liberi	Sin apoyos: el modelo puede tener movimientos de sólido rígido libres
+Nessuna nervatura attiva per la verifica a taglio	No hay rigidizadores activos para la verificación a cortante
+Nessuna verifica {code} attiva per questa unione	No hay ninguna comprobación {code} activada para esta unión
+Neve	Nieve
+Nodi	Nudos
+Nodo	Nudo
+Nodo esistente	Nudo existente
+Nodo esistente: capacità a trazione	Nudo existente: capacidad a tracción
+Nodo fessurato	Nudo fisurado
+Nodo fessurato: tensione richiesta/disponibile	Nudo fisurado: tensión requerida/disponible
+Nodo non valido: {index}	Nudo no válido: {index}
+Nodo {index}: coordinate o proprietà non valide	Nodo {index}: coordenadas o propiedades no válidas
+Nodo {index}: elemento isolato	Nodo {index}: elemento aislado
+Nodo {index}: posizione duplicata del nodo {previous}	Nodo {index}: posición duplicada del nodo {previous}
+Nodo {name}: armatura del plinto non definita	Nudo {name}: armadura de la zapata no definida
+Nodo {name}: armature dei pali non disegnate	Nudo {name}: armaduras de los pilotes no dibujadas
+Nodo {name}: plinto su palo singolo, armature non disegnate	Nudo {name}: zapata sobre pilote único, armaduras no dibujadas
+Nodo {name}: staffe di nodo senza pilastro o senza trave, non disegnate	Nudo {name}: estribos de nudo sin pilar o sin viga, no dibujados
+Nodo: armatura orizzontale a trazione	Nudo: armadura horizontal a tracción
+Nodo: compressione diagonale	Nudo: compresión diagonal
+Nome unione	Nombre de la unión
+Non assegnato	Sin asignar
+Non soddisfatta	No satisfecha
+Nucleo dentro la camicia: permanente presente alla posa	Núcleo dentro del encamisado: carga permanente presente al colocarlo
+N–M con l'eccentricità minima: domanda/capacità	N–M con la excentricidad mínima: demanda/capacidad
+N–M: domanda/capacità	N–M: demanda/capacidad
+Omogeneità delle diagonali	Homogeneidad de las diagonales
+Omogeneità link acciaio	Homogeneidad de links de acero
+Palo	Pilote
+Palo: capacità di punta Terzaghi e Lancellotta	Pilote: capacidad de punta Terzaghi y Lancellotta
+Palo: domanda assiale/capacità	Pilote: demanda axial/capacidad
+Palo: forza orizzontale/capacità	Pilote: fuerza horizontal/capacidad
+Palo: integrazione adesione e attrito laterale	Pilote: integración de adherencia y fricción lateral
+Pannelli d'anima dei nodi in acciaio	Paneles de alma de los nudos de acero
+Pannello a taglio acciaio	Panel de cortante de acero
+Pannello a taglio: domanda/capacità	Panel de cortante: demanda/capacidad
+Pannello d'anima del nodo: cerniere delle travi/capacità	Panel de alma del nudo: rótulas de las vigas/capacidad
+Pannello non reticolabile: la dimensione della maglia deve essere positiva	El panel no se puede mallar: el tamaño de la malla debe ser positivo
+Pannello non reticolabile: materiale o spessore non validi	El panel no se puede mallar: material o espesor no válidos
+Pannello non reticolabile: servono quattro vertici distinti, complanari e in ordine	El panel no se puede mallar: se necesitan cuatro vértices distintos, coplanarios y en orden
+Parametri di trasformazione non finiti	Parámetros de transformación no finitos
+Parete	Muro
+Parete rinforzata fuori piano	Muro reforzado fuera del plano
+Parete rinforzata: flessione della fascia di sommità tra i muri ortogonali	Muro reforzado: flexión de la franja superior entre los muros ortogonales
+Parete rinforzata: flessione fuori piano tra i solai	Muro reforzado: flexión fuera del plano entre los forjados
+Parete rinforzata: muri ortogonali tirati dalla fascia di sommità	Muro reforzado: muros transversales traccionados por la banda superior
+Parete rinforzata: ribaltamento con il cuneo dei muri ortogonali	Muro reforzado: vuelco con la cuña de los muros ortogonales
+Parete rinforzata: ribaltamento, distacco della fascia	Muro reforzado: vuelco, despegue de la banda
+Parete rinforzata: ribaltamento, trazione della fascia	Muro reforzado: vuelco, tracción de la banda
+Parete rinforzata: taglio della fascia di sommità ai muri ortogonali	Muro reforzado: cortante de la franja superior en los muros ortogonales
+Parete rinforzata: taglio fuori piano tra i solai	Muro reforzado: cortante fuera del plano entre los forjados
+Parete: N–M con momento traslato e N dinamica	Muro: N–M con el momento desplazado y la N dinámica
+Parete: taglio amplificato/capacità; scelte della libreria: γRd {whole},{cents} anche in {class}, q maggiore, piano lordo, ρl tese e ρv d'anima	Muro: cortante amplificado/capacidad; elecciones de esta biblioteca: γRd {whole},{cents} también en {class}, la mayor q, planta de forjado a forjado, ρl de las barras traccionadas y ρv del alma
+Parete: taglio amplificato/capacità; scelte della libreria: q maggiore, piano lordo, ρl tese e ρv d'anima	Muro: cortante amplificado/capacidad; elecciones de esta biblioteca: la mayor q, planta de forjado a forjado, ρl de las barras traccionadas y ρv del alma
+Parete: taglio fuori piano senza staffe	Muro: cortante fuera del plano sin estribos
+Parete: variazione locale e azione totale ridistribuita	Muro: variación local y acción total redistribuida
+Passo presente/massimo [-]	Separación presente/máxima [-]
+Pendoli inversi in acciaio	Péndulos invertidos de acero
+Pendolo inverso: colonna quando il piede si plasticizza	Péndulo invertido: pilar cuando su pie se plastifica
+Pendolo inverso: effetti del secondo ordine	Péndulo invertido: efectos de segundo orden
+Pendolo inverso: fattore di comportamento in direzione {way}	Péndulo invertido: factor de comportamiento en dirección {way}
+Pendolo inverso: snellezza della colonna	Péndulo invertido: esbeltez del pilar
+Pendolo inverso: θ dei piani non calcolato in questa analisi	Péndulo invertido: θ de las plantas no calculado en este análisis
+Penetrazione [mm]	Penetración [mm]
+Perimetro [m]	Perímetro [m]
+Permanenti	Permanentes
+Piano {n}	Plano {n}
+Pilastro	Pilar
+Plastica: interazione N–M–V	Plástico: interacción N–M–V
+Plinto 1	Cimentación 1
+Plinto {name}	Zapata {name}
+Portanza fondazione	Capacidad portante cimentación
+Distanza dal centro [mm]	Distancia al centro [mm]
+Lati della piastra [mm]	Lados de la placa [mm]
+Diametro della piastra [mm]	Diámetro de la placa [mm]
+Posizione dei mezzi di unione	Posición de los medios de unión
+Pre-deformazione {index}: riferimento o valore non valido	Predeformación {index}: referencia o valor no válido
+Presente [SI]	Presente [SI]
+Pressione [Pa]	Presión [Pa]
+Pressioni di contatto	Presiones de contacto
+Pressoflessione c.a.	Flexocompresión HA
+Pressoflessione muratura	Mampostería: flexocompresión
+Pressoflessione: nessuno stato ultimo trovato lungo la sollecitazione	Flexocompresión: no se ha encontrado ningún estado último a lo largo de la solicitación
+Proprietà non valide: {entity} {index}	Propiedades no válidas: {entity} {index}
+Punzonamento	Punzonamiento
+Punzonamento con staffe	Punzonamiento con estribos
+Punzonamento faccia colonna	Punzonamiento en cara del pilar
+Punzonamento: faccia colonna	Punzonamiento: cara del pilar
+Punzonamento: perimetro 2d	Punzonamiento: perímetro 2d
+Punzonamento: staffe e calcestruzzo	Punzonamiento: estribos y hormigón
+Pushover della muratura in direzione {axis}: forze principali {forces}, massa partecipante del modo fondamentale {mass}%	Pushover de la fábrica en dirección {axis}: fuerzas principales {forces}, masa participante del modo fundamental {mass}%
+Pushover della muratura: condizione su tutti i maschi di un piano omessa, solai infinitamente rigidi o parete singola dichiarati dal progettista	Pushover de la fábrica: condición sobre todos los machones de una planta omitida, forjados infinitamente rígidos o muro único declarados por el proyectista
+Pushover della muratura: la capacità è entro uno spostamento di interpiano di {drift} volte l'altezza del piano	Pushover de la fábrica: la capacidad está dentro de un desplazamiento entre plantas de {drift} veces la altura de la planta
+Pushover della muratura: la capacità è dello spostamento dell'edificio; un pannello alla rotazione limite perde il taglio e conserva lo sforzo normale	Pushover de la fábrica: la capacidad es la del desplazamiento del edificio; un panel en su rotación límite pierde el cortante y conserva el esfuerzo axil
+Pushover della muratura: q*/q* limite	Pushover de la fábrica: q*/q* límite
+Pushover: spostamenti di interpiano che limitano la capacità della muratura non verificati allo {state}	Pushover: desplazamientos entre plantas que limitan la capacidad de la fábrica no comprobados en {state}
+Quota X [-]	Cuota X [-]
+Quota Y [-]	Cuota Y [-]
+Quota del momento [-]	Parte del momento [-]
+Rapporto assiale [-]	Relación axial [-]
+Rapporto assiale massimo [-]	Relación axial máxima [-]
+Rapporto di taglio [-]	Relación de cortante [-]
+Rapporto di taglio massimo [-]	Relación de cortante máxima [-]
+Rapporto minimo [-]	Relación mínima [-]
+Relazione geometrica e verifiche {code} disponibili; gli altri componenti non sono verificati.	Informe geométrico y comprobaciones {code} disponibles; los demás componentes no se comprueban.
+Relazione geometrica: {name}	Informe geométrico: {name}
+Residuo relativo	Residuo relativo
+Resistenza Bp,Rd: {value} kN	Resistencia a punzonamiento Bp,Rd: {value} kN
+Resistenza Fb,Rd: {value} kN	Resistencia a abolladura Fb,Rd: {value} kN
+Resistenza Ft,Rd: {value} kN	Resistencia a tracción Ft,Rd: {value} kN
+Resistenza Fv,Rd: {value} kN	Resistencia a cortante Fv,Rd: {value} kN
+Resistenza Fw,Rd: {value} kN	Resistencia de soldadura Fw,Rd: {value} kN
+Resistenza Nnet,Rd: {value} kN	Resistencia de sección neta Nnet,Rd: {value} kN
+Resistenza Npl,Rd: {value} kN	Resistencia a plastificación de la sección bruta Npl,Rd: {value} kN
+Resistenza T-STUB: {value} kN	Resistencia T-STUB: {value} kN
+Resistenza Veff,2,Rd: {value} kN	Resistencia al desgarro de bloque Veff,2,Rd: {value} kN
+Resistenza Vnet,Rd: {value} kN	Resistencia a cortante de la sección neta Vnet,Rd: {value} kN
+Resistenza Vpl,Rd: {value} kN	Resistencia a cortante de la sección bruta Vpl,Rd: {value} kN
+Resistenza [Pa]	Resistencia [Pa]
+Resistenza a compressione Nc,Rd: {value} kN	Resistencia a compresión Nc,Rd: {value} kN
+Resistenza a taglio delle nervature: {value} kN	Resistencia a cortante de los rigidizadores: {value} kN
+Resistenza dei link in acciaio	Resistencia de los links de acero
+Resistenza di aderenza Nb,Rd: {value} kN	Resistencia de adherencia Nb,Rd: {value} kN
+Resistenza di punta palo	Resistencia de punta del pilote
+Resistenza elastica acciaio	Resistencia elástica acero
+Resistenza laterale palo	Resistencia lateral del pilote
+Resistenza muratura	Resistencia mampostería
+Resistenza plastica acciaio	Resistencia plástica acero
+Resistenze Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN	Resistencias Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN
+Rettangolare	Rectangular
+Ribaltamento fondazione	Vuelco de la cimentación
+Ribaltamento globale: momento stabilizzante nullo	Vuelco global: momento estabilizador nulo
+Ribaltamento globale: nessuna reazione alla base disponibile	Vuelco global: no hay reacciones de base disponibles
+Ribaltamento globale: punto o asse di rotazione non validi	Vuelco global: punto o eje de rotación no válidos
+Ribaltamento globale: reazioni non valide o non finite	Vuelco global: reacciones no válidas o no finitas
+Ridistribuzione parete	Redistribución del muro
+Ridistribuzione trave di accoppiamento	Redistribución de viga de acoplamiento
+Riduzione di gruppo [-]	Reducción de grupo [-]
+Riferimento al nodo non valido	Referencia de nudo no válida
+Riferimento non valido: {entity} {index}	Referencia no válida: {entity} {index}
+Riprogettazione barre piegate: dati di sezione o armatura non validi	Rediseño de barras dobladas: datos de sección o armadura no válidos
+Riprogettazione barre piegate: il puntone di calcestruzzo non è sufficiente; aumentare l'armatura non basta	Rediseño de barras dobladas: la biela de hormigón es insuficiente; aumentar la armadura no basta
+Riprogettazione barre piegate: nessun layout disponibile soddisfa la verifica	Rediseño de barras dobladas: ninguna disposición disponible cumple la comprobación
+Riprogettazione confinamento: dati geometrici o materiali non validi	Rediseño de confinamiento: datos geométricos o de materiales no válidos
+Riprogettazione confinamento: nessun passo delle staffe disponibile soddisfa la verifica	Rediseño de confinamiento: ninguna separación de estribos disponible cumple la comprobación
+Riprogettazione diagonali cicliche: dati di sezione o armatura non validi	Rediseño de diagonales cíclicas: datos de sección o armadura no válidos
+Riprogettazione diagonali cicliche: nessun layout di barre disponibile soddisfa la verifica	Rediseño de diagonales cíclicas: ninguna disposición de barras disponible cumple la comprobación
+Riprogettazione longitudinale: dati di sezione, armatura o interferro non validi	Rediseño longitudinal: datos de sección, armadura o separación no válidos
+Riprogettazione longitudinale: nessun layout di barre compatibile con gli ingombri soddisfa la verifica	Rediseño longitudinal: ninguna disposición de barras compatible con las dimensiones cumple la comprobación
+Riprogettazione nodo esistente: dati geometrici o materiali non validi	Rediseño de nudo existente: datos geométricos o de materiales no válidos
+Riprogettazione nodo esistente: nessun layout di barre normali disponibile soddisfa la verifica	Rediseño de nudo existente: ninguna disposición de barras normales disponible cumple la comprobación
+Riprogettazione nodo fessurato: dati geometrici o materiali non validi	Rediseño de nudo fisurado: datos geométricos o de materiales no válidos
+Riprogettazione nodo fessurato: nessun layout di staffe disponibile soddisfa la verifica	Rediseño de nudo fisurado: ninguna disposición de estribos disponible cumple la comprobación
+Riprogettazione nodo: dati geometrici o materiali non validi	Rediseño de nudo: datos geométricos o de materiales no válidos
+Riprogettazione nodo: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Rediseño de nudo: ninguna disposición de estribos horizontales disponible cumple la comprobación
+Riprogettazione parete: aumentare prima l'armatura verticale; le staffe orizzontali non governano	Rediseño de muro: aumente primero la armadura vertical; los estribos horizontales no gobiernan
+Riprogettazione parete: aumentare prima le staffe orizzontali; l'armatura verticale non governa	Rediseño de muro: aumente primero los estribos horizontales; la armadura vertical no gobierna
+Riprogettazione parete: dati di sezione o armatura non validi	Rediseño de muro: datos de sección o armadura no válidos
+Riprogettazione parete: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Rediseño de muro: ninguna disposición de estribos horizontales disponible cumple la comprobación
+Riprogettazione punzonamento: dati di sezione o armatura non validi	Rediseño de punzonamiento: datos de sección o armadura no válidos
+Riprogettazione punzonamento: la faccia colonna non è sufficiente; aumentare le staffe non basta	Rediseño de punzonamiento: la cara del pilar es insuficiente; aumentar los estribos no basta
+Riprogettazione punzonamento: nessun layout di staffe disponibile soddisfa la verifica	Rediseño de punzonamiento: ninguna disposición de estribos disponible cumple la comprobación
+Riprogettazione scorrimento: dati di sezione o armatura non validi	Rediseño de deslizamiento: datos de sección o armadura no válidos
+Riprogettazione scorrimento: nessun layout di barre inclinate disponibile soddisfa la verifica	Rediseño de deslizamiento: ninguna disposición de barras inclinadas disponible cumple la comprobación
+Riprogettazione taglio ciclico: dati di sezione o armatura non validi	Rediseño de cortante cíclico: datos de sección o armadura no válidos
+Riprogettazione taglio ciclico: nessun layout di staffe disponibile soddisfa la verifica	Rediseño de cortante cíclico: ninguna disposición de estribos disponible cumple la comprobación
+Riprogettazione taglio: dati di sezione o armatura non validi	Rediseño de cortante: datos de sección o armadura no válidos
+Riprogettazione taglio: il puntone di calcestruzzo non è sufficiente; aumentare le staffe non basta	Rediseño de cortante: puntal de hormigón insuficiente; más estribos no bastan
+Riprogettazione taglio: nessun layout di staffe disponibile soddisfa la verifica	Rediseño de cortante: ninguna disposición de estribos disponible cumple la comprobación
+Riprogettazione torsione: aumentare prima l'armatura longitudinale; le staffe non governano	Rediseño de torsión: aumente primero la armadura longitudinal; los estribos no gobiernan
+Riprogettazione torsione: aumentare prima le staffe; l'armatura longitudinale non governa	Rediseño de torsión: aumente primero los estribos; la armadura longitudinal no gobierna
+Riprogettazione torsione: dati di sezione o armatura non validi	Rediseño de torsión: datos de sección o armadura no válidos
+Riprogettazione torsione: il calcestruzzo non è sufficiente; aumentare le armature non basta	Rediseño de torsión: hormigón insuficiente; más armadura no basta
+Riprogettazione torsione: nessun layout di staffe disponibile soddisfa la verifica	Rediseño de torsión: ninguna disposición de estribos disponible cumple la comprobación
+Riprogettazione torsione: nessuna area longitudinale disponibile soddisfa la verifica	Rediseño de torsión: ninguna área longitudinal disponible cumple la comprobación
+Rotazione link acciaio	Rotación del link de acero
+SLD	ELD
+SLE	ELS
+SLE frequente	ELS frecuente
+SLE quasi permanente	ELS casi permanente
+SLE rara	ELS rara
+SLO	ELO
+SLU	ELU
+SLV	SLV
+Saldatura a piena penetrazione	Soldadura de penetración completa
+Saldature	Soldaduras
+Saldature all'anima, domanda/capacità [-]	Soldaduras al alma, demanda/capacidad [-]
+Saldature alle piattabande, domanda/capacità [-]	Soldaduras a las alas, demanda/capacidad [-]
+Sbalzo della piastra: {value} mm	Voladizo de la placa de base: {value} mm
+Scala 1	Escalera 1
+Scorrimento fondazione	Deslizamiento de la cimentación
+Scorrimento globale: definire attrito, aderenza o spinta passiva	Deslizamiento global: definir fricción, adherencia o empuje pasivo
+Scorrimento globale: nessuna reazione alla base disponibile	Deslizamiento global: no hay reacciones en la base disponibles
+Scorrimento globale: parametri di contatto non validi	Deslizamiento global: parámetros de contacto no válidos
+Scorrimento globale: reazioni non valide o non finite	Deslizamiento global: reacciones no válidas o no finitas
+Scorrimento parete	Deslizamiento del muro
+Scorrimento: domanda/capacità	Deslizamiento: demanda/capacidad
+Seleziona almeno un elemento per il gruppo	Seleccione al menos un elemento para el grupo
+Seleziona almeno un nodo da allineare	Seleccione al menos un nudo para alinear
+Servono almeno due sezioni per definire un pannello	Se necesitan al menos dos secciones para definir un panel
+Servono almeno tre punti per la sezione poligonale	Se requieren al menos tres puntos para la sección poligonal
+Sezione con la camicia: N–M	Sección con el encamisado: N–M
+Sezione con la camicia: N–M senza il permanente del nucleo	Sección con el encamisado: N–M sin la carga permanente del núcleo
+Sezione con la camicia: taglio	Sección con el encamisado: cortante
+Sezione di classe 4 senza sezione efficace	Sección de clase 4 sin sección eficaz
+Sezione {index}: non assegnata	Sección {index}: no asignada
+Sezione {index}: proprietà non valide	Sección {index}: propiedades no válidas
+Sezione {section}: quota o spessore non valido	Sección {section}: posición o espesor no válido
+Shell	Lámina
+Snellezza [-]	Esbeltez [-]
+Snellezza acciaio	Esbeltez acero
+Snellezza adimensionale [-]	Esbeltez adimensional [-]
+Snellezza adimensionale massima [-]	Esbeltez adimensional máxima [-]
+Snellezza dell'anima [-]	Esbeltez del alma [-]
+Snellezza massima [-]	Esbeltez máxima [-]
+Snellezza massima dell'anima [-]	Esbeltez máxima del alma [-]
+Snellezza minima [-]	Esbeltez mínima [-]
+Snellezza: valore/limite	Esbeltez: valor/límite
+Soddisfatta	Satisfecha
+Solaio	Losa
+Sovrapposizione [m]	Solape [m]
+Sovrapposizione minima [m]	Solape mínimo [m]
+Spessore [mm]	Espesor [mm]
+Spessore disponibile: {value} mm	Espesor disponible: {value} mm
+Spessore piastra [mm]	Espesor de la placa [mm]
+Spessore richiesto/presente [-]	Espesor requerido/existente [-]
+Spessore richiesto: {value} mm	Espesor requerido: {value} mm
+Spostamento di interpiano	Deriva de entreplanta
+Stabilità a pressoflessione acciaio	Estabilidad a flexocompresión acero
+Stabilità a pressoflessione legno	Estabilidad a flexocompresión madera
+Stabilità a pressoflessione, metodo A: N, My e Mz	Estabilidad a flexocompresión, método A: N, My y Mz
+Stabilità acciaio	Estabilidad acero
+Stabilità c.a.	Estabilidad HA
+Stabilità colonna legno	Estabilidad de pilar de madera
+Stabilità trave legno	Estabilidad de viga de madera
+Stabilità: carico assiale/capacità	Estabilidad: carga axial/capacidad
+Stabilità: momento di secondo ordine e N–M	Estabilidad: momento de segundo orden y N–M
+Strato 1	Estrato 1
+Supporto: area efficace di compressione non definita	Soporte: área eficaz de compresión no definida
+Supporto: resistenza di progetto non definita	Soporte: resistencia de cálculo no definida
+Supporto: sbalzo della piastra non definito	Soporte: voladizo de la placa de base no definido
+Svergolamento acciaio	Pandeo lateral acero
+Svergolamento: momento/capacità	Pandeo lateral: momento/capacidad
+T-STUB governante: {index}	T-STUB determinante: {index}
+Taglio c.a.	Cortante HA
+Taglio ciclico c.a.	Cortante cíclico HA
+Taglio ciclico: contributi calcestruzzo, assiale e staffe	Cortante cíclico: contribuciones de hormigón, axial y estribos
+Taglio e torsione c.a.	Cortante y torsión HA
+Taglio e torsione legno	Cortante y torsión madera
+Taglio e torsione: interazione	Cortante y torsión: interacción
+Taglio fuori piano [N]	Cortante fuera del plano [N]
+Taglio nel pannello [N]	Cortante en el panel [N]
+Taglio parete	Cortante muro
+Taglio per bullone: {value} kN	Cortante por perno: {value} kN
+Taglio per tirafondo: {value} kN	Cortante por tirante: {value} kN
+Taglio resistente fuori piano [N]	Resistencia a cortante fuera del plano [N]
+Taglio senza staffe: domanda/capacità	Cortante sin estribos: demanda/capacidad
+Taglio totale: {value} kN	Cortante total: {value} kN
+Taglio-compressione parete	Cortante-compresión del muro
+Taglio-compressione: domanda/capacità	Cortante-compresión: demanda/capacidad
+Taglio/capacità [-]	Cortante/capacidad [-]
+Taglio: domanda/capacità	Cortante: demanda/capacidad
+Tamponatura 1	Relleno 1
+Tamponatura {index}: spessore connesso, peso o resistenza non validi	Relleno {index}: espesor conectado, peso o resistencia no válidos
+Telai controventati: stabilità quando le diagonali si plasticizzano	Pórticos arriostrados: estabilidad cuando las diagonales plastifican
+Telai: colonna quando le travi si plasticizzano	Pórticos: pilar cuando las vigas plastifican
+Telai: momento, sforzo normale e taglio alla cerniera della trave	Pórticos: momento, axil y cortante en la rótula de la viga
+Telai: stabilità della trave con la cerniera plastica	Pórticos: estabilidad de la viga con la rótula plástica
+Telai: taglio della colonna quando le travi si plasticizzano	Pórticos: cortante del pilar cuando las vigas plastifican
+Telaio	Pórtico
+Telaio dimostrativo	Pórtico de demostración
+Telaio {n}	Pórtico {n}
+Tensione di distacco [Pa]	Tensión de despegue [Pa]
+Tensione equivalente [Pa]	Tensión equivalente [Pa]
+Tensione resistente al distacco [Pa]	Tensión resistente al despegue [Pa]
+Tensioni in esercizio c.a.	Tensiones HA en servicio
+Termine My [-]	Término My [-]
+Termine Mz [-]	Término Mz [-]
+Termine assiale [-]	Término axial [-]
+Theta geometrico: asta {index} non valida	Theta geométrico: elemento {index} no válido
+Tipo apertura	Tipo de abertura
+Collegamento	Elemento de unión
+Tirafondi: estrazione solo per aderenza; rifollamento non è simulato.	Tirantes: extracción solo por adherencia; el abollamiento no se simula.
+Tirafondi: resistenza di aderenza non definita	Tirantes: resistencia de adherencia no definida
+Torsione c.a.	Torsión HA
+Torsione: domanda/capacità	Torsión: demanda/capacidad
+Trave	Viga
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali	Viga del arriostramiento en V: tras la plastificación de las diagonales
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali, momenti d'estremità dell'analisi	Viga del arriostramiento en V: tras la plastificación de las diagonales, momentos de extremo del análisis
+Trave dei controventi a V: senza il sostegno delle diagonali	Viga del arriostramiento en V: sin el apoyo de las diagonales
+Trave dei controventi a V: senza il sostegno delle diagonali, momenti d'estremità dell'analisi	Viga del arriostramiento en V: sin el apoyo de las diagonales, momentos de extremo del análisis
+Trave di accoppiamento muratura	Viga de acoplamiento de mampostería
+Trave di accoppiamento: variazione e assiale alla base	Viga de acoplamiento: variación y axial en la base
+Travi	Vigas
+Travi dei controventi a V	Vigas de los arriostramientos en V
+Travi dei telai in acciaio	Vigas de los pórticos de acero
+Travi e colonne dei telai controventati	Vigas y pilares de pórticos arriostrados
+Trazione [N]	Tracción [N]
+Trazione nel muro ortogonale [N]	Tracción en el muro transversal [N]
+Trazione nella fascia [N]	Tracción en la banda [N]
+Trazione nodo	Tracción del nudo
+Trazione per T-STUB: {value} kN	Tracción por T-STUB: {value} kN
+Trazione per bullone: {value} kN	Tracción por perno: {value} kN
+Trazione per tirafondo: {value} kN	Tracción por tirante: {value} kN
+Trazione resistente [N]	Resistencia a tracción [N]
+Trazione resistente del muro ortogonale [N]	Resistencia a tracción del muro transversal [N]
+Trazione resistente della fascia [N]	Resistencia a tracción de la banda [N]
+Trazione totale: {value} kN	Tracción total: {value} kN
+Trinomio portanza	Trinomio de capacidad portante
+Troppe barre nell'anteprima: aumenta il passo	Demasiadas barras en la vista previa: aumente la separación
+Troppe barre nell'armatura a taglio-punzonamento	Demasiadas barras en la armadura de punzonamiento
+Troppe barre nell'armatura parete	Demasiadas barras en la armadura de muro
+Troppe barre nella zona di barre aggiuntive	Demasiadas barras en la zona de barras adicionales
+Unione 1	Conexión 1
+Unione di forza 1	Unión de fuerza 1
+Unione {index}: riferimento non valido	Unión {index}: referencia no válida
+Utilizzo T-STUB: {value}	Utilización T-STUB: {value}
+Utilizzo compressione: {value}	Utilización a compresión: {value}
+Utilizzo estrazione: {value}	Utilización a extracción: {value}
+Utilizzo flessione piastra: {value}	Utilización a flexión de la placa: {value}
+Utilizzo punzonamento: {value}	Utilización a punzonamiento: {value}
+Utilizzo rifollamento: {value}	Utilización a abolladura: {value}
+Utilizzo saldature: {value}	Utilización de soldadura: {value}
+Utilizzo sezione netta: {value}	Utilización de sección neta: {value}
+Utilizzo snervamento sezione lorda: {value}	Utilización por plastificación de la sección bruta: {value}
+Utilizzo strappo di blocco: {value}	Utilización al desgarro de bloque: {value}
+Utilizzo taglio nervature: {value}	Utilización a cortante de los rigidizadores: {value}
+Utilizzo taglio sezione lorda: {value}	Utilización a cortante de la sección bruta: {value}
+Utilizzo taglio sezione netta: {value}	Utilización a cortante de la sección neta: {value}
+Utilizzo verticale [-]	Utilización vertical [-]
+Utilizzo: {value}	Utilización: {value}
+V [N]	V [N]
+V amplificato [N]	V amplificado [N]
+V capacità [N]	Capacidad V [N]
+V dalla progettazione in capacità [N]	V del diseño por capacidad [N]
+V fessurazione diagonale [N]	V de fisuración diagonal [N]
+V massima [N]	Cortante máximo [N]
+V minima [N]	Cortante mínimo [N]
+Valore non finito: {entity} {index}	Valor no finito: {entity} {index}
+Vento	Viento
+Vento: coefficienti globali, per la struttura; rivestimenti e fissaggi richiedono i coefficienti locali cpe,10 e cpe,1, non applicati	Viento: coeficientes globales, para la estructura; los revestimientos y sus fijaciones requieren los coeficientes locales cpe,10 y cpe,1, no aplicados
+Vento: cono o piramide senza coefficienti, gusci senza carico: {shells}	Viento: cono o pirámide sin coeficientes, láminas sin carga: {shells}
+Vento: cupola o cono con la sommità piana senza coefficienti, gusci senza carico: {shells}	Viento: cúpula o cono con la cima plana sin coeficientes, láminas sin carga: {shells}
+Vento: cupola su pianta poligonale senza coefficienti, gusci senza carico: {shells}	Viento: cúpula sobre planta poligonal sin coeficientes, láminas sin carga: {shells}
+Vento: gusci senza carico: {shells}	Viento: láminas sin carga: {shells}
+Vento: senza pressione interna, mancano le aperture o un coefficiente	Viento: sin presión interior, faltan las aberturas o un coeficiente
+Verifica non disponibile per questa forma di sezione	Comprobación no disponible para esta forma de sección
+Verifiche {code}	Comprobaciones {code}
+Vincolo piastra {index}: riferimento non valido	Apoyo de placa {index}: referencia no válida
+Volta rinforzata: distacco per curvatura alla fessurazione della matrice	Bóveda reforzada: despegue por curvatura al fisurarse la matriz
+Volta rinforzata: distacco sotto i carichi	Bóveda reforzada: despegue bajo las cargas
+Volta rinforzata: flessione con sforzo normale	Bóveda reforzada: flexión con esfuerzo axil
+Volta rinforzata: taglio sulla parte compressa	Bóveda reforzada: cortante en la parte comprimida
+Von Mises: tensione equivalente/resistenza	Von Mises: tensión equivalente/resistencia
+Vy capacità [N]	Vy capacidad [N]
+Zone rinforzate fuori dalla parete	Zonas reforzadas fuera del muro
+Zona di barre aggiuntive inesistente	Zona de barras adicionales inexistente
+Zona {n}	Zona {n}
+altezza del cordolo di sommità	altura del zuncho de coronación
+altezza del plinto	altura de la zapata
+altezza della sezione	canto de la sección
+ancoraggio della rete alle estremità dell'architrave	anclaje de la malla en los extremos del dintel
+ancoraggio della rete oltre gli estremi del tratto di volta	anclaje de la malla más allá de los extremos del tramo de bóveda
+ancoraggio insufficiente oltre il punto verificato	anclaje insuficiente más allá del punto verificado
+angolo d'attrito dei giunti	ángulo de rozamiento de las juntas
+armatura a taglio	armadura de cortante
+armatura longitudinale	armadura longitudinal
+armatura longitudinale della camicia	armadura longitudinal del encamisado
+armatura orizzontale	armadura horizontal
+asta	barra
+barre delle zone rinforzate non contate	barras de las zonas reforzadas no contadas
+blocco	bloque
+braccio interno dell'architrave, entro la luce e l'altezza della fascia	brazo interno del dintel, dentro de la luz y de la altura del antepecho
+capacità a flessione del collegamento colonna-fondazione	capacidad a flexión de la unión pilar-cimentación
+capacità a flessione del collegamento del link	capacidad a flexión de la unión del link
+capacità a flessione del collegamento trave-colonna	capacidad a flexión de la unión viga-pilar
+capacità a sforzo normale del collegamento del link	capacidad a axil de la unión del link
+capacità a taglio del collegamento del link	capacidad a cortante de la unión del link
+capacità a taglio del collegamento trave-colonna	capacidad a cortante de la unión viga-pilar
+capacità a trazione dell'elemento teso della fascia	capacidad a tracción del elemento traccionado del dintel de fábrica
+capacità dei collegamenti della diagonale	capacidad de las uniones de la diagonal
+capacità del palo	capacidad del pilote
+capacità delle saldature degli irrigidimenti	capacidad de las soldaduras de los rigidizadores
+capacità portante	capacidad portante
+carico di pre-deformazione	carga de predeformación
+carico di progetto sull'architrave	carga de cálculo sobre el dintel
+carico distribuito	carga distribuida
+carico nodale	carga nodal
+carico sul bordo shell	carga de borde de lámina
+carico superficiale	carga superficial
+carico termico	carga térmica
+carico termico shell	carga térmica de lámina
+centro di curvatura della volta, fuori dal suo spessore	centro de curvatura de la bóveda, fuera de su espesor
+classe di duttilità e q0 del link	clase de ductilidad y q0 del link
+coefficiente del distacco intermedio	coeficiente del despegue intermedio
+compressione nel tratto di volta	compresión en el tramo de bóveda
+compressione permanente presente alla posa della camicia	compresión permanente presente al colocar el encamisado
+condizione di carico	caso de carga
+confinamento, duttilità e scorrimento non verificati per le pareti di gusci	confinamiento, ductilidad y deslizamiento no verificados para los muros de láminas
+cordoli o catene ai piani	zunchos o tirantes en las plantas
+cordolo o architrave resistente a flessione e ammorsato alle estremità, per il taglio della fascia	zuncho o cargadero resistente a flexión y empotrado en los extremos, para el cortante del dintel de fábrica
+dati mancanti o fuori dai limiti della norma	datos ausentes o fuera de los límites de la norma
+dell'analisi statica lineare	del análisis estático lineal
+di piano dell'analisi dinamica lineare	de planta del análisis dinámico lineal
+dimensione dei blocchi attraverso le strisce	dimensión de los bloques a través de las bandas
+distanza degli irrigidimenti dall'estremità	distancia de los rigidizadores al extremo
+distanza minima tra le barre non definita	distancia mínima entre barras no definida
+distanza tra i muri ortogonali	distancia entre los muros ortogonales
+edificio esistente, per la camicia in cemento armato	edificio existente, para el encamisado de hormigón armado
+effetto dei compositi insieme a ciò che regge la fascia	efecto de los compuestos junto con lo que sostiene el dintel de fábrica
+effetto dei compositi insieme ad altri interventi sulla parete	efecto de los compuestos junto con otras intervenciones en el muro
+elemento shell	elemento de lámina
+faccia della volta con la rete	cara de la bóveda con la malla
+fascia in muratura alta {height} m, luce {span} m, sorretta da un cordolo o da un architrave ammorsato alle estremità	dintel de fábrica de {height} m de alto, luz {span} m, sostenido por un zuncho o un cargadero empotrado en los extremos
+fascia in muratura alta {height} m, luce {span} m: conta solo se la sorregge un cordolo o un architrave ammorsato alle estremità	dintel de fábrica de {height} m de alto, luz {span} m: cuenta solo si lo sostiene un zuncho o un cargadero empotrado en los extremos
+fascia in sommità della parete e sua altezza	banda en la coronación del muro y su altura
+fascia tagliata da un livello, o senza una mesh regolare	dintel cortado por un nivel, o sin una malla regular
+fascia tra aperture sfalsate: la sua luce non è definita	dintel entre huecos desalineados: su luz no está definida
+fattore di comportamento	factor de comportamiento
+fuori dal suo piano una parete in muratura non ha cerniere	fuera de su plano un muro de fábrica no tiene rótulas
+geometria del nucleo di confinamento non definita	geometría del núcleo de confinamiento no definida
+i dati della fascia non contano su un'asta che non è una trave di accoppiamento	los datos del dintel de fábrica no cuentan en una barra que no es una viga de acoplamiento
+i dati della fascia non contano: il guscio non è tra due aperture né sopra una	los datos del dintel de fábrica no cuentan: la lámina no está entre dos huecos ni sobre uno
+il testo non dà una legge per la muratura con un rinforzo composito	el texto no da una ley para la fábrica con un refuerzo compuesto
+imperniature verticali del cordolo di sommità	pasadores verticales del zuncho de coronación
+impostazioni del solutore	configuración del solucionador
+irrigidimenti del link	rigidizadores del link
+irrigidimenti intermedi del link	rigidizadores intermedios del link
+istanza di blocco	instancia de bloque
+kmod [-]	kmod [-]
+l'elemento teso della fascia non è tenuto alle estremità e non conta	el elemento traccionado del dintel de fábrica no está sujeto en los extremos y no cuenta
+la compressione è quella a metà altezza di ogni fila di gusci	la compresión es la de media altura de cada fila de láminas
+la parete in muratura non è, tra due livelli, un rettangolo di gusci a quattro nodi con aperture rettangolari	entre dos niveles el muro de fábrica no es un rectángulo de láminas de cuatro nudos con huecos rectangulares
+la parete non è un rettangolo pieno di gusci a quattro nodi con armatura da parete	el muro no es un rectángulo completo de láminas de cuatro nudos con armadura de muro
+la sovrapposizione delle barre non è trattenuta come chiede la norma	el solape de las barras no está sujeto como pide la norma
+la tensione verticale dei maschi accanto alla fascia è letta dai gusci, la minore dei due: {stress} MPa	la tensión vertical de los machones junto al dintel de fábrica se lee de las láminas, la menor de las dos: {stress} MPa
+larghezza della fascia in sommità	anchura de la banda en la coronación
+le ali delle pareti che la incontrano non sono contate	no se cuentan las alas de los muros que se unen a él
+le verifiche dei gusci in muratura sono delle sole pareti verticali	las verificaciones de láminas de fábrica son solo de muros verticales
+legame rigido	enlace rígido
+lo sforzo normale non lascia resistenza a flessione alla muratura	el esfuerzo normal no deja resistencia a flexión a la fábrica
+lunghezza della fascia sui muri ortogonali e loro spessore	longitud de la banda en los muros ortogonales y su espesor
+lunghezza efficace di svergolamento tra i ritegni torsionali	longitud eficaz de vuelco lateral entre las sujeciones a torsión
+lunghezza libera di inflessione	longitud de pandeo
+lunghezza nulla	longitud nula
+lunghezze libere di inflessione	longitudes de pandeo
+lunghezze libere di inflessione, o controventamento che impedisce lo sbandamento dei piani	longitudes de pandeo, o arriostramiento que impide el desplazamiento lateral de las plantas
+manca la faccia su cui stanno	falta la cara en la que están
+manca la resistenza τ0 della muratura, o l'ingranamento e la resistenza dei blocchi se è regolare	falta la resistencia τ0 de la fábrica, o la trabazón y la resistencia de las piezas si es regular
+manca la tipologia della muratura esistente	falta la tipología de la fábrica existente
+mancano dati dell'armatura della muratura, o il testo non ne dà la legge	faltan datos de la armadura de la fábrica, o el texto no da su ley
+mancano dati di ciò che regge la fascia	faltan datos de lo que sostiene el dintel de fábrica
+mancano le resistenze medie della muratura nuova	faltan las resistencias medias de la fábrica nueva
+materiale	material
+materiale delle fibre sulla parete	material de las fibras en el muro
+materiale esistente, per la camicia in acciaio	material existente, para el encamisado de acero
+materiale esistente, per lo stato della muratura	material existente, para el estado de la fábrica
+materiali in esercizio	materiales en servicio
+mezzo di unione	medio de unión
+misure del plinto	dimensiones de la zapata
+interventi del rinforzo della parete	obras del refuerzo del muro
+modulo plastico intorno all'asse debole	módulo plástico respecto al eje débil
+modulo plastico intorno all'asse forte	módulo plástico respecto al eje fuerte
+momento di progetto della muratura sospesa sull'architrave	momento de cálculo de la fábrica suspendida del dintel
+muratura sotto un'apertura che poggia a terra: non è una fascia	fábrica bajo un hueco que apoya en el terreno: no es un dintel
+nella forma del modo fondamentale	con la forma del modo fundamental
+nodo	nudo
+oblique alla rete	oblicuas a la malla
+parete in muratura di {count} gusci, altezza libera {height} m	muro de fábrica de {count} láminas, altura libre {height} m
+passo degli irrigidimenti intermedi	separación de los rigidizadores intermedios
+pressione laterale limite del terreno sul palo	presión lateral límite del terreno sobre el pilote
+q* limite [-]	q* límite [-]
+q0 dell'asta [-]	q0 de la barra [-]
+q0 dell'edificio [-]	q0 del edificio [-]
+rapporto tra carichi orizzontali e verticali	relación entre cargas horizontales y verticales
+resistenza a compressione data oltre la massima della tipologia: controllare che non contenga già i miglioramenti	resistencia a compresión dada superior a la máxima de la tipología: comprobar que no contenga ya las mejoras
+resistenza a compressione dei blocchi	resistencia a compresión de los bloques
+resistenza a compressione della muratura lungo i giunti	resistencia a compresión de la fábrica a lo largo de las juntas
+resistenza a trazione minima tra la matrice e il supporto della volta	resistencia a tracción mínima entre la matriz y el soporte de la bóveda
+resistenza dei muri ortogonali tirati dal pannello	resistencia de los muros transversales traccionados por el panel
+resistenza media dei blocchi	resistencia media de los bloques
+resistenze, copriferro e barre del pilastro dentro la camicia	resistencias, recubrimiento y barras del pilar dentro del encamisado
+riduzione di gruppo dei pali alla forza orizzontale, tra 0 e 1	reducción de grupo de los pilotes bajo fuerza horizontal, entre 0 y 1
+rinforzo composito non contato: non prosegue uguale fino ai due livelli, o il tratto è più basso che lungo	refuerzo compuesto no contado: no sigue igual hasta los dos niveles, o el tramo es más largo que alto
+rinforzo uguale sulle due facce	refuerzo igual en las dos caras
+schema dei controventi	disposición de los arriostramientos
+sezione	sección
+sezione rettangolare non valida	sección rectangular no válida
+sovrapposizione del tessuto agli incroci del cordolo di sommità	solape del tejido en los encuentros del zuncho de coronación
+spessore della camicia in cemento armato	espesor del encamisado de hormigón armado
+spessore della parete rettangolare	espesor del muro rectangular
+spessore e modulo elastico dello strato di regolarizzazione	espesor y módulo elástico de la capa de regularización
+spessore e resistenza della camicia in acciaio	espesor y resistencia del encamisado de acero
+spessore, materiale o copriferro cambiano lungo la stessa fila di gusci	el espesor, el material o el recubrimiento cambian a lo largo de la misma fila de láminas
+spessore, materiale, stato o interventi cambiano nella stessa fascia	espesor, material, estado o intervenciones cambian en el mismo dintel de fábrica
+spettro di risposta	espectro de respuesta
+spinta orizzontale sulla parete e sua altezza	empuje horizontal sobre el muro y su altura
+staffe della camicia	estribos del encamisado
+strisce di rinforzo della parete	bandas de refuerzo del muro
+strisce lungo l'asse dell'architrave	bandas a lo largo del eje del dintel
+strisce orizzontali o diagonali, non entrambe	bandas horizontales o diagonales, no ambas
+strisce verticali che chiudono il traliccio	bandas verticales que cierran la celosía
+tensione di rottura	tensión de rotura
+tipo di blocco della muratura	tipo de bloque de la mampostería
+tipologia materiale	tipo de material
+coefficienti parziali del materiale	coeficientes parciales del material
+fattore di confidenza	factor de confianza
+resistenza a taglio τ0 della muratura esistente	resistencia a cortante τ0 de la fábrica existente
+spessore, materiale, stato o interventi cambiano nella stessa parete in muratura lungo una linea spezzata	espesor, material, estado o intervenciones cambian en el mismo muro de fábrica a lo largo de una línea quebrada
+tensione verticale media nei maschi accanto alla fascia	tensión vertical media en los machones junto al dintel de fábrica
+tipologia plinto	tipo de zapata
+tratto di parete in muratura di {count} gusci tra le quote {low} e {high} m, altezza libera {height} m	tramo de muro de fábrica de {count} láminas entre las cotas {low} y {high} m, altura libre {height} m
+trazione di progetto dei carichi sopra l'architrave	tracción de cálculo de las cargas sobre el dintel
+un livello taglia un guscio con carichi o vincoli tra il piede e la testa	un nivel corta una lámina con cargas o apoyos entre el pie y la cabeza
+vincolo piastra	apoyo de losa
+{count} bulloni	{count} pernos
+{element} e {other}: lavorano insieme nel modello, la norma considera le sole diagonali tese	{element} y {other}: trabajan juntas en el modelo, la norma considera solo las diagonales traccionadas
+{element}: dati non validi per la verifica	{element}: datos no válidos para la comprobación
+{element}: diagonale di un controvento a K, che incontra le altre su una colonna tra i suoi estremi: {clause} non lo ammette in una struttura dissipativa	{element}: diagonal de un arriostramiento en K, que encuentra a las otras en un pilar entre sus extremos: {clause} no lo admite en una estructura disipativa
+{element}: diametri, ancoraggi, sovrapposizioni e barre intermedie dell'armatura della muratura non verificati, non sono nei dati	{element}: diámetros, anclajes, solapes y barras intermedias de la armadura de la fábrica no verificados, no están en los datos
+{element}: fasciatura sopra una camicia in cemento armato non considerata	{element}: vendaje sobre un encamisado de hormigón armado no considerado
+{element}: fasciatura «{name}» non considerata: {reason}	{element}: refuerzo envolvente «{name}» no considerado: {reason}
+{element}: fessure calcolate con il rapporto dei moduli dato, {given}, maggiore di {code} della norma: risultano più strette	{element}: fisuras calculadas con la relación de módulos dada, {given}, mayor que {code} de la norma: resultan más estrechas
+{element}: flessione e taglio nel piano sono nelle leggi delle sue cerniere	{element}: la flexión y el cortante en el plano están en las leyes de sus rótulas
+{element}: guscio secondario, i carichi verticali nella configurazione spostata non sono verificati	{element}: lámina secundaria, las cargas verticales en la configuración desplazada no se verifican
+{element}: i carichi verticali superano la capacità della cerniera	{element}: las cargas verticales superan la capacidad de la rótula
+{element}: i coefficienti degli interventi vanno confermati con prove sulla parete	{element}: los coeficientes de las intervenciones deben confirmarse con ensayos en el muro
+{element}: i dati non dicono la tipologia della struttura, q0 è confrontato con il massimo di tutte	{element}: los datos no dicen la tipología de la estructura, q0 se compara con el máximo de todas
+{element}: il fattore q in direzione {axis} è di un materiale che il modello non ha	{element}: el factor q en dirección {axis} es de un material que el modelo no tiene
+{element}: l'altra diagonale della croce non è nel modello, e il piano non si confronta nei due versi	{element}: la otra diagonal de la cruz no está en el modelo, y la planta no se compara en los dos sentidos
+{element}: l'armatura della muratura non conta in queste verifiche, conta per i maschi nuovi sotto sisma con la resistenza caratteristica delle barre	{element}: la armadura de la fábrica no cuenta en estas comprobaciones, cuenta para los machones nuevos bajo sismo con la resistencia característica de las barras
+{element}: la camicia in cemento armato non è riprogettata	{element}: el encamisado de hormigón armado no se rediseña
+{element}: la camicia in cemento armato è verificata solo sui pilastri	{element}: el encamisado de hormigón armado se comprueba solo en los pilares
+{element}: la duttilità dell'acciaio si verifica per travi, colonne e controventi	{element}: la ductilidad del acero se comprueba en vigas, pilares y arriostramientos
+{element}: le colonne non hanno momento resistente al nodo	{element}: los pilares no tienen momento resistente en el nudo
+{element}: le verifiche dei gusci valgono solo per il cemento armato	{element}: las verificaciones de láminas valen solo para hormigón armado
+{element}: manca la posizione delle barre nello spessore, fuori piano conta la sola muratura	{element}: falta la posición de las barras en el espesor, fuera del plano cuenta solo la fábrica
+{element}: mancano le legature tra le due reti	{element}: faltan los tirantes entre las dos mallas
+{element}: muratura esistente, le resistenze date sono prese come valori medi e divise per il fattore di confidenza {factor}	{element}: fábrica existente, las resistencias dadas se toman como valores medios y se dividen por el factor de confianza {factor}
+{element}: muratura «{name}», resistenza a compressione per {compression} e a taglio per {shear}; l'analisi tiene i moduli elastici dati, che il codice moltiplica per {moduli}	{element}: fábrica «{name}», resistencia a compresión por {compression} y a cortante por {shear}; el análisis mantiene los módulos elásticos dados, que la norma multiplica por {moduli}
+{element}: nessun'altra diagonale con cui formare una V	{element}: ninguna otra diagonal con la que formar una V
+{element}: nessuna trave in acciaio al vertice della V	{element}: ninguna viga de acero en el vértice de la V
+{element}: nessuna trazione sismica nella diagonale	{element}: ninguna tracción sísmica en la diagonal
+{element}: q = {q} in direzione {axis} di una costruzione esistente supera {greatest}: va giustificato con la duttilità disponibile	{element}: q = {q} en dirección {axis} de una construcción existente supera {greatest}: debe justificarse con la ductilidad disponible
+{element}: q è dato già composto, senza q0 e αu/α1: non è confrontato con quelli della norma	{element}: q se da ya compuesto, sin q0 ni αu/α1: no se compara con los de la norma
+{element}: resistenza dei blocchi non data, il limite del taglio è preso sulla resistenza della muratura	{element}: resistencia de los bloques no dada, el límite del cortante se toma sobre la resistencia de la fábrica
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto senza la tipologia della muratura	{element}: refuerzo «{name}» asignado, ninguna comprobación lo tiene en cuenta sin la tipología de la fábrica
+{element}: secondario, la duttilità per seguire gli spostamenti non è verificata	{element}: secundario, la ductilidad para seguir los desplazamientos no se verifica
+{element}: taglio fuori piano di una fascia senza compressione, la sua resistenza non è definita	{element}: cortante fuera del plano de un dintel de fábrica sin compresión, su resistencia no está definida
+{element}: trave al vertice della V senza un appoggio per lato	{element}: viga en el vértice de la V sin un apoyo a cada lado
+{element}: verifica non prevista per un pilastro con camicia in cemento armato	{element}: comprobación no prevista para un pilar con encamisado de hormigón armado
+{element}: zona {n}: barre aggiuntive non contate: {reason}	{element}: zona {n}: barras adicionales no contadas: {reason}
+{element}: {clause} chiede il confronto tra colonne e travi a ogni nodo, anche in sommità dell'ultima colonna	{element}: {clause} pide comparar pilares y vigas en cada nudo, también en la cabeza del último pilar
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica non regge	{element}: {clause} daría {capacity} kN, el texto impreso {printed} kN: con esta lectura la verificación no se cumple
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica regge	{element}: {clause} daría {capacity} kN, el texto impreso {printed} kN: con esta lectura la verificación se cumple
+{element}: {data} non definito	{element}: {data} no definido
+{element}: {other} arriva sull'anima della colonna e il nodo non ha un pannello d'anima da verificare	{element}: {other} llega al alma del pilar y el nudo no tiene un panel de alma que verificar
+{element}: è di un altro materiale e il suo momento resistente al nodo non è calcolato	{element}: es de otro material y su momento resistente en el nudo no se calcula
+{element}: è inclinata tra due piani e non è di tipo controvento: le verifiche dei controventi non la vedono	{element}: está inclinada entre dos plantas y no es de tipo arriostramiento: las verificaciones de los arriostramientos no la ven
+{face}, direzione {direction} dell'armatura	{face}, dirección {direction} de la armadura
+{file} non contiene una norma utilizzabile: {why}	{file} no contiene una norma utilizable: {why}
+{name} [masse: {cases}]	{name} [masas: {cases}]
+{name} — copia	{name} — copia
+Analisi sismica	Análisis sísmico
+Analisi modale: manca il {missing}% della massa in direzione {axis}, tra i modi non calcolati possono essercene di dovuti	Análisis modal: falta el {missing}% de la masa en dirección {axis}, entre los modos no calculados puede haber algunos exigidos
+Analisi modale: massa partecipante {total}% in direzione {axis}, meno di quanto richiede la norma	Análisis modal: masa participante {total}% en dirección {axis}, menos de lo que exige la norma
+Analisi statica lineare non ammessa in direzione {axis}: T1 = {period} s o edificio irregolare in altezza	Análisis estático lineal no admitido según {axis}: T1 = {period} s o edificio irregular en altura
+Periodo proprio {period} s in direzione {axis}, oltre i {last} s dello spettro: l'azione sismica non è definita	Periodo propio {period} s según {axis}, más allá de los {last} s del espectro: la acción sísmica no está definida
+La norma non dà i limiti di spostamento di interpiano: non verificati	La norma no da los límites del desplazamiento entre plantas: no verificado
+La norma non dice se allo stato limite {state} si verifica la resistenza: non verificata	La norma no dice si en el estado límite {state} se verifica la resistencia: no verificada
+La norma non dice quando è dovuta la componente verticale del sisma: non considerata	La norma no dice cuándo se debe considerar la componente vertical del sismo: no considerada
+Secondo ordine in direzione {axis}, piano a quota {lower} m: θ = {theta}, serve un'analisi non lineare	Segundo orden según {axis}, planta en la cota {lower} m: θ = {theta}, hace falta un análisis no lineal
+Piano a quota {lower} m: spostamento di interpiano o θ non calcolabili	Planta en la cota {lower} m: desplome entre plantas o θ no calculables
+Nessun piano riconosciuto: spostamenti di interpiano e θ non verificati	Ninguna planta reconocida: desplomes entre plantas y θ no verificados
+Manca lo spettro dello stato limite per gli spostamenti di interpiano	Falta el espectro del estado límite para los desplomes entre plantas
+Manca lo spettro {state}: resistenza sismica non verificata	Falta el espectro {state}: resistencia sísmica no verificada
+Condizione di carico {case}: ha carichi e manca tra le azioni dell'analisi sismica, non considerata	Caso de carga {case}: tiene cargas y falta entre las acciones del análisis sísmico, no considerado
+Isolatori: non considerati nelle verifiche	Aisladores: no considerados en las comprobaciones
+Pushover: risultati non riportati nelle verifiche	Pushover: resultados no trasladados a las comprobaciones
+Analisi nel tempo: risultati non riportati nelle verifiche	Análisis en el tiempo: resultados no trasladados a las comprobaciones
+Analisi nel tempo	Análisis en el tiempo
+smorzamento	amortiguamiento
+{name}: la norma del progetto non dà ancoraggi e uncini, ferri non generati	{name}: la norma del proyecto no da anclajes ni ganchos, barras no generadas
+Ω massimo, {element} [-]	Ω máximo, {element} [-]
+Ω massimo/minimo [-]	Ω máximo/mínimo [-]
+Ω minimo [-]	Ω mínimo [-]
+Ω minimo {least} in direzione {way} e {own} in direzione {other}: tutta la struttura cresce con {least}, e le colonne che servono la direzione {other} crescono meno di quanto chiedono i suoi elementi dissipativi	Ω mínimo {least} en dirección {way} y {own} en dirección {other}: toda la estructura crece con {least}, y los pilares que sirven la dirección {other} crecen menos de lo que piden sus elementos disipativos
+Ω minimo, {element} [-]	Ω mínimo, {element} [-]
+θ [-]	θ [-]
+θ massimo [-]	θ máximo [-]
+χ minimo [-]	χ mínimo [-]
+χLT [-]	χLT [-]
+SLC	SLC
+Manca lo spettro SLC: duttilità non verificata	Falta el espectro SLC: ductilidad no comprobada
+Pushover in direzione {axis}: curva di capacità non determinabile	Pushover en dirección {axis}: curva de capacidad no determinable
+Pushover in direzione {axis}: nessun collasso entro un decimo dell'altezza	Pushover en dirección {axis}: sin colapso hasta un décimo de la altura
+Pushover in direzione {axis}: servono le forze di piano dell'analisi dinamica, non determinabili	Pushover en dirección {axis}: se necesitan las fuerzas de planta del análisis dinámico, no determinables
+Pushover in direzione {axis}, piano a quota {lower} m: θ = {theta}, effetti del secondo ordine non inclusi	Pushover en dirección {axis}, planta a {lower} m: θ = {theta}, efectos de segundo orden no incluidos
+Pushover: componente verticale non considerata	Pushover: componente vertical no considerada
+Pushover: struttura deformabile torsionalmente, manca la distribuzione adattiva	Pushover: estructura flexible a torsión, falta la distribución adaptativa
+La norma non dà le regole dell'analisi statica non lineare: non eseguita	La norma no da las reglas del análisis estático no lineal: no realizado
+Pushover: la norma non dice quando serve la distribuzione adattiva, non verificato	Pushover: la norma no dice cuándo hace falta la distribución adaptativa, no verificado
+Pushover: spostamento richiesto/ultimo	Pushover: desplazamiento demandado/último
+Cerniera plastica: rotazione/rotazione ultima	Rótula plástica: rotación/rotación última
+Spostamento richiesto [m]	Desplazamiento demandado [m]
+Spostamento ultimo [m]	Desplazamiento último [m]
+Periodo T* [s]	Periodo T* [s]
+Rotazione [rad]	Rotación [rad]
+Rotazione ultima [rad]	Rotación última [rad]
+q* [-]	q* [-]
+Norma	Norma
+Pushover in direzione {axis}: un'estremità della pianta non segue il moto dell'edificio, curva non determinabile	Pushover en dirección {axis}: un extremo de la planta no sigue el movimiento del edificio, curva no determinable
+Pushover: livello a quota {level} m considerato torrino, non usato come punto di controllo	Pushover: nivel a la cota {level} m considerado torreón, no usado como punto de control
+Punto di controllo x [m]	Punto de control x [m]
+Punto di controllo y [m]	Punto de control y [m]
+il testo non dà una legge completa per questo elemento	el texto no da una ley completa para este elemento
+asse di flessione fuori dagli assi globali	eje de flexión fuera de los ejes globales
+luce di taglio non determinabile	luz de cortante no determinable
+la norma non dà le deformazioni limite del calcestruzzo	la norma no da las deformaciones límite del hormigón
+la norma non dà le rotazioni delle cerniere	la norma no da las rotaciones de las rótulas
+la sezione non ha riserva plastica dopo lo snervamento	la sección no tiene reserva plástica tras la fluencia
+Cerniere dell'asta {member} non ricavabili dalla sezione: {reason}	Rótulas de la barra {member} no deducibles de la sección: {reason}
+Cerniere dell'asta {member}: legge del verso più debole usata in entrambi i versi	Rótulas de la barra {member}: ley del sentido más débil usada en ambos sentidos
+Rotazione rispetto alla corda: domanda/capacità	Rotación de cuerda: demanda/capacidad
+Cerniere dell'asta {member}: con N = {force} kN nel pushover My o θu variano del {change}%, legge ricavata per i carichi verticali	Rótulas de la barra {member}: con N = {force} kN en el pushover My o θu varían un {change}%, la ley es la de las cargas verticales
+Cerniere dell'asta {member}: con N = {force} kN nel pushover la sezione non dà una legge, usata quella dei carichi verticali	Rótulas de la barra {member}: con N = {force} kN en el pushover la sección no da una ley, se usa la de las cargas verticales
+Materiali diversi con lo stesso nome, valori salvati non riportati: {names}	Materiales distintos con el mismo nombre, valores guardados no trasladados: {names}
+tipologia rinforzo parete	tipo de refuerzo del muro
+materiale FRCM	material FRCM
+strati e facce del rinforzo FRCM	capas y caras del refuerzo FRCM
+coefficiente di amplificazione FRCM	coeficiente de amplificación FRCM
+livello	nivel
+Dati salvati non riportati, elementi cambiati o non più nel progetto: {names}	Datos guardados no trasladados, elementos modificados o que ya no están en el proyecto: {names}
+Elementi allungati, dati estesi con i valori dell'estremo più vicino: {names}	Elementos alargados, datos extendidos con los valores del extremo más cercano: {names}
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto	{element}: refuerzo «{name}» asignado, ninguna verificación lo tiene en cuenta
+Fasciatura 1	Refuerzo envolvente 1
+tipologia della fasciatura	tipo del refuerzo envolvente
+materiale della fasciatura	material del refuerzo envolvente
+strati della fasciatura	capas del refuerzo envolvente
+larghezza e passo delle strisce	ancho y separación de las bandas
+Resistenza del nucleo confinato [Pa]	Resistencia del núcleo confinado [Pa]
+V della fasciatura [N]	V del refuerzo envolvente [N]
+Vy della fasciatura [N]	Vy del refuerzo envolvente [N]
+{element}: fasciatura «{name}» con dati mancanti o fuori dai limiti di applicazione; la verifica è quella senza	{element}: refuerzo envolvente «{name}» con datos que faltan o fuera de los límites de aplicación; la comprobación es la que no lo cuenta
+La norma non dice quanta massa devono avere i modi: non verificata	La norma no dice cuánta masa deben tener los modos: no verificada
+La norma non dice quando è ammessa l'analisi statica lineare: non verificato	La norma no dice cuándo se admite el análisis estático lineal: no verificado
+La norma non dà i limiti di θ: effetti del secondo ordine non verificati	La norma no da los límites de θ: efectos de segundo orden no verificados
+Legno: frecce istantanea, finale e netta; scelta della libreria: L/250 per la netta, che la norma non limita	Madera: flechas instantánea, final y neta; elección de esta biblioteca: L/250 para la neta, que la norma no limita
+Scorrimento, quota delle barre inclinate: manca l'altezza della parete	Deslizamiento, parte de las barras inclinadas: falta la altura del muro
+Inclinate sufficienti [-]	Barras inclinadas suficientes [-]
+Inclinate richieste [-]	Barras inclinadas requeridas [-]
+lw data, sostituita da quella del modello [m]	lw dada, sustituida por la del modelo [m]
+bw dato, sostituito da quello del modello [m]	bw dado, sustituido por el del modelo [m]
+Passo dei giunti della muratura non dato: tensione di distacco ridotta al {percent} %	Separación de las juntas de la fábrica no indicada: tensión de despegue reducida al {percent} %
+{element}: {clause} non dà γRd per il taglio delle pareti in questa classe di duttilità: {factor} è una scelta della libreria	{element}: {clause} no da γRd para el cortante de los muros en esta clase de ductilidad: {factor} es una elección de la biblioteca
+{element}: nessuna verifica per il suo materiale	{element}: ninguna comprobación para su material
+{element}: interazione fra taglio e torsione non scritta per le pareti dissipative	{element}: interacción entre cortante y torsión no escrita para los muros disipativos
+{element}: flessione fuori piano senza compressione, l'eccentricità non è definita	{element}: flexión fuera del plano sin compresión, la excentricidad no está definida
+{element}: rotazione differenziale fra plinti non calcolata	{element}: rotación diferencial entre zapatas no calculada
+curva di instabilità	curva de pandeo
+stratigrafia	estratigrafía
+tensione di snervamento	límite elástico
+dati di cedimento	datos de asiento
+modulo edometrico	módulo edométrico
+Capacità orizzontale palo	Capacidad horizontal del pilote
+{element}: non richiesta: {check}	{element}: no solicitada: {check}
+{element}: palo inclinato, resistenza alla forza orizzontale non calcolata	{element}: pilote inclinado, resistencia a la fuerza horizontal no calculada
+{element}: palo diviso in più elementi, resistenza alla forza orizzontale non calcolata	{element}: pilote dividido en varios elementos, resistencia a la fuerza horizontal no calculada
+{element}: terreno non uniforme lungo il palo, resistenza alla forza orizzontale non calcolata	{element}: terreno no uniforme a lo largo del pilote, resistencia a la fuerza horizontal no calculada
+dati geotecnici del palo	datos geotécnicos del pilote
+vincolo di testa del palo	restricción de la cabeza del pilote
+momento plastico del palo	momento plástico del pilote
+peso efficace del terreno	peso efectivo del terreno
+coesione non drenata del terreno	cohesión no drenada del terreno
+Palo corto [N]	Pilote corto [N]
+Palo intermedio [N]	Pilote intermedio [N]
+Palo lungo [N]	Pilote largo [N]
+Braccio [m]	Brazo [m]
+Capacità [N]	Capacidad [N]
+{element}: taglio dell'analisi, la progettazione in capacità della muratura armata non è dichiarata	{element}: cortante del análisis, el diseño por capacidad de la fábrica armada no está declarado
+{element}: taglio fuori piano di una muratura armata fessurata, la sua resistenza non è definita	{element}: cortante fuera del plano de una fábrica armada fisurada, su resistencia no está definida
+{element}: αu/α1 = {ratio}, oltre {limit} deve venire da un'analisi statica non lineare	{element}: αu/α1 = {ratio}, por encima de {limit} debe venir de un análisis estático no lineal

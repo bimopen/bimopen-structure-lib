@@ -1,0 +1,1034 @@
+Acciaio	Steel
+Acciaio per armature	Reinforcing steel
+Altezza [mm]	Height [mm]
+Altezza richiesta/presente [-]	Required/provided height [-]
+Amplificazione [-]	Amplification [-]
+Amplificazione del sisma [-]	Amplification of the earthquake [-]
+Angolo [°]	Angle [°]
+Angolo asola [°]	Slot angle [°]
+Aperture saldate	Welded openings
+Aperture saldate: {count}	Welded openings: {count}
+Architrave rinforzato: momento della muratura sospesa/capacità	Strengthened lintel: moment of the hanging masonry/capacity
+Architrave rinforzato: trazione dei carichi sovrastanti con il momento/capacità	Strengthened lintel: pull of the loads above with the moment/capacity
+Area aperture saldate: {value} mm²	Welded opening area: {value} mm²
+Area di gola: {value} mm²	Throat area: {value} mm²
+Area di taglio Anv: {value} mm²	Shear area Anv: {value} mm²
+Area di taglio delle nervature: {value} mm²	Stiffener shear area: {value} mm²
+Area efficace [m²]	Effective area [m²]
+Area efficace fondazione	Effective foundation area
+Area netta: {value} mm²	Net area: {value} mm²
+Area resistente/lorda [-]	Resisting/gross area [-]
+Area tesa Ant: {value} mm²	Tension area Ant: {value} mm²
+Armatura longitudinale [m²]	Longitudinal reinforcement [m²]
+Asola	Slot weld
+Asta governante: {name}	Governing member: {name}
+Asta per compressione: {name}	Member governing compression: {name}
+Asta {index}: altezza geometrica non valida per theta	Member {index}: invalid geometric height for theta
+Asta {index}: estremi duplicati dell'asta {previous}	Member {index}: endpoints duplicated from member {previous}
+Asta {index}: fondazione elastica non valida	Member {index}: invalid elastic foundation
+Asta {index}: lunghezza nulla	Member {index}: zero length
+Asta {index}: pre-deformazione su elemento non biella	Member {index}: pre-deformation on a non-truss element
+Asta {index}: riferimenti non validi	Member {index}: invalid references
+Asta {index}: spostamenti o sollecitazioni non validi per theta	Member {index}: invalid displacements or forces for theta
+Asta {index}: taglio orizzontale nullo, theta non definito	Member {index}: zero horizontal shear, theta is undefined
+Asta {member}: condizioni di estremità non supportate dal controllo di Eulero	Member {member}: end conditions not supported by the Euler check
+Asta {member}: lunghezza nulla	Member {member}: zero length
+Asta {member}: {error}	Member {member}: {error}
+Asta {name}: ancoraggio alla base non disegnato, manca la fondazione sotto il nodo	Member {name}: base anchorage not drawn, no footing under the node
+Asta {name}: dati del calcestruzzo o dell'acciaio mancanti, ferri non generati	Member {name}: concrete or steel data missing, bars not generated
+Asta {name}: ferri piegati a taglio non disegnati, la loro posizione non è nei dati	Member {name}: bent-up shear bars not drawn, their position is not in the data
+Asta {name}: sezione non rettangolare o non valida, ferri non generati	Member {name}: section not rectangular or not valid, bars not generated
+Aste	Members
+Avviso	Warning
+Azioni combinate legno	Combined timber actions
+Azioni nel piano muratura	In-plane masonry actions
+Base del pilastro: N–M con Mc,Rd della sommità	Column base: N–M with Mc,Rd of the top
+Biella	Truss member
+Diametro del vuoto [mm]	Diameter of the opening [mm]
+Blocco	Block
+Bottone	Plug weld
+Bullone {bolt}: fascia di rispetto interferente con la nervatura {rib}	Bolt {bolt}: clearance zone interferes with stiffener {rib}
+Bullone {index}: distanza dal bordo oltre il massimo	Bolt {index}: edge distance above the maximum
+Bullone {index}: fascia di rispetto oltre il bordo della piastra	Bolt {index}: clearance zone beyond the plate edge
+Bullone {index}: interasse insufficiente rispetto al foro precedente	Bolt {index}: insufficient spacing from the preceding hole
+Bullone {index}: interasse oltre il massimo	Bolt {index}: spacing above the maximum
+Bullone {index}: posizione fuori dalla piastra	Bolt {index}: position outside the plate
+C30/37 — valori dimostrativi	C30/37 — demonstration values
+Calcestruzzo	Concrete
+Capacità [N·m]	Capacity [N·m]
+Capacità [Pa]	Capacity [Pa]
+Capacità assiale [N]	Axial capacity [N]
+Capacità assiale palo	Pile axial capacity
+Capacità dei piatti di rinforzo [N]	Capacity of the added plates [N]
+Capacità per instabilità [N]	Buckling capacity [N]
+Capacità plastica [N]	Plastic capacity [N]
+Capacità richiesta [N]	Required capacity [N]
+Capacità richiesta [N·m]	Required capacity [N·m]
+Capriata 1	Truss 1
+Carico concentrato muratura	Concentrated masonry load
+Carico concentrato sull'elemento {element}: la posizione deve stare tra inizio e fine	Point load on element {element}: the position must lie between start and end
+Carico concentrato: l'elemento {element} non ha aste nel modello di calcolo	Point load: element {element} has no members in the analytical model
+Carico concentrato: la condizione di carico {case} non esiste	Point load: load case {case} does not exist
+Carico distribuito {index}: riferimento o valore non valido	Distributed load {index}: invalid reference or value
+Carico nodale {index}: riferimento o valore non valido	Nodal load {index}: invalid reference or value
+Carico sul bordo shell {index}: riferimento o valore non valido	Shell edge load {index}: invalid reference or value
+Carico superficiale {index}: riferimento o valore non valido	Surface load {index}: invalid reference or value
+Carico termico shell {index}: riferimento o valore non valido	Shell thermal load {index}: invalid reference or value
+Carico termico {index}: riferimento o valore non valido	Thermal load {index}: invalid reference or value
+Caso {n}	Case {n}
+Cedimento differenziale	Differential settlement
+Cedimento fondazione	Foundation settlement
+Cedimento {index}: grado di libertà non vincolato	Settlement {index}: unrestrained degree of freedom
+Cedimento {index}: riferimento o valore non valido	Settlement {index}: invalid reference or value
+Cerniere dell'asta {member}: camicia in acciaio non contata nelle rotazioni: {reason}	Hinges of member {member}: steel jacket not counted in the rotations: {reason}
+Circolare	Circular
+Classe del bullone non riconosciuta: {class}	Unrecognized bolt class: {class}
+Classe della sezione [-]	Section class [-]
+Classe massima [-]	Greatest class [-]
+Coefficiente [-]	Coefficient [-]
+Collegamenti bullonati: area resistente della diagonale	Bolted joints: resisting area of the diagonal
+Collegamenti colonna-fondazione in acciaio	Steel column bases
+Collegamenti dei link in acciaio	Joints of the links
+Collegamenti del link: momento	Joints of the link: moment
+Collegamenti del link: sforzo normale	Joints of the link: axial force
+Collegamenti del link: taglio	Joints of the link: shear
+Collegamenti delle diagonali	Joints of the diagonals
+Collegamenti trave-colonna in acciaio	Steel beam-to-column joints
+Collegamenti trave-colonna: cerniera della trave/capacità a flessione	Beam-to-column joints: hinge of the beam/bending capacity
+Collegamenti trave-colonna: cerniera della trave/capacità a taglio	Beam-to-column joints: hinge of the beam/shear capacity
+Collegamenti: plasticizzazione della diagonale/capacità	Joints: yielding of the diagonal/capacity
+Collegamento colonna-fondazione: cerniera della colonna/capacità	Column base: hinge of the column/capacity
+Colonna 1	Profile 1
+Colonne dei telai in acciaio	Columns of steel frames
+Combinazione {index}: vuota o con riferimenti non validi	Combination {index}: empty or invalid references
+Combinazione {n}	Combination {n}
+Completo ripristino: taglio lordo	Full penetration: gross shear
+Completo ripristino: taglio netto	Full penetration: net shear
+Completo ripristino: trazione lorda	Full penetration: gross tension
+Completo ripristino: trazione netta	Full penetration: net tension
+Compressione nodo	Joint compression
+Compressione sismica c.a.	Seismic axial compression RC
+Compressione sismica: domanda/capacità	Seismic compression: demand/capacity
+Compressione totale: {value} kN	Total compression: {value} kN
+Condizione di carico non valida: {case}	Invalid load case: {case}
+Condizione: {name}	Load case: {name}
+Confinamento al posto della duttilità c.a.	RC confinement in place of ductility
+Confinamento parete	Wall confinement
+Confinamento: richiesta/capacità	Confinement: demand/capacity
+Controventi eccentrici: sforzo normale quando i link si plasticizzano	Eccentric bracings: axial force when the links yield
+Controvento	Brace
+Copriferro minimo [m]	Minimum cover [m]
+Cordolo di sommità con FRCM: flessione fuori piano	Top edge beam with FRCM: out-of-plane bending
+Cordolo di sommità con FRCM: sovrapposizione agli incroci	Top edge beam with FRCM: overlap at the corners
+Cordolo di sommità con FRCM: taglio fuori piano	Top edge beam with FRCM: out-of-plane shear
+Cordolo di sommità con FRCM: trazione	Top edge beam with FRCM: tension
+Corona circolare	Annular
+Curvatura parete	Wall curvature
+Curvatura: domanda/capacità	Curvature: demand/capacity
+Dati dell'armatura a taglio-punzonamento non validi	Invalid punching reinforcement data
+Dati dell'armatura di base non validi	Invalid base reinforcement data
+Dati dell'armatura parete non validi	Invalid wall reinforcement data
+Dati dell'irrigiditore longitudinale non validi	Invalid longitudinal stiffener data
+Dati di calcolo del progetto non leggibili: {detail}	The project's calculation data cannot be read: {detail}
+Dati di calcolo in formato {found}: questa versione legge il formato {supported}	Calculation data in format {found}: this version reads format {supported}
+Dati di calcolo non scrivibili nel progetto: {detail}	Calculation data cannot be written to the project: {detail}
+Dati della zona di barre aggiuntive non validi	Invalid data of the zone of additional bars
+Dati non validi per le verifiche dei bulloni	Invalid bolt check data
+Dato di domanda non disponibile nel report	Demand data unavailable in the report
+Deformabilità acciaio	Steel serviceability
+Deformabilità c.a.	RC serviceability
+Deformabilità legno	Timber serviceability
+Deformabilità: freccia totale e finale	Serviceability: total and final deflection
+Dettagli di armatura c.a.	RC reinforcement detailing
+Dettagli di armatura della muratura	Reinforcement detailing of the masonry
+Dettagli di armatura: {rule}	Reinforcement detailing: {rule}
+Diagonali cicliche c.a.	RC cyclic diagonals
+Diagonali cicliche: richiesta e capacità	Cyclic diagonals: demand and capacity
+Diagonali dissipative: Ω massimo/minimo su limite	Dissipative diagonals: greatest/least Ω over the limit
+Diagonali nell'analisi	Diagonals in the analysis
+Diagonali tese in un verso, area sul piano [m²]	Diagonals pulled in one sense, area on plan [m²]
+Diagonali tese nei due versi in direzione {way}, piano da {lower} a {upper} m	Diagonals pulled in the two senses along {way}, storey from {lower} to {upper} m
+Diagonali tese nell'altro verso, area sul piano [m²]	Diagonals pulled in the other sense, area on plan [m²]
+Diametro apertura [mm]	Opening diameter [mm]
+Diametro medio dm: {value} mm	Mean diameter dm: {value} mm
+Differenza massima [-]	Greatest difference [-]
+Differenza sulla somma [-]	Difference over sum [-]
+Disegno esecutivo	Executive drawing
+Distanza presente/massima [-]	Provided/greatest distance [-]
+Documento geometrico: le verifiche normative dei componenti non sono eseguite.	Geometric document: normative component checks are not performed.
+Domanda [N]	Demand [N]
+Durabilità	Durability
+Durabilità 1	Durability 1
+Durabilità: copriferro minimo/copriferro	Durability: minimum cover/cover
+Duttilità acciaio	Steel ductility
+Duttilità dei controventi: classe, snellezza e spessori	Ductility of the braces: class, slenderness and thicknesses
+Duttilità parete	Wall ductility
+Duttilità: classe e rapporto assiale	Ductility: class and axial ratio
+Duttilità: fattore di curvatura richiesto	Ductility: required curvature factor
+Duttilità: q0 dell'edificio/q0 dell'asta	Ductility: q0 of the building/q0 of the member
+Eccentricità X [m]	Eccentricity X [m]
+Eccentricità Y [m]	Eccentricity Y [m]
+Eccentricità [m]	Eccentricity [m]
+Edificio	Building
+Edificio in muratura	Building of masonry
+Elementi T-STUB	T-STUB elements
+Elementi secondari	Secondary elements
+Elementi secondari: i collegamenti con gli altri elementi non sono verificati	Secondary elements: the connections with the other elements are not verified
+Elementi secondari: in questa analisi hanno la loro rigidezza e resistono al sisma come gli altri	Secondary elements: in this analysis they have their stiffness and resist the earthquake as the others
+Elementi secondari: in una costruzione esistente si trascurano solo se il loro contributo è favorevole, non verificato	Secondary elements: in an existing building they are neglected only if their contribution is favourable, not verified
+Elementi secondari: la loro quota di resistenza alle azioni orizzontali non è calcolata	Secondary elements: their share of the resistance to horizontal actions is not computed
+Elementi secondari: la regolarità dichiarata va giudicata contando anche loro, non verificato	Secondary elements: the regularity declared is to be judged with them too, not verified
+Elementi secondari: quota di rigidezza del piano a quota {lower} m non calcolabile	Secondary elements: share of stiffness of the storey at {lower} m cannot be computed
+Elementi secondari: rigidezza/limite	Secondary elements: stiffness/limit
+Errore	Error
+Esercizio: ampiezza delle fessure	Service: crack width
+Esercizio: deformazione massima	Service: maximum deflection
+Esercizio: tensioni di calcestruzzo e acciaio	Service: concrete and steel stresses
+Esito: {result}	Outcome: {result}
+Eurocodici	Eurocodes
+Faccia inferiore	Bottom face
+Faccia superiore	Top face
+Falda	Slope
+Fattore 1	Factor 1
+Fattore di comportamento [-]	Behaviour factor [-]
+Fattore di comportamento massimo [-]	Greatest behaviour factor [-]
+Fessurazione c.a.	RC cracking
+Fine cordone [%]	Weld end [%]
+Fondazione	Foundation
+Fondazione: area efficace (informativo)	Foundation: effective area (information)
+Fondazione: cedimento totale/limite	Foundation: total settlement/limit
+Fondazione: coesione + sovraccarico + peso	Foundation: cohesion + surcharge + weight
+Fondazione: eccentricità oltre il dominio efficace	Foundation: eccentricity beyond the effective domain
+Fondazione: momento ribaltante/stabilizzante	Foundation: overturning/stabilising moment
+Fondazione: momento senza compressione verticale	Foundation: moment without vertical compression
+Fondazione: pressione massima/capacità	Foundation: maximum pressure/capacity
+Fondazione: pressione media/capacità	Foundation: average pressure/capacity
+Fondazione: scorrimento sul piano di posa	Foundation: sliding on the bearing plane
+Fondazione: sollevamento, il terreno non reagisce a trazione	Foundation: uplift, the ground does not resist tension
+Fondazioni: rotazione differenziale/limite	Foundations: differential rotation/limit
+Forma della piastra	Plate shape
+Forza verticale delle diagonali [N]	Vertical force of the diagonals [N]
+Freccia massima	Maximum displacement
+Geometria del disegno delle nervature non valida	Invalid rib drawing geometry
+Geometria della parete non valida per l'armatura	Invalid wall geometry for reinforcement
+Geometria della piastra non valida per l'anteprima	Invalid shell geometry for preview
+Gerarchia acciaio	Steel hierarchy
+Gerarchia c.a.	RC hierarchy
+Gerarchia delle resistenze: azione sismica non distinta dai carichi verticali in questa analisi	Capacity design: this analysis does not tell the seismic action from the vertical loads
+Gerarchia: colonne e travi	Hierarchy: columns and beams
+Gerarchia: colonne e travi in acciaio	Hierarchy: steel columns and beams
+Gruppo {n}	Group {n}
+Guscio {index}: area nulla	Shell {index}: zero area
+Guscio {index}: fondazione elastica non valida	Shell {index}: invalid elastic foundation
+Guscio {index}: riferimenti non validi	Shell {index}: invalid references
+Guscio {index}: servono quattro nodi di una parete rettangolare verticale	Shell {index}: four nodes of a vertical rectangular wall are required
+Guscio {index}: spessore non valido	Shell {index}: invalid thickness
+Guscio {index}: vertici non complanari	Shell {index}: non-planar vertices
+Guscio {name}: geometria non valida, rete non generata	Shell {name}: invalid geometry, mesh not generated
+Guscio {name}: zone rinforzate della parete non disegnate	Shell {name}: reinforced zones of the wall not drawn
+Guscio {name}: barre aggiuntive e a punzonamento non disegnate	Shell {name}: additional and punching bars not drawn
+H [N]	H [N]
+H resistente [N]	H resistance [N]
+I nodi di riferimento non definiscono un piano valido	The reference nodes do not define a valid plane
+I nodi non individuano un piano non degenere	The nodes do not define a non-degenerate plane
+I risultati combinati appartengono a modelli diversi	The combined results belong to different models
+Il confinamento non basta: serve la verifica di duttilità in curvatura	The confinement is not enough: the curvature-ductility check is due
+Il contenuto copiato non è compatibile con il modello corrente	The copied content is not compatible with the current model
+Il gruppo contiene riferimenti non validi	The group contains invalid references
+Il modello non contiene condizioni di carico	The model contains no load cases
+Il modello non contiene elementi strutturali	The model contains no structural elements
+Il modello non contiene nodi	The model contains no nodes
+Il modello non contiene nodi o aste	The model contains no nodes or members
+Il piano richiede due o tre nodi di riferimento	The plane requires two or three reference nodes
+Il poligono della sezione si interseca	The section polygon self-intersects
+Il poligono della sezione è degenere	The section polygon is degenerate
+Il solutore sparse non ha raggiunto la convergenza in {iterations} iterazioni	The sparse solver did not converge in {iterations} iterations
+Inizio cordone [%]	Weld start [%]
+Instabilità locale dei link in acciaio	Local buckling of the links
+Interazione Y [-]	Interaction Y [-]
+Interazione Z [-]	Interaction Z [-]
+Interpiano: deriva/limite	Storey: drift/limit
+Irrigidimenti dei link in acciaio	Stiffeners of the links
+Istanza {index}: riferimenti non validi	Instance {index}: invalid references
+L'asse di rotazione deve avere lunghezza non nulla	The rotation axis must have nonzero length
+La combinazione di carico è vuota o contiene fattori non finiti	The load combination is empty or contains non-finite factors
+La forma della sezione non è descritta dai dati	The data do not describe the shape of the section
+La mesh torsionale non converge	The torsion mesh does not converge
+La norma chiama pendolo inverso una struttura con il {share}% della massa nel terzo superiore: qui sono verificati i telai e i controventi, non il fattore di comportamento di un pendolo	The code calls an inverted pendulum a structure with {share}% of its mass in the upper third: frames and bracings are checked here, not the behaviour factor of a pendulum
+La norma {id} di {file} è già nel programma	The code of practice {id} of {file} is already in the program
+La parete non si può seguire dalla base alla sommità	The wall cannot be followed from base to top
+La rotazione non conserva le zone di armatura piane dei gusci	Rotation does not preserve planar shell reinforcement zones
+La rotazione porta vincoli, molle, masse, collegamenti o cerniere plastiche fuori dagli assi globali	The rotation takes supports, springs, masses, links or plastic hinges off the global axes
+La verifica dei cordoni non è disponibile per saldature a piena penetrazione	Fillet weld check is not available for full-penetration welds
+Larghezza efficace [m]	Effective width [m]
+Larghezza richiesta/presente [-]	Required/provided width [-]
+Larghezza/spessore [-]	Width/thickness [-]
+Larghezza/spessore massimo [-]	Greatest width/thickness [-]
+Lati richiesti/presenti [-]	Required/provided sides [-]
+Le aste di un gruppo devono avere lo stesso tipo	Members in a group must have the same type
+Le condizioni di carico {first} e {second} si escludono: una combinazione ne prende una sola	Load cases {first} and {second} exclude one another: a combination takes only one
+Le coordinate della sezione devono essere finite	Section coordinates must be finite
+Le sezioni e i pannelli non sono allineati	Sections and panels are not aligned
+Le verifiche a taglio e trazione sono disponibili solo per bulloni e tirafondi	Shear and tension checks are available only for bolts and anchors
+Legame rigido {index}: riferimento non valido	Rigid link {index}: invalid reference
+Legno	Timber
+Legno: compressione con instabilità	Timber: compression with buckling
+Legno: frecce istantanea, finale e netta	Timber: instantaneous, final and net deflections
+Legno: interazione assiale e flessione	Timber: axial-bending interaction
+Legno: momento con instabilità flesso-torsionale	Timber: moment with lateral-torsional buckling
+Legno: sbandamento e svergolamento insieme, somma lineare dei rapporti (scelta della libreria)	Timber: column and lateral buckling together, linear sum of the ratios (choice of this library)
+Legno: taglio² + torsione	Timber: shear² + torsion
+Limite [-]	Limit [-]
+Limite [SI]	Limit [SI]
+Link 1	Link 1
+Link {index}: riferimento non valido	Link {index}: invalid reference
+Link: instabilità locale prima della plasticizzazione	Link: local buckling before yielding
+Link: irrigidimenti	Link: stiffeners
+Link: irrigidimenti intermedi	Link: intermediate stiffeners
+Link: lunghezza con sforzo normale	Link: length with axial force
+Link: omogeneità Ω	Link: Ω homogeneity
+Link: rotazione richiesta/limite	Link: required rotation/limit
+Link: taglio e momento all'estremità	Link: shear and moment at the end
+Link: Ω massimo/minimo su limite	Links: greatest/least Ω over the limit
+Livello 1	Level 1
+Livello 2	Level 2
+Livello {level}: i vincoli o i collegamenti impediscono l'impalcato rigido	Level {level}: supports or links prevent the rigid diaphragm
+Luce di riferimento [m]	Reference span [m]
+Lunghezza [m]	Length [m]
+Lunghezza compressa [m]	Compressed length [m]
+Lunghezza dell'asta non valida	Invalid member length
+Lunghezza massima [m]	Greatest length [m]
+Lunghezza totale asola [mm]	Total slot length [mm]
+Lunghezze libere lette dal modello: {about_y} m attorno a y, tra gli impalcati a quota {low_y} e {high_y} m; {about_z} m attorno a z, tra quelli a quota {low_z} e {high_z} m. Valgono perché è dichiarato il controventamento che impedisce lo sbandamento dei piani	Free lengths read from the model: {about_y} m about y, between the floors at elevations {low_y} and {high_y} m; {about_z} m about z, between those at elevations {low_z} and {high_z} m. They hold because the bracing that prevents the sway of the floors is declared
+M [N·m]	M [N·m]
+M capacità [N·m]	Capacity M [N·m]
+Gioco del foro [mm]	Hole clearance [mm]
+Manca un dato necessario alla verifica	A datum needed by the check is missing
+Materiale piastra	Plate material
+Materiale uniassiale 1	Uniaxial material 1
+Materiale {index}: non assegnato	Material {index}: unassigned
+Materiale {index}: proprietà non valide	Material {index}: invalid properties
+Meccanismo T-STUB: {mode}	T-STUB failure mode: {mode}
+Meccanismo locale: calcolare il periodo fondamentale prima della verifica	Local mechanism: calculate the fundamental period before checking
+Meccanismo locale: guscio {index} non valido	Local mechanism: invalid shell {index}
+Meccanismo locale: tamponatura {index} non valida	Local mechanism: invalid infill {index}
+Membrature dei controventi eccentrici	Members of eccentric bracings
+Mezzi di unione	Connectors
+Mezzo di unione 1	Connector 1
+Modello labile o matrice singolare al nodo {node}, direzione {direction}	Unstable model or singular matrix at node {node}, direction {direction}
+Modello strutturale	Structural model
+Momento X [N·m]	Moment X [N·m]
+Momento Y [N·m]	Moment Y [N·m]
+Momento [N·m]	Moment [N·m]
+Momento alla cerniera del piede [N·m]	Moment at the hinge of the foot [N·m]
+Momento alla cerniera della sommità [N·m]	Moment at the hinge of the top [N·m]
+Momento assiale associato al taglio non disponibile	Axial force associated with shear is unavailable
+Momento fuori piano [N·m]	Out-of-plane moment [N·m]
+Momento resistente fuori piano [N·m]	Out-of-plane moment resistance [N·m]
+Momento/capacità plastica [-]	Moment/plastic capacity [-]
+Muratura armata: N e M fuori piano	Reinforced masonry: out-of-plane N and M
+Muratura armata: N e M nel piano	Reinforced masonry: in-plane N and M
+Muratura confinata: le sue verifiche non ci sono, i pannelli sono verificati senza gli elementi che li confinano	Confined masonry: its checks are not there, the panels are checked without the elements that confine them
+Muratura: N e M nel piano	Masonry: in-plane N and M
+Muratura: carico concentrato/area efficace	Masonry: concentrated load/effective area
+Muratura: compressione e taglio	Masonry: compression and shear
+Muratura: eccentricità esecuzione e mezzeria	Masonry: construction and mid-height eccentricity
+Muratura: flessione e taglio trave di accoppiamento	Masonry: coupling beam flexure and shear
+My [N·m]	My [N·m]
+My capacità [N·m]	My capacity [N·m]
+Mz [N·m]	Mz [N·m]
+Mz capacità [N·m]	Mz capacity [N·m]
+N [N]	N [N]
+N capacità [N]	Capacity N [N]
+Nervatura {rib}: posizione non valida o duplicata	Rib {rib}: invalid or duplicate position
+Nervature	Ribs
+Nervature attive: {count}	Active stiffeners: {count}
+Nessun carico applicato: verifica peso proprio e condizioni	No load applied: check self-weight and load cases
+Nessun cordone di saldatura attivo	No active weld beads
+Nessun elemento T-STUB attivo	No active T-STUB element
+Nessun elemento in c.a. da riprogettare	No RC elements to redesign
+Nessun mezzo di unione posizionato	No connectors positioned
+Nessun modo di instabilità calcolabile con i carichi assegnati	No buckling mode can be computed with the assigned loads
+Nessun nodo nel campo di applicazione	No nodes in scope
+Nessun vincolo: il modello può avere moti rigidi liberi	No supports: the model can have free rigid-body motion
+Nessuna nervatura attiva per la verifica a taglio	No active stiffeners for the shear check
+Nessuna verifica {code} attiva per questa unione	No {code} check is enabled for this joint
+Neve	Snow
+Nodi	Nodes
+Nodo	Node
+Nodo esistente	Existing joint
+Nodo esistente: capacità a trazione	Existing joint: tension capacity
+Nodo fessurato	Cracked joint
+Nodo fessurato: tensione richiesta/disponibile	Cracked joint: required/available stress
+Nodo non valido: {index}	Invalid node: {index}
+Nodo {index}: coordinate o proprietà non valide	Node {index}: invalid coordinates or properties
+Nodo {index}: elemento isolato	Node {index}: isolated element
+Nodo {index}: posizione duplicata del nodo {previous}	Node {index}: position duplicated from node {previous}
+Nodo {name}: armatura del plinto non definita	Node {name}: footing reinforcement not defined
+Nodo {name}: armature dei pali non disegnate	Node {name}: pile reinforcement not drawn
+Nodo {name}: plinto su palo singolo, armature non disegnate	Node {name}: footing on a single pile, bars not drawn
+Nodo {name}: staffe di nodo senza pilastro o senza trave, non disegnate	Node {name}: joint stirrups without a column or a beam, not drawn
+Nodo: armatura orizzontale a trazione	Joint: horizontal tension reinforcement
+Nodo: compressione diagonale	Joint: diagonal compression
+Nome unione	Joint name
+Non assegnato	Unassigned
+Non soddisfatta	Not satisfied
+Nucleo dentro la camicia: permanente presente alla posa	Core inside the jacket: permanent load there when it was made
+N–M con l'eccentricità minima: domanda/capacità	N–M with the least eccentricity: demand/capacity
+N–M: domanda/capacità	N–M: demand/capacity
+Omogeneità delle diagonali	Homogeneity of the diagonals
+Omogeneità link acciaio	Steel link homogeneity
+Palo	Pile
+Palo: capacità di punta Terzaghi e Lancellotta	Pile: Terzaghi and Lancellotta base capacity
+Palo: domanda assiale/capacità	Pile: axial demand/capacity
+Palo: forza orizzontale/capacità	Pile: horizontal force/capacity
+Palo: integrazione adesione e attrito laterale	Pile: shaft adhesion and friction integration
+Pannelli d'anima dei nodi in acciaio	Web panels of steel nodes
+Pannello a taglio acciaio	Steel shear panel
+Pannello a taglio: domanda/capacità	Shear panel: demand/capacity
+Pannello d'anima del nodo: cerniere delle travi/capacità	Web panel of the node: hinges of the beams/capacity
+Pannello non reticolabile: la dimensione della maglia deve essere positiva	The panel cannot be meshed: the mesh size must be positive
+Pannello non reticolabile: materiale o spessore non validi	The panel cannot be meshed: invalid material or thickness
+Pannello non reticolabile: servono quattro vertici distinti, complanari e in ordine	The panel cannot be meshed: four distinct, coplanar corners in order are needed
+Parametri di trasformazione non finiti	Non-finite transformation parameters
+Parete	Wall
+Parete rinforzata fuori piano	Strengthened wall out of its plane
+Parete rinforzata: flessione della fascia di sommità tra i muri ortogonali	Strengthened wall: bending of the top strip between the walls across
+Parete rinforzata: flessione fuori piano tra i solai	Strengthened wall: out-of-plane bending between the floors
+Parete rinforzata: muri ortogonali tirati dalla fascia di sommità	Strengthened wall: walls across pulled by the strip at the top
+Parete rinforzata: ribaltamento con il cuneo dei muri ortogonali	Strengthened wall: overturning with the wedge of the walls across
+Parete rinforzata: ribaltamento, distacco della fascia	Strengthened wall: overturning, debonding of the band
+Parete rinforzata: ribaltamento, trazione della fascia	Strengthened wall: overturning, tension of the band
+Parete rinforzata: taglio della fascia di sommità ai muri ortogonali	Strengthened wall: shear of the top strip at the walls across
+Parete rinforzata: taglio fuori piano tra i solai	Strengthened wall: out-of-plane shear between the floors
+Parete: N–M con momento traslato e N dinamica	Wall: N–M with the moved-up moment and the dynamic N
+Parete: taglio amplificato/capacità; scelte della libreria: γRd {whole},{cents} anche in {class}, q maggiore, piano lordo, ρl tese e ρv d'anima	Wall: amplified shear/capacity; choices of this library: γRd {whole}.{cents} in {class} too, the greater q, storey floor to floor, ρl of the bars in tension and ρv of the web
+Parete: taglio amplificato/capacità; scelte della libreria: q maggiore, piano lordo, ρl tese e ρv d'anima	Wall: amplified shear/capacity; choices of this library: the greater q, storey floor to floor, ρl of the bars in tension and ρv of the web
+Parete: taglio fuori piano senza staffe	Wall: out-of-plane shear without stirrups
+Parete: variazione locale e azione totale ridistribuita	Wall: local variation and redistributed total action
+Passo presente/massimo [-]	Present/greatest spacing [-]
+Pendoli inversi in acciaio	Inverted pendulums of steel
+Pendolo inverso: colonna quando il piede si plasticizza	Inverted pendulum: column when its foot yields
+Pendolo inverso: effetti del secondo ordine	Inverted pendulum: second-order effects
+Pendolo inverso: fattore di comportamento in direzione {way}	Inverted pendulum: behaviour factor along {way}
+Pendolo inverso: snellezza della colonna	Inverted pendulum: slenderness of the column
+Pendolo inverso: θ dei piani non calcolato in questa analisi	Inverted pendulum: θ of the storeys not computed in this analysis
+Penetrazione [mm]	Penetration [mm]
+Perimetro [m]	Perimeter [m]
+Permanenti	Permanent
+Piano {n}	Plane {n}
+Pilastro	Column
+Plastica: interazione N–M–V	Plastic: N–M–V interaction
+Plinto 1	Foundation 1
+Plinto {name}	Footing {name}
+Portanza fondazione	Foundation bearing capacity
+Distanza dal centro [mm]	Distance from the centre [mm]
+Lati della piastra [mm]	Sides of the plate [mm]
+Diametro della piastra [mm]	Diameter of the plate [mm]
+Posizione dei mezzi di unione	Position of the fasteners
+Pre-deformazione {index}: riferimento o valore non valido	Pre-deformation {index}: invalid reference or value
+Presente [SI]	Provided [SI]
+Pressione [Pa]	Pressure [Pa]
+Pressioni di contatto	Contact pressures
+Pressoflessione c.a.	RC axial-bending
+Pressoflessione muratura	Masonry combined axial and flexure
+Pressoflessione: nessuno stato ultimo trovato lungo la sollecitazione	Bending with axial force: no ultimate state found along the demand
+Proprietà non valide: {entity} {index}	Invalid properties: {entity} {index}
+Punzonamento	Punching
+Punzonamento con staffe	Punching with stirrups
+Punzonamento faccia colonna	Punching at column face
+Punzonamento: faccia colonna	Punching: column face
+Punzonamento: perimetro 2d	Punching: 2d perimeter
+Punzonamento: staffe e calcestruzzo	Punching: stirrups and concrete
+Pushover della muratura in direzione {axis}: forze principali {forces}, massa partecipante del modo fondamentale {mass}%	Pushover of the masonry in direction {axis}: principal forces {forces}, participating mass of the fundamental mode {mass}%
+Pushover della muratura: condizione su tutti i maschi di un piano omessa, solai infinitamente rigidi o parete singola dichiarati dal progettista	Pushover of masonry: condition on all the piers of a storey left out, infinitely stiff floors or a single wall stated by the engineer
+Pushover della muratura: la capacità è entro uno spostamento di interpiano di {drift} volte l'altezza del piano	Pushover of the masonry: the capacity is within an interstorey drift of {drift} times the height of the storey
+Pushover della muratura: la capacità è dello spostamento dell'edificio; un pannello alla rotazione limite perde il taglio e conserva lo sforzo normale	Pushover of masonry: the capacity is that of the displacement of the building; a panel at its limit rotation loses its shear and keeps its axial force
+Pushover della muratura: q*/q* limite	Pushover of masonry: q*/limit q*
+Pushover: spostamenti di interpiano che limitano la capacità della muratura non verificati allo {state}	Pushover: interstorey drifts that bound the capacity of the masonry not verified at {state}
+Quota X [-]	Share X [-]
+Quota Y [-]	Share Y [-]
+Quota del momento [-]	Share of the moment [-]
+Rapporto assiale [-]	Axial ratio [-]
+Rapporto assiale massimo [-]	Greatest axial ratio [-]
+Rapporto di taglio [-]	Shear ratio [-]
+Rapporto di taglio massimo [-]	Greatest shear ratio [-]
+Rapporto minimo [-]	Least ratio [-]
+Relazione geometrica e verifiche {code} disponibili; gli altri componenti non sono verificati.	Geometric report and {code} checks available; other components are not checked.
+Relazione geometrica: {name}	Geometric report: {name}
+Residuo relativo	Relative residual
+Resistenza Bp,Rd: {value} kN	Punching resistance Bp,Rd: {value} kN
+Resistenza Fb,Rd: {value} kN	Bearing resistance Fb,Rd: {value} kN
+Resistenza Ft,Rd: {value} kN	Tension resistance Ft,Rd: {value} kN
+Resistenza Fv,Rd: {value} kN	Shear resistance Fv,Rd: {value} kN
+Resistenza Fw,Rd: {value} kN	Weld resistance Fw,Rd: {value} kN
+Resistenza Nnet,Rd: {value} kN	Net section resistance Nnet,Rd: {value} kN
+Resistenza Npl,Rd: {value} kN	Gross-section yield resistance Npl,Rd: {value} kN
+Resistenza T-STUB: {value} kN	T-STUB resistance: {value} kN
+Resistenza Veff,2,Rd: {value} kN	Block tearing resistance Veff,2,Rd: {value} kN
+Resistenza Vnet,Rd: {value} kN	Net-section shear resistance Vnet,Rd: {value} kN
+Resistenza Vpl,Rd: {value} kN	Gross-section shear resistance Vpl,Rd: {value} kN
+Resistenza [Pa]	Strength [Pa]
+Resistenza a compressione Nc,Rd: {value} kN	Compression resistance Nc,Rd: {value} kN
+Resistenza a taglio delle nervature: {value} kN	Stiffener shear resistance: {value} kN
+Resistenza dei link in acciaio	Resistance of steel links
+Resistenza di aderenza Nb,Rd: {value} kN	Bond resistance Nb,Rd: {value} kN
+Resistenza di punta palo	Pile base resistance
+Resistenza elastica acciaio	Elastic steel resistance
+Resistenza laterale palo	Pile shaft resistance
+Resistenza muratura	Masonry resistance
+Resistenza plastica acciaio	Plastic steel resistance
+Resistenze Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN	Resistances Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN
+Rettangolare	Rectangular
+Ribaltamento fondazione	Foundation overturning
+Ribaltamento globale: momento stabilizzante nullo	Global overturning: zero stabilizing moment
+Ribaltamento globale: nessuna reazione alla base disponibile	Global overturning: no base reactions available
+Ribaltamento globale: punto o asse di rotazione non validi	Global overturning: invalid rotation point or axis
+Ribaltamento globale: reazioni non valide o non finite	Global overturning: invalid or non-finite reactions
+Ridistribuzione parete	Wall redistribution
+Ridistribuzione trave di accoppiamento	Coupling beam redistribution
+Riduzione di gruppo [-]	Group reduction [-]
+Riferimento al nodo non valido	Invalid node reference
+Riferimento non valido: {entity} {index}	Invalid reference: {entity} {index}
+Riprogettazione barre piegate: dati di sezione o armatura non validi	Bent-bar redesign: invalid section or reinforcement data
+Riprogettazione barre piegate: il puntone di calcestruzzo non è sufficiente; aumentare l'armatura non basta	Bent-bar redesign: the concrete strut is insufficient; increasing reinforcement is not enough
+Riprogettazione barre piegate: nessun layout disponibile soddisfa la verifica	Bent-bar redesign: no available layout satisfies the check
+Riprogettazione confinamento: dati geometrici o materiali non validi	Confinement redesign: invalid geometry or material data
+Riprogettazione confinamento: nessun passo delle staffe disponibile soddisfa la verifica	Confinement redesign: no available stirrup spacing satisfies the check
+Riprogettazione diagonali cicliche: dati di sezione o armatura non validi	Cyclic diagonal redesign: invalid section or reinforcement data
+Riprogettazione diagonali cicliche: nessun layout di barre disponibile soddisfa la verifica	Cyclic diagonal redesign: no available bar layout satisfies the check
+Riprogettazione longitudinale: dati di sezione, armatura o interferro non validi	Longitudinal redesign: invalid section, reinforcement or clear-spacing data
+Riprogettazione longitudinale: nessun layout di barre compatibile con gli ingombri soddisfa la verifica	Longitudinal redesign: no bar layout compatible with the dimensions satisfies the check
+Riprogettazione nodo esistente: dati geometrici o materiali non validi	Existing joint redesign: invalid geometry or material data
+Riprogettazione nodo esistente: nessun layout di barre normali disponibile soddisfa la verifica	Existing joint redesign: no available normal-bar layout satisfies the check
+Riprogettazione nodo fessurato: dati geometrici o materiali non validi	Cracked joint redesign: invalid geometry or material data
+Riprogettazione nodo fessurato: nessun layout di staffe disponibile soddisfa la verifica	Cracked joint redesign: no available stirrup layout satisfies the check
+Riprogettazione nodo: dati geometrici o materiali non validi	Joint redesign: invalid geometry or material data
+Riprogettazione nodo: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Joint redesign: no available horizontal stirrup layout satisfies the check
+Riprogettazione parete: aumentare prima l'armatura verticale; le staffe orizzontali non governano	Wall redesign: increase vertical reinforcement first; horizontal stirrups do not govern
+Riprogettazione parete: aumentare prima le staffe orizzontali; l'armatura verticale non governa	Wall redesign: increase horizontal stirrups first; vertical reinforcement does not govern
+Riprogettazione parete: dati di sezione o armatura non validi	Wall redesign: invalid section or reinforcement data
+Riprogettazione parete: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Wall redesign: no available horizontal stirrup layout satisfies the check
+Riprogettazione punzonamento: dati di sezione o armatura non validi	Punching redesign: invalid section or reinforcement data
+Riprogettazione punzonamento: la faccia colonna non è sufficiente; aumentare le staffe non basta	Punching redesign: the column face is insufficient; increasing stirrups is not enough
+Riprogettazione punzonamento: nessun layout di staffe disponibile soddisfa la verifica	Punching redesign: no available stirrup layout satisfies the check
+Riprogettazione scorrimento: dati di sezione o armatura non validi	Sliding redesign: invalid section or reinforcement data
+Riprogettazione scorrimento: nessun layout di barre inclinate disponibile soddisfa la verifica	Sliding redesign: no available inclined-bar layout satisfies the check
+Riprogettazione taglio ciclico: dati di sezione o armatura non validi	Cyclic shear redesign: invalid section or reinforcement data
+Riprogettazione taglio ciclico: nessun layout di staffe disponibile soddisfa la verifica	Cyclic shear redesign: no available stirrup layout satisfies the check
+Riprogettazione taglio: dati di sezione o armatura non validi	Shear redesign: invalid section or reinforcement data
+Riprogettazione taglio: il puntone di calcestruzzo non è sufficiente; aumentare le staffe non basta	Shear redesign: concrete strut is insufficient; more stirrups are not enough
+Riprogettazione taglio: nessun layout di staffe disponibile soddisfa la verifica	Shear redesign: no available stirrup layout satisfies the check
+Riprogettazione torsione: aumentare prima l'armatura longitudinale; le staffe non governano	Torsion redesign: increase longitudinal reinforcement first; stirrups do not govern
+Riprogettazione torsione: aumentare prima le staffe; l'armatura longitudinale non governa	Torsion redesign: increase stirrups first; longitudinal reinforcement does not govern
+Riprogettazione torsione: dati di sezione o armatura non validi	Torsion redesign: invalid section or reinforcement data
+Riprogettazione torsione: il calcestruzzo non è sufficiente; aumentare le armature non basta	Torsion redesign: concrete is insufficient; more reinforcement is not enough
+Riprogettazione torsione: nessun layout di staffe disponibile soddisfa la verifica	Torsion redesign: no available stirrup layout satisfies the check
+Riprogettazione torsione: nessuna area longitudinale disponibile soddisfa la verifica	Torsion redesign: no available longitudinal area satisfies the check
+Rotazione link acciaio	Steel link rotation
+SLD	DLS
+SLE	SLS
+SLE frequente	SLS frequent
+SLE quasi permanente	SLS quasi-permanent
+SLE rara	SLS rare
+SLO	OLS
+SLU	ULS
+SLV	SLV
+Saldatura a piena penetrazione	Full-penetration weld
+Saldature	Welds
+Saldature all'anima, domanda/capacità [-]	Welds to the web, demand/capacity [-]
+Saldature alle piattabande, domanda/capacità [-]	Welds to the flanges, demand/capacity [-]
+Sbalzo della piastra: {value} mm	Base plate cantilever: {value} mm
+Scala 1	Stair 1
+Scorrimento fondazione	Foundation sliding
+Scorrimento globale: definire attrito, aderenza o spinta passiva	Global sliding: define friction, adhesion or passive force
+Scorrimento globale: nessuna reazione alla base disponibile	Global sliding: no base reaction available
+Scorrimento globale: parametri di contatto non validi	Global sliding: invalid contact parameters
+Scorrimento globale: reazioni non valide o non finite	Global sliding: invalid or non-finite reactions
+Scorrimento parete	Wall sliding
+Scorrimento: domanda/capacità	Sliding: demand/capacity
+Seleziona almeno un elemento per il gruppo	Select at least one element for the group
+Seleziona almeno un nodo da allineare	Select at least one node to align
+Servono almeno due sezioni per definire un pannello	At least two sections are required to define a panel
+Servono almeno tre punti per la sezione poligonale	At least three points are required for the polygon section
+Sezione con la camicia: N–M	Section with the jacket: N–M
+Sezione con la camicia: N–M senza il permanente del nucleo	Section with the jacket: N–M without the permanent load of the core
+Sezione con la camicia: taglio	Section with the jacket: shear
+Sezione di classe 4 senza sezione efficace	Class 4 section without an effective section
+Sezione {index}: non assegnata	Section {index}: unassigned
+Sezione {index}: proprietà non valide	Section {index}: invalid properties
+Sezione {section}: quota o spessore non valido	Section {section}: invalid position or thickness
+Shell	Shell
+Snellezza [-]	Slenderness [-]
+Snellezza acciaio	Steel slenderness
+Snellezza adimensionale [-]	Non-dimensional slenderness [-]
+Snellezza adimensionale massima [-]	Greatest non-dimensional slenderness [-]
+Snellezza dell'anima [-]	Web slenderness [-]
+Snellezza massima [-]	Greatest slenderness [-]
+Snellezza massima dell'anima [-]	Greatest web slenderness [-]
+Snellezza minima [-]	Least slenderness [-]
+Snellezza: valore/limite	Slenderness: value/limit
+Soddisfatta	Satisfied
+Solaio	Slab
+Sovrapposizione [m]	Overlap [m]
+Sovrapposizione minima [m]	Least overlap [m]
+Spessore [mm]	Thickness [mm]
+Spessore disponibile: {value} mm	Available thickness: {value} mm
+Spessore piastra [mm]	Plate thickness [mm]
+Spessore richiesto/presente [-]	Required/provided thickness [-]
+Spessore richiesto: {value} mm	Required thickness: {value} mm
+Spostamento di interpiano	Inter-storey drift
+Stabilità a pressoflessione acciaio	Steel beam-column stability
+Stabilità a pressoflessione legno	Timber beam-column stability
+Stabilità a pressoflessione, metodo A: N, My e Mz	Beam-column stability, method A: N, My and Mz
+Stabilità acciaio	Steel stability
+Stabilità c.a.	RC stability
+Stabilità colonna legno	Timber column stability
+Stabilità trave legno	Timber beam stability
+Stabilità: carico assiale/capacità	Stability: axial load/capacity
+Stabilità: momento di secondo ordine e N–M	Stability: second-order moment and N–M
+Strato 1	Layer 1
+Supporto: area efficace di compressione non definita	Support: effective compression area is not defined
+Supporto: resistenza di progetto non definita	Support: design strength is not defined
+Supporto: sbalzo della piastra non definito	Support: base plate cantilever is not defined
+Svergolamento acciaio	Steel lateral-torsional buckling
+Svergolamento: momento/capacità	Lateral-torsional buckling: moment/capacity
+T-STUB governante: {index}	Governing T-STUB: {index}
+Taglio c.a.	RC shear
+Taglio ciclico c.a.	RC cyclic shear
+Taglio ciclico: contributi calcestruzzo, assiale e staffe	Cyclic shear: concrete, axial and stirrup contributions
+Taglio e torsione c.a.	RC shear and torsion
+Taglio e torsione legno	Timber shear and torsion
+Taglio e torsione: interazione	Shear and torsion: interaction
+Taglio fuori piano [N]	Out-of-plane shear [N]
+Taglio nel pannello [N]	Shear in the panel [N]
+Taglio parete	Wall shear
+Taglio per bullone: {value} kN	Shear per bolt: {value} kN
+Taglio per tirafondo: {value} kN	Shear per anchor: {value} kN
+Taglio resistente fuori piano [N]	Out-of-plane shear resistance [N]
+Taglio senza staffe: domanda/capacità	Shear without stirrups: demand/capacity
+Taglio totale: {value} kN	Total shear: {value} kN
+Taglio-compressione parete	Wall shear-compression
+Taglio-compressione: domanda/capacità	Shear-compression: demand/capacity
+Taglio/capacità [-]	Shear/capacity [-]
+Taglio: domanda/capacità	Shear: demand/capacity
+Tamponatura 1	Infill 1
+Tamponatura {index}: spessore connesso, peso o resistenza non validi	Infill {index}: invalid connected thickness, weight or strength
+Telai controventati: stabilità quando le diagonali si plasticizzano	Braced frames: buckling when the diagonals yield
+Telai: colonna quando le travi si plasticizzano	Frames: column when the beams yield
+Telai: momento, sforzo normale e taglio alla cerniera della trave	Frames: moment, axial force and shear at the hinge of the beam
+Telai: stabilità della trave con la cerniera plastica	Frames: buckling of the beam with its plastic hinge
+Telai: taglio della colonna quando le travi si plasticizzano	Frames: shear of the column when the beams yield
+Telaio	Frame
+Telaio dimostrativo	Demonstration frame
+Telaio {n}	Frame {n}
+Tensione di distacco [Pa]	Debonding stress [Pa]
+Tensione equivalente [Pa]	Equivalent stress [Pa]
+Tensione resistente al distacco [Pa]	Resisting debonding stress [Pa]
+Tensioni in esercizio c.a.	RC service stresses
+Termine My [-]	My term [-]
+Termine Mz [-]	Mz term [-]
+Termine assiale [-]	Axial term [-]
+Theta geometrico: asta {index} non valida	Geometric theta: invalid member {index}
+Tipo apertura	Opening type
+Collegamento	Fastener
+Tirafondi: estrazione solo per aderenza; rifollamento non è simulato.	Anchors: pull-out by bond only; bearing is not simulated.
+Tirafondi: resistenza di aderenza non definita	Anchors: bond strength is not defined
+Torsione c.a.	RC torsion
+Torsione: domanda/capacità	Torsion: demand/capacity
+Trave	Beam
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali	Beam of the V bracing: after the yielding of the diagonals
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali, momenti d'estremità dell'analisi	Beam of the V bracing: after the yielding of the diagonals, end moments of the analysis
+Trave dei controventi a V: senza il sostegno delle diagonali	Beam of the V bracing: without the support of the diagonals
+Trave dei controventi a V: senza il sostegno delle diagonali, momenti d'estremità dell'analisi	Beam of the V bracing: without the support of the diagonals, end moments of the analysis
+Trave di accoppiamento muratura	Masonry coupling beam
+Trave di accoppiamento: variazione e assiale alla base	Coupling beam: variation and base axial force
+Travi	Beams
+Travi dei controventi a V	Beams of V bracings
+Travi dei telai in acciaio	Beams of steel frames
+Travi e colonne dei telai controventati	Beams and columns of braced frames
+Trazione [N]	Tension [N]
+Trazione nel muro ortogonale [N]	Pull in the wall across [N]
+Trazione nella fascia [N]	Tension in the band [N]
+Trazione nodo	Joint tension
+Trazione per T-STUB: {value} kN	Tension per T-STUB: {value} kN
+Trazione per bullone: {value} kN	Tension per bolt: {value} kN
+Trazione per tirafondo: {value} kN	Tension per anchor: {value} kN
+Trazione resistente [N]	Pull resistance [N]
+Trazione resistente del muro ortogonale [N]	Pull resistance of the wall across [N]
+Trazione resistente della fascia [N]	Tensile resistance of the band [N]
+Trazione totale: {value} kN	Total tension: {value} kN
+Trinomio portanza	Bearing trinomial
+Troppe barre nell'anteprima: aumenta il passo	Too many bars in preview: increase spacing
+Troppe barre nell'armatura a taglio-punzonamento	Too many bars in punching reinforcement
+Troppe barre nell'armatura parete	Too many bars in wall reinforcement
+Troppe barre nella zona di barre aggiuntive	Too many bars in the zone of additional bars
+Unione 1	Connection 1
+Unione di forza 1	Force joint 1
+Unione {index}: riferimento non valido	Connection {index}: invalid reference
+Utilizzo T-STUB: {value}	T-STUB utilization: {value}
+Utilizzo compressione: {value}	Compression utilization: {value}
+Utilizzo estrazione: {value}	Pull-out utilization: {value}
+Utilizzo flessione piastra: {value}	Plate bending utilization: {value}
+Utilizzo punzonamento: {value}	Punching utilization: {value}
+Utilizzo rifollamento: {value}	Bearing utilization: {value}
+Utilizzo saldature: {value}	Weld utilization: {value}
+Utilizzo sezione netta: {value}	Net section utilization: {value}
+Utilizzo snervamento sezione lorda: {value}	Gross-section yielding utilization: {value}
+Utilizzo strappo di blocco: {value}	Block tearing utilization: {value}
+Utilizzo taglio nervature: {value}	Stiffener shear utilization: {value}
+Utilizzo taglio sezione lorda: {value}	Gross-section shear utilization: {value}
+Utilizzo taglio sezione netta: {value}	Net-section shear utilization: {value}
+Utilizzo verticale [-]	Vertical utilization [-]
+Utilizzo: {value}	Utilization: {value}
+V [N]	V [N]
+V amplificato [N]	Amplified V [N]
+V capacità [N]	Capacity V [N]
+V dalla progettazione in capacità [N]	V from capacity design [N]
+V fessurazione diagonale [N]	Diagonal cracking V [N]
+V massima [N]	Maximum shear [N]
+V minima [N]	Minimum shear [N]
+Valore non finito: {entity} {index}	Non-finite value: {entity} {index}
+Vento	Wind
+Vento: coefficienti globali, per la struttura; rivestimenti e fissaggi richiedono i coefficienti locali cpe,10 e cpe,1, non applicati	Wind: global coefficients, for the structure; cladding and fixings need the local coefficients cpe,10 and cpe,1, not applied
+Vento: cono o piramide senza coefficienti, gusci senza carico: {shells}	Wind: cone or pyramid without coefficients, shells without load: {shells}
+Vento: cupola o cono con la sommità piana senza coefficienti, gusci senza carico: {shells}	Wind: dome or cone with a level top without coefficients, shells without load: {shells}
+Vento: cupola su pianta poligonale senza coefficienti, gusci senza carico: {shells}	Wind: dome on a polygonal plan without coefficients, shells without load: {shells}
+Vento: gusci senza carico: {shells}	Wind: shells without load: {shells}
+Vento: senza pressione interna, mancano le aperture o un coefficiente	Wind: no internal pressure, the openings or a coefficient are missing
+Verifica non disponibile per questa forma di sezione	Check not available for this section shape
+Verifiche {code}	{code} checks
+Vincolo piastra {index}: riferimento non valido	Shell support {index}: invalid reference
+Volta rinforzata: distacco per curvatura alla fessurazione della matrice	Strengthened vault: debonding by curvature as the matrix cracks
+Volta rinforzata: distacco sotto i carichi	Strengthened vault: debonding under the loads
+Volta rinforzata: flessione con sforzo normale	Strengthened vault: bending with axial force
+Volta rinforzata: taglio sulla parte compressa	Strengthened vault: shear on the compressed part
+Von Mises: tensione equivalente/resistenza	Von Mises: equivalent stress/strength
+Vy capacità [N]	Vy capacity [N]
+Zone rinforzate fuori dalla parete	Reinforced zones outside the wall
+Zona di barre aggiuntive inesistente	No such zone of additional bars
+Zona {n}	Zone {n}
+altezza del cordolo di sommità	height of the edge beam at the top
+altezza del plinto	footing height
+altezza della sezione	depth of the section
+ancoraggio della rete alle estremità dell'architrave	anchorage of the mesh at the ends of the lintel
+ancoraggio della rete oltre gli estremi del tratto di volta	anchorage of the mesh past the ends of the part of vault
+ancoraggio insufficiente oltre il punto verificato	not enough anchorage beyond the checked point
+angolo d'attrito dei giunti	friction angle of the joints
+armatura a taglio	shear reinforcement
+armatura longitudinale	longitudinal reinforcement
+armatura longitudinale della camicia	longitudinal bars of the jacket
+armatura orizzontale	horizontal reinforcement
+asta	member
+barre delle zone rinforzate non contate	bars of the reinforced zones not counted
+blocco	block
+braccio interno dell'architrave, entro la luce e l'altezza della fascia	inner lever arm of the lintel, within the span and the height of the spandrel
+capacità a flessione del collegamento colonna-fondazione	bending capacity of the column base
+capacità a flessione del collegamento del link	bending capacity of the joint of the link
+capacità a flessione del collegamento trave-colonna	bending capacity of the beam-to-column joint
+capacità a sforzo normale del collegamento del link	axial capacity of the joint of the link
+capacità a taglio del collegamento del link	shear capacity of the joint of the link
+capacità a taglio del collegamento trave-colonna	shear capacity of the beam-to-column joint
+capacità a trazione dell'elemento teso della fascia	tensile capacity of the element in tension of the spandrel
+capacità dei collegamenti della diagonale	capacity of the joints of the diagonal
+capacità del palo	pile capacity
+capacità delle saldature degli irrigidimenti	capacity of the welds of the stiffeners
+capacità portante	bearing capacity
+carico di pre-deformazione	pre-deformation load
+carico di progetto sull'architrave	design load on the lintel
+carico distribuito	distributed load
+carico nodale	nodal load
+carico sul bordo shell	shell edge load
+carico superficiale	surface load
+carico termico	thermal load
+carico termico shell	shell thermal load
+centro di curvatura della volta, fuori dal suo spessore	centre of curvature of the vault, outside its thickness
+classe di duttilità e q0 del link	ductility class and q0 of the link
+coefficiente del distacco intermedio	factor of the intermediate debonding
+compressione nel tratto di volta	compression in the part of vault
+compressione permanente presente alla posa della camicia	permanent compression there when the jacket was made
+condizione di carico	load case
+confinamento, duttilità e scorrimento non verificati per le pareti di gusci	confinement, ductility and sliding not checked for walls of shells
+cordoli o catene ai piani	edge beams or ties at the floors
+cordolo o architrave resistente a flessione e ammorsato alle estremità, per il taglio della fascia	bond beam or lintel that resists bending and is held at its ends, for the shear of the spandrel
+dati mancanti o fuori dai limiti della norma	data missing or out of the limits of the code
+dell'analisi statica lineare	of the linear static analysis
+di piano dell'analisi dinamica lineare	of the storeys in the linear dynamic analysis
+dimensione dei blocchi attraverso le strisce	size of the blocks across the strips
+distanza degli irrigidimenti dall'estremità	distance of the stiffeners from the end
+distanza minima tra le barre non definita	least distance between the bars not defined
+distanza tra i muri ortogonali	distance between the walls across
+edificio esistente, per la camicia in cemento armato	existing building, for the jacket of reinforced concrete
+effetto dei compositi insieme a ciò che regge la fascia	effect of the composites together with what holds the spandrel
+effetto dei compositi insieme ad altri interventi sulla parete	effect of the composites together with other works on the wall
+elemento shell	shell element
+faccia della volta con la rete	face of the vault with the mesh
+fascia in muratura alta {height} m, luce {span} m, sorretta da un cordolo o da un architrave ammorsato alle estremità	masonry spandrel {height} m high, span {span} m, carried by an edge beam or a lintel held at its ends
+fascia in muratura alta {height} m, luce {span} m: conta solo se la sorregge un cordolo o un architrave ammorsato alle estremità	masonry spandrel {height} m high, span {span} m: it counts only where an edge beam or a lintel held at its ends carries it
+fascia in sommità della parete e sua altezza	band at the top of the wall and its height
+fascia tagliata da un livello, o senza una mesh regolare	spandrel cut by a level, or without a regular mesh
+fascia tra aperture sfalsate: la sua luce non è definita	spandrel between openings out of line: its span is not defined
+fattore di comportamento	behaviour factor
+fuori dal suo piano una parete in muratura non ha cerniere	a masonry wall has no hinges out of its plane
+geometria del nucleo di confinamento non definita	confinement core geometry not defined
+i dati della fascia non contano su un'asta che non è una trave di accoppiamento	the data of the spandrel do not count on a member that is not a coupling beam
+i dati della fascia non contano: il guscio non è tra due aperture né sopra una	the data of the spandrel do not count: the shell is neither between two openings nor above one
+il testo non dà una legge per la muratura con un rinforzo composito	the text gives no law for masonry with a composite reinforcement
+imperniature verticali del cordolo di sommità	vertical pins of the edge beam at the top
+impostazioni del solutore	solver settings
+irrigidimenti del link	stiffeners of the link
+irrigidimenti intermedi del link	intermediate stiffeners of the link
+istanza di blocco	block instance
+kmod [-]	kmod [-]
+l'elemento teso della fascia non è tenuto alle estremità e non conta	the element in tension of the spandrel is not held at its ends and does not count
+la compressione è quella a metà altezza di ogni fila di gusci	the compression is that at mid-height of each row of shells
+la parete in muratura non è, tra due livelli, un rettangolo di gusci a quattro nodi con aperture rettangolari	between two levels the masonry wall is not a rectangle of four-node shells with rectangular openings
+la parete non è un rettangolo pieno di gusci a quattro nodi con armatura da parete	the wall is not a full rectangle of four-node shells with wall reinforcement
+la sovrapposizione delle barre non è trattenuta come chiede la norma	the lap of the bars is not held as the code asks
+la tensione verticale dei maschi accanto alla fascia è letta dai gusci, la minore dei due: {stress} MPa	the vertical stress of the piers beside the spandrel is read from the shells, the lesser of the two: {stress} MPa
+larghezza della fascia in sommità	width of the band at the top
+le ali delle pareti che la incontrano non sono contate	the flanges of the walls that meet it are not counted
+le verifiche dei gusci in muratura sono delle sole pareti verticali	the checks of masonry shells are of upright walls alone
+legame rigido	rigid link
+lo sforzo normale non lascia resistenza a flessione alla muratura	the axial force leaves the masonry no strength in bending
+lunghezza della fascia sui muri ortogonali e loro spessore	length of the band on the walls across and their thickness
+lunghezza efficace di svergolamento tra i ritegni torsionali	effective length for lateral buckling between the torsional restraints
+lunghezza libera di inflessione	effective length
+lunghezza nulla	zero length
+lunghezze libere di inflessione	effective lengths for buckling
+lunghezze libere di inflessione, o controventamento che impedisce lo sbandamento dei piani	effective lengths for buckling, or bracing that prevents the sway of the storeys
+manca la faccia su cui stanno	the face they are on is missing
+manca la resistenza τ0 della muratura, o l'ingranamento e la resistenza dei blocchi se è regolare	the strength τ0 of the masonry is missing, or the interlocking and the strength of the blocks if it is regular
+manca la tipologia della muratura esistente	the type of the existing masonry is missing
+mancano dati dell'armatura della muratura, o il testo non ne dà la legge	data of the reinforcement of the masonry are missing, or the text gives no law for it
+mancano dati di ciò che regge la fascia	data of what holds the spandrel are missing
+mancano le resistenze medie della muratura nuova	the mean strengths of the new masonry are missing
+materiale	material
+materiale delle fibre sulla parete	fibre material on the wall
+materiale esistente, per la camicia in acciaio	existing material, for the steel jacket
+materiale esistente, per lo stato della muratura	existing material, for the state of the masonry
+materiali in esercizio	materials in service
+mezzo di unione	fastener
+misure del plinto	footing dimensions
+interventi del rinforzo della parete	works of the reinforcement of the wall
+modulo plastico intorno all'asse debole	plastic modulus about the weak axis
+modulo plastico intorno all'asse forte	plastic modulus about the strong axis
+momento di progetto della muratura sospesa sull'architrave	design moment of the masonry hanging on the lintel
+muratura sotto un'apertura che poggia a terra: non è una fascia	masonry under an opening that stands on the ground: it is not a spandrel
+nella forma del modo fondamentale	in the shape of the fundamental mode
+nodo	node
+oblique alla rete	oblique to the mesh
+parete in muratura di {count} gusci, altezza libera {height} m	masonry wall of {count} shells, free height {height} m
+passo degli irrigidimenti intermedi	spacing of the intermediate stiffeners
+pressione laterale limite del terreno sul palo	limit lateral pressure of the ground on the pile
+q* limite [-]	Limit q* [-]
+q0 dell'asta [-]	q0 of the member [-]
+q0 dell'edificio [-]	q0 of the building [-]
+rapporto tra carichi orizzontali e verticali	ratio of the horizontal to the vertical loads
+resistenza a compressione data oltre la massima della tipologia: controllare che non contenga già i miglioramenti	given compressive strength over the greatest of the type: check that it does not already have the improvements in it
+resistenza a compressione dei blocchi	compressive strength of the blocks
+resistenza a compressione della muratura lungo i giunti	compressive strength of the masonry along its joints
+resistenza a trazione minima tra la matrice e il supporto della volta	least tensile strength of the matrix and of the support of the vault
+resistenza dei muri ortogonali tirati dal pannello	resistance of the walls across pulled by the panel
+resistenza media dei blocchi	mean strength of the blocks
+resistenze, copriferro e barre del pilastro dentro la camicia	strengths, cover and bars of the column inside the jacket
+riduzione di gruppo dei pali alla forza orizzontale, tra 0 e 1	group reduction of the piles under horizontal force, between 0 and 1
+rinforzo composito non contato: non prosegue uguale fino ai due livelli, o il tratto è più basso che lungo	composite strengthening not counted: it does not go on alike to both levels, or the stretch is longer than high
+rinforzo uguale sulle due facce	the same reinforcement on both faces
+schema dei controventi	layout of the bracing
+sezione	section
+sezione rettangolare non valida	invalid rectangular section
+sovrapposizione del tessuto agli incroci del cordolo di sommità	overlap of the fabric at the corners of the edge beam at the top
+spessore della camicia in cemento armato	thickness of the jacket of reinforced concrete
+spessore della parete rettangolare	thickness of the rectangular wall
+spessore e modulo elastico dello strato di regolarizzazione	thickness and elastic modulus of the levelling layer
+spessore e resistenza della camicia in acciaio	thickness and strength of the steel jacket
+spessore, materiale o copriferro cambiano lungo la stessa fila di gusci	thickness, material or cover change along the same row of shells
+spessore, materiale, stato o interventi cambiano nella stessa fascia	thickness, material, state or works change within the same spandrel
+spettro di risposta	response spectrum
+spinta orizzontale sulla parete e sua altezza	horizontal thrust on the wall and its height
+staffe della camicia	stirrups of the jacket
+strisce di rinforzo della parete	reinforcing strips of the wall
+strisce lungo l'asse dell'architrave	strips along the axis of the lintel
+strisce orizzontali o diagonali, non entrambe	level or diagonal strips, not both
+strisce verticali che chiudono il traliccio	upright strips that close the truss
+tensione di rottura	ultimate strength
+tipo di blocco della muratura	kind of block of the masonry
+tipologia materiale	material type
+coefficienti parziali del materiale	partial factors of the material
+fattore di confidenza	confidence factor
+resistenza a taglio τ0 della muratura esistente	shear strength τ0 of the existing masonry
+spessore, materiale, stato o interventi cambiano nella stessa parete in muratura lungo una linea spezzata	thickness, material, state or works change within the same masonry wall along a broken line
+tensione verticale media nei maschi accanto alla fascia	mean vertical stress in the piers beside the spandrel
+tipologia plinto	footing type
+tratto di parete in muratura di {count} gusci tra le quote {low} e {high} m, altezza libera {height} m	stretch of masonry wall of {count} shells between the heights {low} and {high} m, free height {height} m
+trazione di progetto dei carichi sopra l'architrave	design pull of the loads above the lintel
+un livello taglia un guscio con carichi o vincoli tra il piede e la testa	a level cuts a shell with loads or supports between its foot and its head
+vincolo piastra	slab restraint
+{count} bulloni	{count} bolts
+{element} e {other}: lavorano insieme nel modello, la norma considera le sole diagonali tese	{element} and {other}: both work in the model, the code considers only the diagonals in tension
+{element}: dati non validi per la verifica	{element}: data not valid for the check
+{element}: diagonale di un controvento a K, che incontra le altre su una colonna tra i suoi estremi: {clause} non lo ammette in una struttura dissipativa	{element}: diagonal of a K bracing, that meets the others on a column between its ends: {clause} does not admit it in a dissipative structure
+{element}: diametri, ancoraggi, sovrapposizioni e barre intermedie dell'armatura della muratura non verificati, non sono nei dati	{element}: diameters, anchorages, laps and intermediate bars of the reinforcement of the masonry not verified, they are not in the data
+{element}: fasciatura sopra una camicia in cemento armato non considerata	{element}: wrap over a jacket of reinforced concrete not considered
+{element}: fasciatura «{name}» non considerata: {reason}	{element}: wrapping “{name}” not counted: {reason}
+{element}: fessure calcolate con il rapporto dei moduli dato, {given}, maggiore di {code} della norma: risultano più strette	{element}: cracks computed with the given modular ratio, {given}, greater than {code} of the code: they come out narrower
+{element}: flessione e taglio nel piano sono nelle leggi delle sue cerniere	{element}: bending and shear in its plane are in the laws of its hinges
+{element}: guscio secondario, i carichi verticali nella configurazione spostata non sono verificati	{element}: secondary shell, the vertical loads in the displaced shape are not verified
+{element}: i carichi verticali superano la capacità della cerniera	{element}: the vertical loads exceed the capacity of the hinge
+{element}: i coefficienti degli interventi vanno confermati con prove sulla parete	{element}: the coefficients of the works are to be confirmed by tests on the wall
+{element}: i dati non dicono la tipologia della struttura, q0 è confrontato con il massimo di tutte	{element}: the data do not tell the type of the structure, q0 is compared with the greatest of all
+{element}: il fattore q in direzione {axis} è di un materiale che il modello non ha	{element}: the factor q along {axis} is of a material that the model does not have
+{element}: l'altra diagonale della croce non è nel modello, e il piano non si confronta nei due versi	{element}: the other diagonal of the cross is not in the model, and the storey is not compared in the two senses
+{element}: l'armatura della muratura non conta in queste verifiche, conta per i maschi nuovi sotto sisma con la resistenza caratteristica delle barre	{element}: the reinforcement of the masonry does not count in these checks, it counts for new piers under earthquake with the characteristic strength of the bars
+{element}: la camicia in cemento armato non è riprogettata	{element}: the jacket of reinforced concrete is not redesigned
+{element}: la camicia in cemento armato è verificata solo sui pilastri	{element}: a jacket of reinforced concrete is checked on columns only
+{element}: la duttilità dell'acciaio si verifica per travi, colonne e controventi	{element}: the ductility of steel is checked for beams, columns and braces
+{element}: le colonne non hanno momento resistente al nodo	{element}: the columns have no resisting moment at the node
+{element}: le verifiche dei gusci valgono solo per il cemento armato	{element}: the shell checks are for reinforced concrete only
+{element}: manca la posizione delle barre nello spessore, fuori piano conta la sola muratura	{element}: the place of the bars in the thickness is missing, out of the plane the masonry alone counts
+{element}: mancano le legature tra le due reti	{element}: the ties between the two meshes are missing
+{element}: muratura esistente, le resistenze date sono prese come valori medi e divise per il fattore di confidenza {factor}	{element}: existing masonry, the strengths given are taken as mean values and divided by the confidence factor {factor}
+{element}: muratura «{name}», resistenza a compressione per {compression} e a taglio per {shear}; l'analisi tiene i moduli elastici dati, che il codice moltiplica per {moduli}	{element}: masonry «{name}», compressive strength times {compression} and shear strength times {shear}; the analysis keeps the given elastic moduli, which the code multiplies by {moduli}
+{element}: nessun'altra diagonale con cui formare una V	{element}: no other diagonal to make a V with
+{element}: nessuna trave in acciaio al vertice della V	{element}: no steel beam at the vertex of the V
+{element}: nessuna trazione sismica nella diagonale	{element}: no seismic tension in the diagonal
+{element}: q = {q} in direzione {axis} di una costruzione esistente supera {greatest}: va giustificato con la duttilità disponibile	{element}: q = {q} along {axis} of an existing building is over {greatest}: it is to be justified by the ductility available
+{element}: q è dato già composto, senza q0 e αu/α1: non è confrontato con quelli della norma	{element}: q is given already composed, without q0 and αu/α1: it is not compared with those of the code
+{element}: resistenza dei blocchi non data, il limite del taglio è preso sulla resistenza della muratura	{element}: strength of the blocks not given, the limit of the shear is taken on the strength of the masonry
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto senza la tipologia della muratura	{element}: reinforcement «{name}» assigned, no check takes it into account without the type of masonry
+{element}: secondario, la duttilità per seguire gli spostamenti non è verificata	{element}: secondary, the ductility to follow the displacements is not verified
+{element}: taglio fuori piano di una fascia senza compressione, la sua resistenza non è definita	{element}: shear out of the plane of a spandrel without compression, its resistance is not defined
+{element}: trave al vertice della V senza un appoggio per lato	{element}: beam at the vertex of the V without a support on each side
+{element}: verifica non prevista per un pilastro con camicia in cemento armato	{element}: check not provided for a column with a jacket of reinforced concrete
+{element}: zona {n}: barre aggiuntive non contate: {reason}	{element}: zone {n}: additional bars not counted: {reason}
+{element}: {clause} chiede il confronto tra colonne e travi a ogni nodo, anche in sommità dell'ultima colonna	{element}: {clause} wants columns and beams compared at every node, at the top of the last column too
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica non regge	{element}: {clause} would give {capacity} kN, the printed text {printed} kN: read this way the check does not hold
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica regge	{element}: {clause} would give {capacity} kN, the printed text {printed} kN: read this way the check holds
+{element}: {data} non definito	{element}: {data} not defined
+{element}: {other} arriva sull'anima della colonna e il nodo non ha un pannello d'anima da verificare	{element}: {other} meets the web of the column and the node has no web panel to check
+{element}: è di un altro materiale e il suo momento resistente al nodo non è calcolato	{element}: it is of another material and its resisting moment at the node is not calculated
+{element}: è inclinata tra due piani e non è di tipo controvento: le verifiche dei controventi non la vedono	{element}: leans between two storeys and is not of the bracing kind: the checks of the bracings do not see it
+{face}, direzione {direction} dell'armatura	{face}, reinforcement direction {direction}
+{file} non contiene una norma utilizzabile: {why}	{file} holds no code of practice that can be used: {why}
+{name} [masse: {cases}]	{name} [masses: {cases}]
+{name} — copia	{name} — copy
+Analisi sismica	Seismic analysis
+Analisi modale: manca il {missing}% della massa in direzione {axis}, tra i modi non calcolati possono essercene di dovuti	Modal analysis: {missing}% of the mass along {axis} is missing, some of the modes not computed may be due
+Analisi modale: massa partecipante {total}% in direzione {axis}, meno di quanto richiede la norma	Modal analysis: participating mass {total}% along {axis}, less than the code asks
+Analisi statica lineare non ammessa in direzione {axis}: T1 = {period} s o edificio irregolare in altezza	Linear static analysis not allowed along {axis}: T1 = {period} s or building irregular in elevation
+Periodo proprio {period} s in direzione {axis}, oltre i {last} s dello spettro: l'azione sismica non è definita	Natural period {period} s along {axis}, beyond the {last} s of the spectrum: the seismic action is not defined
+La norma non dà i limiti di spostamento di interpiano: non verificati	The code gives no limits for the storey drift: not verified
+La norma non dice se allo stato limite {state} si verifica la resistenza: non verificata	The code does not say whether the strength is checked at the {state} limit state: not verified
+La norma non dice quando è dovuta la componente verticale del sisma: non considerata	The code does not say when the vertical component of the earthquake is due: not considered
+Secondo ordine in direzione {axis}, piano a quota {lower} m: θ = {theta}, serve un'analisi non lineare	Second order along {axis}, storey at {lower} m: θ = {theta}, a nonlinear analysis is needed
+Piano a quota {lower} m: spostamento di interpiano o θ non calcolabili	Storey at {lower} m: drift or θ cannot be computed
+Nessun piano riconosciuto: spostamenti di interpiano e θ non verificati	No storey recognised: drifts and θ not verified
+Manca lo spettro dello stato limite per gli spostamenti di interpiano	The spectrum of the limit state for the storey drifts is missing
+Manca lo spettro {state}: resistenza sismica non verificata	The {state} spectrum is missing: seismic strength not verified
+Condizione di carico {case}: ha carichi e manca tra le azioni dell'analisi sismica, non considerata	Load case {case}: it has loads and is not among the actions of the seismic analysis, not considered
+Isolatori: non considerati nelle verifiche	Isolators: not considered in the checks
+Pushover: risultati non riportati nelle verifiche	Pushover: results not carried into the checks
+Analisi nel tempo: risultati non riportati nelle verifiche	Time history: results not carried into the checks
+Analisi nel tempo	Time history
+smorzamento	damping
+{name}: la norma del progetto non dà ancoraggi e uncini, ferri non generati	{name}: the code of the project gives no anchorages and hooks, bars not generated
+Ω massimo, {element} [-]	Greatest Ω, {element} [-]
+Ω massimo/minimo [-]	Greatest/least Ω [-]
+Ω minimo [-]	Least Ω [-]
+Ω minimo {least} in direzione {way} e {own} in direzione {other}: tutta la struttura cresce con {least}, e le colonne che servono la direzione {other} crescono meno di quanto chiedono i suoi elementi dissipativi	Least Ω {least} along {way} and {own} along {other}: the whole structure grows with {least}, and the columns that serve direction {other} grow less than its own dissipative elements ask
+Ω minimo, {element} [-]	Least Ω, {element} [-]
+θ [-]	θ [-]
+θ massimo [-]	Greatest θ [-]
+χ minimo [-]	Least χ [-]
+χLT [-]	χLT [-]
+SLC	SLC
+Manca lo spettro SLC: duttilità non verificata	The SLC spectrum is missing: ductility not verified
+Pushover in direzione {axis}: curva di capacità non determinabile	Pushover along {axis}: the capacity curve cannot be found
+Pushover in direzione {axis}: nessun collasso entro un decimo dell'altezza	Pushover along {axis}: no collapse within a tenth of the height
+Pushover in direzione {axis}: servono le forze di piano dell'analisi dinamica, non determinabili	Pushover along {axis}: the storey forces of the dynamic analysis are needed and cannot be found
+Pushover in direzione {axis}, piano a quota {lower} m: θ = {theta}, effetti del secondo ordine non inclusi	Pushover along {axis}, storey at {lower} m: θ = {theta}, second-order effects not included
+Pushover: componente verticale non considerata	Pushover: vertical component not considered
+Pushover: struttura deformabile torsionalmente, manca la distribuzione adattiva	Pushover: torsionally flexible structure, the adaptive distribution is missing
+La norma non dà le regole dell'analisi statica non lineare: non eseguita	The code gives no rules for the nonlinear static analysis: not run
+Pushover: la norma non dice quando serve la distribuzione adattiva, non verificato	Pushover: the code does not say when the adaptive distribution is needed, not verified
+Pushover: spostamento richiesto/ultimo	Pushover: displacement demand/ultimate
+Cerniera plastica: rotazione/rotazione ultima	Plastic hinge: rotation/ultimate rotation
+Spostamento richiesto [m]	Displacement demand [m]
+Spostamento ultimo [m]	Ultimate displacement [m]
+Periodo T* [s]	Period T* [s]
+Rotazione [rad]	Rotation [rad]
+Rotazione ultima [rad]	Ultimate rotation [rad]
+q* [-]	q* [-]
+Norma	Design code
+Pushover in direzione {axis}: un'estremità della pianta non segue il moto dell'edificio, curva non determinabile	Pushover along {axis}: one end of the plan does not follow the motion of the building, curve not determined
+Pushover: livello a quota {level} m considerato torrino, non usato come punto di controllo	Pushover: level at {level} m taken as a turret, not used as control point
+Punto di controllo x [m]	Control point x [m]
+Punto di controllo y [m]	Control point y [m]
+il testo non dà una legge completa per questo elemento	the text gives no complete law for this element
+asse di flessione fuori dagli assi globali	bending axis off the global axes
+luce di taglio non determinabile	shear span not determined
+la norma non dà le deformazioni limite del calcestruzzo	the code gives no limit strains of the concrete
+la norma non dà le rotazioni delle cerniere	the code gives no rotations of the hinges
+la sezione non ha riserva plastica dopo lo snervamento	the section has no plastic reserve after yielding
+Cerniere dell'asta {member} non ricavabili dalla sezione: {reason}	Hinges of member {member} not derived from the section: {reason}
+Cerniere dell'asta {member}: legge del verso più debole usata in entrambi i versi	Hinges of member {member}: law of the weaker sense used in both senses
+Rotazione rispetto alla corda: domanda/capacità	Chord rotation: demand/capacity
+Cerniere dell'asta {member}: con N = {force} kN nel pushover My o θu variano del {change}%, legge ricavata per i carichi verticali	Hinges of member {member}: with N = {force} kN in the pushover My or θu change by {change}%, the law is for the vertical loads
+Cerniere dell'asta {member}: con N = {force} kN nel pushover la sezione non dà una legge, usata quella dei carichi verticali	Hinges of member {member}: with N = {force} kN in the pushover the section gives no law, that of the vertical loads is used
+Materiali diversi con lo stesso nome, valori salvati non riportati: {names}	Different materials with the same name, stored values not carried over: {names}
+tipologia rinforzo parete	wall reinforcement type
+materiale FRCM	FRCM material
+strati e facce del rinforzo FRCM	layers and faces of the FRCM reinforcement
+coefficiente di amplificazione FRCM	FRCM amplification factor
+livello	level
+Dati salvati non riportati, elementi cambiati o non più nel progetto: {names}	Stored data not carried over, elements changed or no longer in the project: {names}
+Elementi allungati, dati estesi con i valori dell'estremo più vicino: {names}	Elements that have grown, data extended with the values of the nearest end: {names}
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto	{element}: reinforcement “{name}” given, no check takes it into account
+Fasciatura 1	Wrapping 1
+tipologia della fasciatura	type of the wrapping
+materiale della fasciatura	material of the wrapping
+strati della fasciatura	layers of the wrapping
+larghezza e passo delle strisce	width and spacing of the strips
+Resistenza del nucleo confinato [Pa]	Strength of the confined core [Pa]
+V della fasciatura [N]	V of the wrapping [N]
+Vy della fasciatura [N]	Vy of the wrapping [N]
+{element}: fasciatura «{name}» con dati mancanti o fuori dai limiti di applicazione; la verifica è quella senza	{element}: wrapping “{name}” with missing data or outside its limits of application; the check is the one without it
+La norma non dice quanta massa devono avere i modi: non verificata	The code does not say how much mass the modes must carry: not verified
+La norma non dice quando è ammessa l'analisi statica lineare: non verificato	The code does not say when the linear static analysis is allowed: not verified
+La norma non dà i limiti di θ: effetti del secondo ordine non verificati	The code gives no limits of θ: second-order effects not verified
+Legno: frecce istantanea, finale e netta; scelta della libreria: L/250 per la netta, che la norma non limita	Timber: instantaneous, final and net deflections; choice of this library: L/250 for the net one, which the code does not limit
+Scorrimento, quota delle barre inclinate: manca l'altezza della parete	Sliding, share of the inclined bars: the height of the wall is missing
+Inclinate sufficienti [-]	Inclined bars sufficient [-]
+Inclinate richieste [-]	Inclined bars required [-]
+lw data, sostituita da quella del modello [m]	Given lw, replaced by that of the model [m]
+bw dato, sostituito da quello del modello [m]	Given bw, replaced by that of the model [m]
+Passo dei giunti della muratura non dato: tensione di distacco ridotta al {percent} %	Spacing of the masonry joints not given: debonding stress reduced to {percent} %
+{element}: {clause} non dà γRd per il taglio delle pareti in questa classe di duttilità: {factor} è una scelta della libreria	{element}: {clause} gives no γRd for the shear of walls in this ductility class: {factor} is a choice of the library
+{element}: nessuna verifica per il suo materiale	{element}: no check for its material
+{element}: interazione fra taglio e torsione non scritta per le pareti dissipative	{element}: interaction of shear and torsion not written for dissipative walls
+{element}: flessione fuori piano senza compressione, l'eccentricità non è definita	{element}: bending out of plane without compression, the eccentricity is not defined
+{element}: rotazione differenziale fra plinti non calcolata	{element}: differential rotation between footings not computed
+curva di instabilità	buckling curve
+stratigrafia	soil profile
+tensione di snervamento	yield strength
+dati di cedimento	settlement data
+modulo edometrico	oedometric modulus
+Capacità orizzontale palo	Lateral pile capacity
+{element}: non richiesta: {check}	{element}: not requested: {check}
+{element}: palo inclinato, resistenza alla forza orizzontale non calcolata	{element}: inclined pile, resistance to the horizontal force not computed
+{element}: palo diviso in più elementi, resistenza alla forza orizzontale non calcolata	{element}: pile split into several members, resistance to the horizontal force not computed
+{element}: terreno non uniforme lungo il palo, resistenza alla forza orizzontale non calcolata	{element}: ground not uniform along the pile, resistance to the horizontal force not computed
+dati geotecnici del palo	geotechnical data of the pile
+vincolo di testa del palo	restraint of the pile head
+momento plastico del palo	plastic moment of the pile
+peso efficace del terreno	effective unit weight of the soil
+coesione non drenata del terreno	undrained cohesion of the soil
+Palo corto [N]	Short pile [N]
+Palo intermedio [N]	Intermediate pile [N]
+Palo lungo [N]	Long pile [N]
+Braccio [m]	Arm [m]
+Capacità [N]	Capacity [N]
+{element}: taglio dell'analisi, la progettazione in capacità della muratura armata non è dichiarata	{element}: shear of the analysis, the capacity design of the reinforced masonry is not declared
+{element}: taglio fuori piano di una muratura armata fessurata, la sua resistenza non è definita	{element}: out-of-plane shear of a cracked reinforced masonry, its strength is not defined
+{element}: αu/α1 = {ratio}, oltre {limit} deve venire da un'analisi statica non lineare	{element}: αu/α1 = {ratio}, beyond {limit} it must come from a nonlinear static analysis

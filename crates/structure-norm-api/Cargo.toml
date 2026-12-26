@@ -1,0 +1,19 @@
+[package]
+name = "bimopen-structure-norm-api"
+description = "Versioned normative plugin contract for the BIMopen structural engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true }
+
+[dev-dependencies]
+quote = "1"
+serde_json = { workspace = true }
+syn = { version = "2", features = ["full"] }

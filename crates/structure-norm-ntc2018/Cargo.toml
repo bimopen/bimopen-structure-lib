@@ -1,0 +1,14 @@
+[package]
+name = "bimopen-structure-norm-ntc2018"
+description = "NTC 2018 normative plugin for the BIMopen structural engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+bimopen-structure-norm-api = { path = "../structure-norm-api" }

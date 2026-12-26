@@ -1,0 +1,22 @@
+[package]
+name = "bimopen-structure-cli"
+description = "Small command-line demo for the BIMopen structural engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "bimopen-structure-cli"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+bimopen-structure = { workspace = true }
+bimopen-structure-norm-api = { path = "../../crates/structure-norm-api" }
+bimopen-structure-norm-eurocode = { path = "../../crates/structure-norm-eurocode" }
+bimopen-structure-norm-ntc2018 = { path = "../../crates/structure-norm-ntc2018" }
+bimopen-structure-norm-host = { path = "../../crates/structure-norm-host" }

@@ -1,0 +1,16 @@
+[package]
+name = "bimopen-structure-norm-sample-module"
+description = "The code of invented numbers as a module loaded at run time"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bimopen-structure-norm-module = { path = "../../crates/structure-norm-module" }
+bimopen-structure-norm-sample = { path = "../../crates/structure-norm-sample" }
+wit-bindgen = "0.46"

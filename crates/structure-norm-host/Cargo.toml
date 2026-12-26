@@ -1,0 +1,24 @@
+[package]
+name = "bimopen-structure-norm-host"
+description = "Loads codes of practice at run time for the BIMopen structural engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+# Not those of the workspace, that forbid the unsafe code of the generated bindings.
+[lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+too_many_arguments = "allow"
+type_complexity = "allow"
+
+[dependencies]
+bimopen-structure-norm-api = { path = "../structure-norm-api" }
+wasmtime = { version = "25", default-features = false, features = ["component-model", "cranelift", "runtime"] }
+
+[dev-dependencies]
+bimopen-structure = { workspace = true }
+bimopen-structure-norm-ntc2018 = { path = "../structure-norm-ntc2018" }
+bimopen-structure-norm-sample = { path = "../structure-norm-sample" }

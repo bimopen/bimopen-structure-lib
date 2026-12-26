@@ -1,0 +1,16 @@
+[package]
+name = "bimopen-structure-norm-ntc2018-module"
+description = "NTC 2018 as a module loaded at run time"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bimopen-structure-norm-module = { path = "../../crates/structure-norm-module" }
+bimopen-structure-norm-ntc2018 = { path = "../../crates/structure-norm-ntc2018" }
+wit-bindgen = "0.46"

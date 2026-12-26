@@ -1,0 +1,19 @@
+[package]
+name = "bimopen-structure-norm-module"
+description = "What a code of practice is compiled with to be loaded at run time by the BIMopen structural engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+# Not those of the workspace, that forbid the unsafe code of the generated bindings.
+[lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+too_many_arguments = "allow"
+type_complexity = "allow"
+
+[dependencies]
+bimopen-structure-norm-api = { path = "../structure-norm-api" }
+wit-bindgen = "0.46"

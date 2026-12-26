@@ -1,0 +1,16 @@
+[package]
+name = "bimopen-structure-norm-faulty-module"
+description = "A code of practice that fails in every way, for the tests of the host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bimopen-structure-norm-module = { path = "../../crates/structure-norm-module" }
+bimopen-structure-norm-api = { path = "../../crates/structure-norm-api" }
+wit-bindgen = "0.46"

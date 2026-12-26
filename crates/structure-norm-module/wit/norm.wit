@@ -1,0 +1,3572 @@
+// SPDX-FileCopyrightText: 2026 Antonio Sanna <atsanna@antoniosanna.dev>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Written by tests/interface.rs of structure-norm-api from the sources of that crate: not to be changed by hand.
+package bimopen:structure-norm@2.0.0;
+
+/// Plain data.
+interface types {
+  enum action-kind {
+    permanent-structural,
+    permanent-non-structural,
+    prestress,
+    variable,
+    seismic,
+    accidental,
+  }
+
+  record beam-diagonals {
+    /// The shear above which the diagonals can be due.
+    threshold: f64,
+    due: bool,
+    capacity: f64,
+  }
+
+  /// How a capacity curve becomes an elastic, perfectly plastic one of equal area.
+  record bilinear-rule {
+    /// The elastic branch crosses the curve at this share of its greatest force.
+    secant-share: f64,
+    /// The curve ends where this share of the greatest force is left.
+    residual-strength: f64,
+  }
+
+  /// Bounds of the slenderness √(A·fy/Ncr) of a brace; none where the code sets none.
+  record brace-slenderness {
+    least: option<f64>,
+    greatest: option<f64>,
+  }
+
+  /// Greatest width over thickness of the walls of a tube used as a brace; none where the code sets none.
+  record brace-tubes {
+    /// Outer diameter over thickness.
+    round: option<f64>,
+    /// Of each wall without stiffeners.
+    rectangular: option<f64>,
+  }
+
+  /// The checks that a structure owes under the earthquake for what it is, besides those of its forces.
+  record capacity-checks {
+    concrete-hierarchy: bool,
+    /// Struts and stirrups of the beam-column joints of concrete.
+    concrete-joints: bool,
+    /// Compressed struts in the web of a concrete wall.
+    wall-struts: bool,
+    /// In the dissipative zone of a concrete wall.
+    wall-sliding: bool,
+    /// Curvature or confinement, in the dissipative zone of a concrete wall.
+    wall-ductility: bool,
+    steel-hierarchy: bool,
+    steel-ductility: bool,
+    /// The frame around the diagonals of a concentric bracing, with their joints.
+    steel-bracing: bool,
+    /// Beams, columns, joints, panels and bases of a moment-resisting frame.
+    steel-frames: bool,
+    /// The links of an eccentric bracing and what stands around them.
+    steel-links: bool,
+  }
+
+  /// What the capacity design protects, whose resistance has to exceed that of what yields before it.
+  enum capacity-protected {
+    concrete-beam-shear,
+    concrete-column-bending,
+    concrete-column-shear,
+    concrete-joint-shear,
+    concrete-wall-shear,
+    steel-column-bending,
+    /// Of a wall of reinforced masonry.
+    masonry-wall-shear,
+  }
+
+  /// A choice as the module presents it.
+  record choice {
+    id: choice-id,
+    name: string,
+  }
+
+  /// A zone, a terrain or another choice that belongs to one code, by the id that its module lists.
+  type choice-id = string;
+
+  record chord-rotations {
+    yielding: f64,
+    ultimate: f64,
+  }
+
+  /// The end section of an existing beam or column without diagonal bars, the strengths being means over the confidence factor.
+  record chord-section {
+    /// Moment over shear.
+    shear-span: f64,
+    /// Side of the section in the plane of bending.
+    height: f64,
+    concrete-area: f64,
+    axial-compression: f64,
+    concrete-strength: f64,
+    steel-strength: f64,
+    stirrup-strength: f64,
+    tension-area: f64,
+    compression-area: f64,
+    /// Of the stirrups in the plane of bending, over the width.
+    transverse-ratio: f64,
+    /// Share of the core that the stirrups confine.
+    confined-share: f64,
+    bar-diameter: f64,
+    yield-curvature: f64,
+    primary: bool,
+    seismic-details: bool,
+    smooth-bars: bool,
+    /// Lap of the longitudinal bars from the end section.
+    lap: option<f64>,
+  }
+
+  record class-strength-concrete {
+    cylinder: f64,
+    mean-tensile: f64,
+  }
+
+  record class-strength-steel {
+    yielding: f64,
+    ultimate: f64,
+  }
+
+  record class-strength-timber {
+    product: timber-product,
+    bending: f64,
+    tension: f64,
+    compression: f64,
+    shear: f64,
+    elastic-modulus05: f64,
+  }
+
+  /// Characteristic strengths, but for the mean tensile one of the concrete.
+  variant class-strength {
+    concrete(class-strength-concrete),
+    steel(class-strength-steel),
+    timber(class-strength-timber),
+  }
+
+  /// Where a rule is written, in the words of the code.
+  record clause {
+    text: string,
+  }
+
+  record combination-action {
+    case: u64,
+    kind: action-kind,
+    psi: psi-factors,
+    gamma-unfavourable: f64,
+    gamma-favourable: f64,
+    favourable: bool,
+    /// Part of ψ2 that is there on the storeys together, for the codes that take it from the masses: φ of EN 1998-1 (4.2).
+    storey-factor: option<f64>,
+  }
+
+  enum combination-rule {
+    fundamental,
+    characteristic,
+    frequent,
+    quasi-permanent,
+    seismic,
+    accidental,
+  }
+
+  /// A component that is not structural, carried by a building.
+  record component-input {
+    /// Peak ground acceleration on the site over g: soil and topography included.
+    ground-acceleration-ratio: f64,
+    element-period: f64,
+    building-period: f64,
+    /// Of the centre of the component above the foundations; 0 on an isolated building.
+    centre-height: f64,
+    building-height: f64,
+  }
+
+  /// Limits of the data of a composite.
+  record composite-factor-limits {
+    environment: tuple<f64, f64>,
+    least-partial: f64,
+  }
+
+  enum composite-kind {
+    /// A sheet of fibres in resin.
+    polymer,
+    /// A mesh of fibres in mortar.
+    mortar,
+  }
+
+  /// The truss of a composite in a web of concrete.
+  record composite-truss {
+    /// Over the effective depth.
+    lever-arm: f64,
+    /// γRd, which divides the resistance.
+    model-factor: f64,
+  }
+
+  /// What the ultimate strength of a section of reinforced concrete is computed with, for one class of concrete.
+  record concrete-design {
+    /// αcc, of the compression strength under loads of long duration.
+    long-term-factor: f64,
+    /// Characteristic tensile strength over the mean one.
+    tensile-fractile: f64,
+    /// εc2, where the stress stops growing.
+    yield-strain: f64,
+    /// εcu
+    ultimate-strain: f64,
+    /// Of the bars in tension; none where the code lets them stretch without end.
+    rebar-ultimate-strain: option<f64>,
+  }
+
+  /// γc and γs.
+  record concrete-factors {
+    concrete: f64,
+    rebar: f64,
+  }
+
+  /// How the capacities of the whole jacketed section, as if cast in one, become those of the column.
+  record concrete-jacket-rule {
+    /// Factors of the capacities of the whole section.
+    shear: f64,
+    bending: f64,
+    yield-rotation: f64,
+    ultimate-rotation: f64,
+    /// The strength of the old bars has its partial factor in bending too, and not in shear alone.
+    old-bars-factored-in-bending: bool,
+    /// The permanent loads there when the jacket is made stay on the old part, the others go to the whole section.
+    permanent-on-existing: bool,
+  }
+
+  /// The core of a wrapped column.
+  record confined-compression {
+    kind: composite-kind,
+    material: strengthened-material,
+    design-strength: f64,
+    /// In kg/m³.
+    density: f64,
+    effective-pressure: f64,
+  }
+
+  record confined-shape-round {
+    diameter: f64,
+  }
+
+  record confined-shape-rectangular {
+    sides: tuple<f64, f64>,
+    corner-radius: f64,
+  }
+
+  variant confined-shape {
+    round(confined-shape-round),
+    rectangular(confined-shape-rectangular),
+  }
+
+  record confined-strength {
+    strength: f64,
+    /// γRd, which divides the strength.
+    model-factor: f64,
+    /// The strength holds while the axial force stays within this share of the kernel of the section.
+    kernel-share: f64,
+  }
+
+  /// How a wrap presses on a column.
+  record confining-pressure {
+    /// keff, of the pressure that counts.
+    efficiency: f64,
+    /// Radius of the round section that is pressed as much.
+    radius: f64,
+  }
+
+  enum construction-type {
+    temporary,
+    ordinary,
+    grand,
+  }
+
+  /// A dissipative zone of a concrete beam under shears that change sign.
+  record cyclic-beam-shear {
+    /// Least over greatest shear.
+    shear-ratio: f64,
+    /// The greater of the two in absolute value.
+    shear: f64,
+    tensile-strength: f64,
+    web-width: f64,
+    effective-depth: f64,
+    /// Of one of the two orders of diagonal bars.
+    diagonal-area: f64,
+    bar-strength: f64,
+  }
+
+  /// What a dissipative steel member is in its frame.
+  enum dissipative-steel-member {
+    beam,
+    column,
+    /// Diagonal of a concentric bracing.
+    brace,
+  }
+
+  /// Greatest relative displacement of two floors over the height of the storey, and the limit state whose action gives it.
+  record drift-limit {
+    limit-state: seismic-limit-state,
+    ratio: f64,
+  }
+
+  /// What the drift of a storey must not damage: the infills, by the way they stand it, or the walls that carry the building.
+  enum drift-limit-kind {
+    fragile-rigid,
+    ductile-rigid,
+    damage-tolerant,
+    ordinary-masonry,
+    reinforced-masonry,
+    confined-masonry,
+  }
+
+  /// The equivalent system under an elastic spectrum.
+  record equivalent-demand {
+    /// Displacement of the elastic system of the same period.
+    elastic: f64,
+    /// q*, the elastic force over the strength.
+    reduction: f64,
+    /// T*
+    period: f64,
+    /// End of the constant acceleration, TC.
+    corner-period: f64,
+  }
+
+  /// A masonry of an existing building.
+  record existing-masonry {
+    /// One of `masonry_types`, where it is given.
+    masonry: option<choice-id>,
+    /// Told of modern hollow blocks.
+    hollow-blocks: bool,
+  }
+
+  enum fibre-exposure {
+    internal,
+    external,
+    aggressive,
+  }
+
+  enum fibre-system {
+    in-situ,
+    preformed,
+  }
+
+  enum fibre-type {
+    glass-e,
+    glass-s,
+    carbon-high-modulus,
+    carbon-high-strength,
+    aramid,
+  }
+
+  /// Of the bearing-capacity equation: overburden, cohesion and weight of the soil.
+  record foundation-bearing-factors {
+    nq: f64,
+    nc: f64,
+    n-gamma: f64,
+  }
+
+  /// Of footings, and of the whole building on its base.
+  record foundation-resistance-factors {
+    /// Partial factor on the bearing resistance.
+    bearing: f64,
+    /// Partial factor on the resistance of the base to sliding.
+    sliding: f64,
+    /// Partial factor on the resistance of the lateral surfaces.
+    lateral-surfaces: f64,
+    /// Greatest share of the passive resistance.
+    passive-share: f64,
+    /// Least ratio of the stabilizing moment to the overturning one.
+    overturning: f64,
+  }
+
+  /// A jacket of reinforced mortar, without gaps round a column.
+  record frcm-confinement {
+    shape: confined-shape,
+    layers: u32,
+    /// tmat of the whole jacket.
+    mortar-thickness: f64,
+    /// fc,mat.
+    mortar-strength: f64,
+  }
+
+  variant frcm-core {
+    /// fmd.
+    masonry(f64),
+    /// fcd.
+    concrete(f64),
+  }
+
+  /// A mesh in U on a web of concrete, under gravity loads.
+  record frcm-shear-jacket {
+    effective-depth: f64,
+    /// hw.
+    web-height: f64,
+    /// β, of the fibres to the axis.
+    fibre-angle: f64,
+    /// θ, of the crack to the axis.
+    strut-angle: f64,
+    /// bf/pf, 1 without gaps.
+    covered: f64,
+  }
+
+  /// Stresses on the dry fabric; zero means not given and is refused.
+  record frcm-system {
+    /// Mean modulus of the dry fabric.
+    elastic-modulus: f64,
+    /// Equivalent thickness of one layer.
+    thickness: f64,
+    /// σlim,conv, which depends on the support.
+    conventional-stress: f64,
+    /// σu of the composite in tension.
+    ultimate-stress: f64,
+    /// εu,f of the dry fabric.
+    fabric-strain: f64,
+    environment-factor: f64,
+    /// γm.
+    partial-factor: f64,
+  }
+
+  /// A masonry vault with a mesh along its curve.
+  record frcm-vault-rules {
+    /// The tensile strength of the mesh in its mortar over the stress at which the mortar cracks, without tests.
+    transition-divisor: f64,
+    /// Of the tensile strength of what the mesh is bonded to.
+    support-factor: f64,
+  }
+
+  /// A masonry wall with a mesh on its faces.
+  record frcm-wall-rules {
+    /// γRd on the shear of the mesh.
+    shear-factor: f64,
+    /// Strength of the fibres across the shear that counts.
+    fibre-share: f64,
+    /// Of a mesh on one face alone.
+    one-face-share: f64,
+    /// Shear stress that crushes the wall along its diagonal, over the design strength.
+    crushing-share: f64,
+    /// γRd on the moment that the mesh adds across the wall.
+    out-of-plane-factor: f64,
+    /// εmu of a masonry without tests.
+    masonry-strain: f64,
+    /// Depth of the stress block over that of the neutral axis.
+    block-share: f64,
+    /// Length of mesh past the last section that needs it, without tests.
+    anchorage: f64,
+  }
+
+  record frp-bond {
+    /// kb.
+    shape-factor: f64,
+    /// ΓFd.
+    fracture-energy: f64,
+    bond-strength: f64,
+    /// led.
+    optimal-length: f64,
+    /// ffdd, debonding from the end of a sheet anchored over the optimal length.
+    end-stress: f64,
+    /// ffdd,2, debonding from a crack.
+    intermediate-stress: f64,
+    /// What the joints of the masonry leave of the stresses, already in them.
+    joint-factor: f64,
+    /// The spacing of the joints is not given, and the reduced stresses are taken.
+    joints-assumed: bool,
+  }
+
+  /// Strips round a column, or a sheet when the spacing is the width of the strips.
+  record frp-confinement {
+    shape: confined-shape,
+    /// pf, axis to axis.
+    spacing: f64,
+    /// Of the fibres to the plane of the section.
+    fibre-angle: f64,
+  }
+
+  /// Strips along the shear of a masonry panel, or along its diagonals.
+  record frp-panel-shear {
+    /// Of the truss, over the depth of the panel.
+    lever-arm: f64,
+    /// γRd, which divides the resistance.
+    model-factor: f64,
+    /// Greatest shear stress, over the strength along the joints.
+    crushing-share: f64,
+    /// Drift at which the masonry gives its whole resistance, never exceeded.
+    greatest-drift: f64,
+    /// Shift of the moment in the tie of the truss, over the depth of the panel.
+    moment-shift: f64,
+  }
+
+  /// Strips across a rectangular web, or a sheet when the spacing is the width of the strips.
+  record frp-shear-strips {
+    wrap: frp-wrap,
+    /// pf, at right angles to the fibres.
+    spacing: f64,
+    /// β, of the fibres to the axis.
+    fibre-angle: f64,
+    /// θ, of the struts to the axis.
+    strut-angle: f64,
+    web-width: f64,
+    /// hw.
+    web-height: f64,
+    effective-depth: f64,
+  }
+
+  /// A sheet over the width that works; zero means not given and is refused.
+  record frp-sheet {
+    /// Mean modulus along the fibres, not reduced by the environment.
+    elastic-modulus: f64,
+    /// Of all the layers.
+    thickness: f64,
+    width: f64,
+    /// Characteristic strain at rupture εfk.
+    ultimate-strain: f64,
+    environment-factor: f64,
+    /// γf.
+    rupture-factor: f64,
+    /// γf,d.
+    debonding-factor: f64,
+  }
+
+  /// What a sheet is glued to: mean strengths on site.
+  record frp-support {
+    kind: frp-support-kind,
+    compression-strength: f64,
+    tension-strength: f64,
+    confidence-factor: f64,
+    /// b: the element, the spacing of strips on a slab, or the strip and what it spreads over; not under the width of the sheet.
+    width: f64,
+    /// Distance along the sheet of the mortar joints of a masonry that cross it, when known.
+    joint-spacing: option<f64>,
+  }
+
+  enum frp-support-kind {
+    concrete,
+    /// Clay bricks.
+    brick,
+    tuff,
+    /// Calcarenite and Lecce stone.
+    calcarenite,
+  }
+
+  /// A masonry wall with sheets on it.
+  record frp-wall-rules {
+    /// εmu of a masonry without tests.
+    masonry-strain: f64,
+    /// Depth of the stress block over that of the neutral axis.
+    block-share: f64,
+    /// γRd, which divides the moment.
+    model-factor: f64,
+    /// Compressive strength along the joints over that across them, without tests.
+    strength-along-joints: f64,
+    /// Tensile strength of a block over its compressive one, without tests.
+    block-tension: f64,
+    /// Height of the strip that a wall free at its top has between the walls across, over that of the wall.
+    top-strip: f64,
+  }
+
+  record frp-wrap-closed {
+    corner-radius: f64,
+  }
+
+  variant frp-wrap {
+    /// On the two sides and the soffit.
+    u,
+    /// All round, with the corners rounded to a radius.
+    closed(frp-wrap-closed),
+  }
+
+  record geotechnical-factors {
+    soil: tuple<soil-factor-set, soil-factor-set>,
+    piles: tuple<pile-factor-set, pile-factor-set, pile-factor-set, pile-factor-set>,
+  }
+
+  /// An inclined load on the effective area of a footing; along the effective width, then along the length.
+  record inclined-footing-load {
+    vertical: f64,
+    /// Not both zero.
+    horizontal: tuple<f64, f64>,
+    sides: tuple<f64, f64>,
+    cohesion: f64,
+    friction-angle: f64,
+    cohesion-factor: f64,
+  }
+
+  /// The concrete within a steel jacket, for the greatest curvature of its section.
+  record jacketed-concrete {
+    strength: f64,
+    /// Where the stress stops growing.
+    yield-strain: f64,
+    ultimate-strain: f64,
+    /// Of the bars of the member.
+    rebar-ultimate-strain: f64,
+  }
+
+  /// Surroundings of a joint, for the largest distances of its holes. The exposed joint has the most limits, and stands when nothing is said.
+  enum joint-exposure {
+    exposed,
+    not-exposed,
+    /// Steel resistant to corrosion.
+    weathering-steel,
+  }
+
+  record joint-strut {
+    /// Beams on both sides.
+    interior: bool,
+    characteristic-strength: f64,
+    design-strength: f64,
+    column-width: f64,
+    beam-width: f64,
+    column-depth: f64,
+    /// Between the outer layers of the bars of the column.
+    reinforcement-depth: f64,
+    /// Axial force of the column over the resistance of its concrete.
+    axial-ratio: f64,
+  }
+
+  record joint-strut-resistance {
+    /// Greatest axial ratio, at which no shear is left.
+    greatest-axial-ratio: f64,
+    effective-width: f64,
+    capacity: f64,
+  }
+
+  enum knowledge-level {
+    lc1,
+    lc2,
+    lc3,
+  }
+
+  /// The spectra that the analyses of one limit state read, along x, y and z.
+  record limit-state-spectra {
+    kinds: tuple<spectrum-kind, spectrum-kind, spectrum-kind>,
+    /// Behaviour factor of each component.
+    behaviour: tuple<f64, f64, f64>,
+    /// Of the elastic spectra of the nonlinear analyses.
+    damping-ratio: f64,
+  }
+
+  /// A load on `width` along the wall and `depth` across it, at `edge_distance` from the nearer end.
+  record masonry-bearing {
+    wall-length: f64,
+    wall-height: f64,
+    thickness: f64,
+    width: f64,
+    depth: f64,
+    edge-distance: f64,
+  }
+
+  record masonry-bearing-enhancement {
+    /// At mid-height of the wall.
+    spread-area: f64,
+    /// Of the compression strength on the loaded area.
+    factor: f64,
+  }
+
+  /// The behaviour factor that a project declares for a building of masonry.
+  record masonry-behaviour {
+    /// Those of its walls, each once.
+    systems: list<masonry-system>,
+    /// Those of the walls of an existing building, each once.
+    existing: list<existing-masonry>,
+    /// Whether the building is designed by capacity.
+    capacity-design: bool,
+    regular-plan: bool,
+    /// Without αu/α1 and the regularity in elevation.
+    q0: f64,
+    /// αu/α1.
+    overstrength-ratio: f64,
+  }
+
+  /// Another structure that resists the earthquake with walls of masonry.
+  record masonry-beside {
+    /// The masonry is of an existing building.
+    existing: bool,
+    /// It is the one storey that stands over the masonry.
+    above: bool,
+    /// q of the analysis along x and y.
+    behaviour: tuple<f64, f64>,
+  }
+
+  /// An end of a pier or of a spandrel, at the end of its strength.
+  record masonry-chord {
+    /// Type of an existing masonry, by the ids of the code; none for a new one.
+    masonry: option<choice-id>,
+    /// An existing masonry of modern hollow blocks.
+    hollow-blocks: bool,
+    /// With bars in it.
+    reinforced: bool,
+    /// Mean compression over the compressive strength.
+    stress-ratio: f64,
+    mechanism: masonry-mechanism,
+    spandrel: bool,
+    /// A spandrel with an element in tension beside it.
+    tied: bool,
+  }
+
+  record masonry-condition {
+    masonry: choice-id,
+    thickness: f64,
+    good-mortar: bool,
+    /// Mean compressive strength.
+    mortar-strength: option<f64>,
+    /// Regular courses of another masonry.
+    courses: bool,
+    /// The faces are bonded across the wall all over it.
+    connected: bool,
+    /// The works bring their own ties between the faces.
+    tied: bool,
+    works: list<masonry-work>,
+  }
+
+  /// The capacity curve of a building of masonry, by displacements of its control point.
+  record masonry-curve {
+    existing: bool,
+    limit-state: seismic-limit-state,
+    /// What stands in the storeys, and whether every wall has its bars: for the drift.
+    infill: drift-limit-kind,
+    reinforced: bool,
+    /// Where the curve ends.
+    ultimate: f64,
+    /// Elastic limit of the equivalent bilinear curve.
+    elastic: f64,
+    /// Where the base shear is the greatest.
+    greatest: f64,
+    /// Where all the piers of a storey in a wall have reached their strength.
+    piers: option<f64>,
+  }
+
+  /// What a limit state admits on that curve.
+  record masonry-curve-limit {
+    displacement: f64,
+    /// Greatest elastic force over the strength, q*.
+    reduction: option<f64>,
+    /// Greatest drift of a storey over its height, that bounds the displacement too.
+    drift: option<f64>,
+  }
+
+  /// How the capacity curve of a building of masonry is read.
+  record masonry-curve-rule {
+    bilinear: bilinear-rule,
+    /// The strength that all the piers of a storey have reached counts from this share of the greatest base shear.
+    piers-share: f64,
+  }
+
+  /// A panel of an existing masonry that may crack along its diagonal.
+  record masonry-diagonal {
+    /// Design value without normal stress.
+    shear-strength: f64,
+    /// Of the section, along the shear.
+    length: f64,
+    thickness: f64,
+    /// Between the end sections.
+    height: f64,
+    /// Mean normal stress, compression positive.
+    normal-stress: f64,
+  }
+
+  record masonry-eccentricities {
+    end: f64,
+    middle: f64,
+    /// The one of the check.
+    design: f64,
+  }
+
+  /// Factors of the values without the state and the works.
+  record masonry-improvement {
+    compression: f64,
+    diagonal-shear: f64,
+    sliding-shear: f64,
+    moduli: f64,
+    /// Tests on the wall have to confirm them.
+    to-confirm: bool,
+  }
+
+  /// The end of a spandrel in an existing wall, whose blocks go on into the pier beside it. Design strengths.
+  record masonry-interlocking {
+    /// Type of the masonry, by the ids of the code.
+    masonry: choice-id,
+    /// Of the blocks, in compression.
+    block-strength: f64,
+    /// Without vertical stress, along the joints.
+    shear-strength: f64,
+    /// Height of a block over its least overlap with those of the next course.
+    ratio: f64,
+    /// Mean vertical stress of the piers beside the spandrel.
+    pier-stress: f64,
+  }
+
+  /// What stands under a spandrel, with a good hold in the masonry at both ends.
+  enum masonry-lintel {
+    concrete-or-steel,
+    timber,
+    arch,
+  }
+
+  /// How a pier or a spandrel gives way in its plane.
+  enum masonry-mechanism {
+    bending,
+    sliding,
+    diagonal-cracking,
+  }
+
+  /// Mean values that a code gives for a type of masonry, each from the least to the greatest.
+  record masonry-reference {
+    compression: tuple<f64, f64>,
+    /// Without vertical stress, for the failure along the diagonal.
+    diagonal-shear: tuple<f64, f64>,
+    /// Without vertical stress, for the sliding along the joints; none for a masonry without regular ones.
+    sliding-shear: option<tuple<f64, f64>>,
+    elastic-modulus: tuple<f64, f64>,
+    shear-modulus: tuple<f64, f64>,
+    unit-weight: tuple<f64, f64>,
+  }
+
+  /// How the section of a reinforced masonry bends.
+  record masonry-reinforced-section {
+    /// Depth of the uniform stress over that of the neutral axis.
+    block-depth: f64,
+    /// Greatest strains of the masonry and of the bars in tension.
+    masonry-strain: f64,
+    steel-strain: f64,
+    /// Partial factor of the bars in a linear analysis.
+    steel-factor: f64,
+  }
+
+  /// A wall with horizontal bars. The strengths are those of the analysis, mean or design ones.
+  record masonry-reinforced-shear {
+    /// From the edge in compression to the vertical bars in tension.
+    depth: f64,
+    thickness: f64,
+    /// Of the masonry in shear under the vertical load; zero where it is pulled.
+    shear-strength: f64,
+    compression-strength: f64,
+    /// Of the bars at each level, and the distance of the levels.
+    steel-area: f64,
+    spacing: f64,
+    steel-strength: f64,
+  }
+
+  /// What a cracked spandrel keeps.
+  record masonry-residual {
+    /// Of its greatest shear.
+    share: f64,
+    /// Rotation of the chord up to which it lasts.
+    rotation: f64,
+  }
+
+  /// Strengths of a wall and the vertical force on the area that resists the shear.
+  record masonry-shear {
+    /// The strengths are mean values, of an existing masonry or of a nonlinear analysis; characteristic ones otherwise.
+    mean: bool,
+    /// Without vertical load.
+    shear-strength: f64,
+    compression-strength: f64,
+    /// Of the blocks, when it is known.
+    block-strength: option<f64>,
+    axial-compression: f64,
+    area: f64,
+  }
+
+  /// The same in a regular masonry, whose cracks go down the joints or through the blocks.
+  record masonry-stepped {
+    /// With the strength of the joints without normal stress.
+    panel: masonry-diagonal,
+    /// Of the blocks, in compression: design value.
+    block-strength: f64,
+    /// Height of a block over its least overlap with those of the next course.
+    ratio: f64,
+  }
+
+  /// How the walls of a building of masonry are built.
+  enum masonry-system {
+    ordinary,
+    reinforced,
+    confined,
+    /// Of an existing building, however it is built.
+    existing,
+  }
+
+  /// Strength of a masonry in tension along its courses.
+  record masonry-tension {
+    strength: f64,
+    /// It is lost where it is passed; if not, it stays while the joints slide.
+    brittle: bool,
+  }
+
+  /// The bars of a wall of masonry, the same at its two edges.
+  record masonry-wall-bars {
+    length: f64,
+    thickness: f64,
+    /// Vertical bars at each edge, and from the edge to their centre.
+    edge-area: f64,
+    edge-distance: f64,
+    /// Horizontal bars at each level, and the distance of the levels.
+    shear-area: f64,
+    shear-spacing: f64,
+  }
+
+  record masonry-wall-limits {
+    slenderness: f64,
+    /// Greatest eccentricity over the thickness.
+    eccentricity: f64,
+  }
+
+  record masonry-work {
+    kind: masonry-work-kind,
+    both-faces: bool,
+    /// What the engineer finds, instead of the greatest one of the code.
+    coefficient: option<f64>,
+  }
+
+  enum masonry-work-kind {
+    injections,
+    reinforced-plaster,
+    /// Bars in the joints, with ties between the faces.
+    reinforced-repointing,
+    /// Headers through the wall, stiff in shear.
+    shear-connectors,
+    /// Bars through the wall that work in tension alone.
+    tension-bars,
+  }
+
+  record material-class {
+    /// As the code writes it.
+    name: string,
+    elastic-modulus: f64,
+    poisson: f64,
+    density: f64,
+    thermal-expansion: f64,
+    strength: class-strength,
+  }
+
+  /// The modes that a modal analysis has to keep, by shares of the total mass along a direction.
+  record modal-mass {
+    /// Least sum of the modes kept.
+    total: f64,
+    /// No mode of this share or more can be left out; `None` where the sum is enough.
+    mode: option<f64>,
+  }
+
+  /// Owned: a module loaded at run time cannot lend its texts.
+  record norm-descriptor {
+    id: string,
+    name: string,
+    country: string,
+    version: string,
+    api-version: u32,
+  }
+
+  /// A γRd that the module chose where its text writes none.
+  record overstrength-choice {
+    /// The one that writes no value.
+    clause: clause,
+    /// The class of ductility, as the code calls it.
+    class: string,
+  }
+
+  /// What a code bounds in the columns of an inverted pendulum of steel; None where it sets no bound.
+  record pendulum-limits {
+    /// Greatest √(A·fy/Ncr).
+    slenderness: option<f64>,
+    /// Greatest ratio between the second-order and the first-order moments of a storey.
+    second-order: option<f64>,
+  }
+
+  /// What tells an inverted pendulum among the structures of steel. The directions on plan are those in which the tops can move.
+  record pendulum-shape {
+    /// Share of the mass in the upper third of the height, where the analysis tells it.
+    top-mass: option<f64>,
+    /// Nothing but the feet of the columns can yield in the earthquake.
+    feet-alone: bool,
+    storeys: u32,
+    columns: u32,
+    /// Least number of columns that resist in one vertical plane of a direction.
+    columns-in-plane: u32,
+    /// Something joins the top of every column to the others in each direction.
+    tied: bool,
+    /// Greatest axial force of a column over its plastic resistance.
+    axial-ratio: f64,
+  }
+
+  /// From the resistances calculated on the investigated verticals to the characteristic one.
+  record pile-correlation-factors {
+    /// On the mean.
+    mean: f64,
+    /// On the least.
+    least: f64,
+  }
+
+  /// Partial factors on the resistance of a pile, the one from load tests included.
+  record pile-factor-set {
+    calculated: pile-resistance-factors,
+    total-in-compression: f64,
+  }
+
+  /// Greatest pressure of the ground on a pile that is pushed across its axis.
+  record pile-pressure {
+    /// Over the undrained cohesion, or over the passive pressure of Rankine.
+    strength-factor: f64,
+    /// Depth without pressure of a ground without friction, over the diameter.
+    unloaded-diameters: f64,
+  }
+
+  /// Partial factors of a pile.
+  record pile-resistance-factors {
+    base: f64,
+    shaft-in-compression: f64,
+    shaft-in-tension: f64,
+  }
+
+  /// The principal forces of a pushover.
+  enum principal-forces {
+    /// Accelerations in the shape of the fundamental mode.
+    fundamental-mode,
+    /// Those of the storeys in the linear dynamic analysis.
+    storey-forces,
+    /// Those of the linear static analysis: accelerations that grow with the height.
+    static-forces,
+  }
+
+  record psi-factors {
+    psi0: f64,
+    psi1: f64,
+    psi2: f64,
+  }
+
+  /// The building that a pushover moves.
+  enum pushover-building {
+    new-masonry,
+    existing-masonry,
+    other,
+  }
+
+  /// The fundamental mode along the forces of a pushover.
+  record pushover-mode {
+    building: pushover-building,
+    /// Its share of the total mass.
+    mass: f64,
+    period: f64,
+    /// Start of the constant-velocity branch, TC (s).
+    corner-period: f64,
+  }
+
+  /// The lengths that anchor and lap a bar.
+  record rc-anchorage {
+    /// Design bond stress (Pa).
+    bond-stress: f64,
+    /// For the bar at its design strength.
+    basic: f64,
+    /// Of a straight bar.
+    straight: f64,
+    /// Through a bend or hook, measured along the bar.
+    bent: f64,
+    /// Least straight end beyond a bend.
+    bend-end: f64,
+    /// With every bar lapped at the same section.
+    lap: f64,
+  }
+
+  /// A ribbed bar to anchor.
+  record rc-anchored-bar {
+    diameter: f64,
+    /// By `DetailingRules::bar_well_bonded`.
+    well-bonded: bool,
+    concrete-mean-tensile-strength: f64,
+    concrete-safety-factor: f64,
+    steel-design-strength: f64,
+  }
+
+  /// Where a bar lies in the pour of a member or of a slab.
+  record rc-bar-place {
+    /// Depth of the section.
+    height: f64,
+    /// From the upper face to the centre of the bar.
+    from-top: f64,
+    /// Sine of the slope of the bar: 0 lying flat, 1 upright.
+    slope: f64,
+  }
+
+  record rc-bars {
+    count: u32,
+    diameter: f64,
+  }
+
+  record rc-beam-detailing-input {
+    /// Width of the web.
+    width: f64,
+    height: f64,
+    /// Mean width of the zone in tension; the web alone when a flange is compressed.
+    tension-width: f64,
+    effective-depth: f64,
+    concrete-area: f64,
+    concrete-tensile-strength: f64,
+    steel-yield-strength: f64,
+    top: list<rc-bars>,
+    bottom: list<rc-bars>,
+    /// Which face the design moment puts in tension.
+    top-in-tension: bool,
+    /// The bars in compression are counted in the bending resistance.
+    compression-bars-counted: bool,
+    stirrups: rc-stirrups,
+    seismic: option<rc-seismic-zone>,
+    steel-design-strength: f64,
+    /// As deep as the floor it carries: "trave a spessore di solaio".
+    flat: bool,
+    /// Due for flat beams and in the dissipative zone at a column.
+    joint: option<rc-beam-joint>,
+    /// From the face of the column to the first stirrup; due in dissipative zones.
+    first-stirrup: option<f64>,
+  }
+
+  /// The column a beam runs into or through.
+  record rc-beam-joint {
+    /// Across the axis of the beam.
+    column-width: f64,
+    /// Along the axis of the beam.
+    column-depth: f64,
+    /// Design axial force of the column over Ac·fcd.
+    normalized-axial: f64,
+    /// The beam goes on beyond the column.
+    interior: bool,
+  }
+
+  enum rc-bond-type {
+    high-bond,
+    plain,
+  }
+
+  record rc-column-detailing-input {
+    /// Lesser side of the section; the diameter of a round one.
+    least-side: f64,
+    concrete-area: f64,
+    /// Design compression, positive.
+    axial-compression: f64,
+    longitudinal-design-strength: f64,
+    stirrup-design-strength: f64,
+    bars: list<rc-bars>,
+    /// Greatest distance between neighbouring bars along the perimeter.
+    bar-spacing: f64,
+    /// Greatest distance between consecutive bars held by a stirrup or a tie; only in dissipative zones.
+    tied-bar-spacing: option<f64>,
+    /// ωwd, the mechanical ratio of the confining stirrups; only in dissipative zones.
+    confinement-ratio: option<f64>,
+    stirrups: rc-stirrups,
+    seismic: option<rc-seismic-zone>,
+    /// Primary columns alone have a least ωwd; the edges of primary walls count as primary.
+    primary: bool,
+    /// The dissipative zone is the one at the base of the building.
+    base-zone: bool,
+  }
+
+  enum rc-crack-combination {
+    frequent,
+    quasi-permanent,
+  }
+
+  record rc-crack-demand {
+    width: f64,
+    /// At the edge of the uncracked section.
+    concrete-tensile-stress: f64,
+    concrete-mean-tensile-strength: f64,
+    /// One of `concrete_environments`.
+    environment: choice-id,
+    sensitivity: rc-reinforcement-sensitivity,
+    combination: rc-crack-combination,
+  }
+
+  variant rc-crack-limit {
+    width(f64),
+    decompression,
+    crack-formation,
+  }
+
+  record rc-crack-verdict {
+    limit: rc-crack-limit,
+    utilization: f64,
+    satisfied: bool,
+  }
+
+  record rc-crack-width {
+    maximum-spacing: f64,
+    /// Mean strain of the steel less that of the concrete.
+    strain-difference: f64,
+    width: f64,
+  }
+
+  /// The bars in tension and the concrete around them.
+  record rc-cracked-tie {
+    cover: f64,
+    bar-diameter: f64,
+    /// Bars over the concrete area effective in tension.
+    effective-ratio: f64,
+    steel-stress: f64,
+    steel-elastic-modulus: f64,
+    concrete-mean-tensile-strength: f64,
+    modular-ratio: f64,
+    bond: rc-bond-type,
+    distribution: rc-strain-distribution,
+  }
+
+  /// A member of an existing building under cyclic loads; strengths are those of the check.
+  record rc-cyclic-shear {
+    height: f64,
+    area: f64,
+    neutral-axis-depth: f64,
+    shear-span: f64,
+    longitudinal-ratio: f64,
+    concrete-strength: f64,
+    axial-compression: f64,
+    /// Plastic part of the ductility demand.
+    plastic-ductility: f64,
+    /// Of the stirrups.
+    transverse-capacity: f64,
+    primary: bool,
+  }
+
+  record rc-cyclic-shear-resistance {
+    axial: f64,
+    concrete: f64,
+    /// Of the parts of concrete and stirrups.
+    ductility-factor: f64,
+    safety-factor: f64,
+    capacity: f64,
+    /// Only where the code has a doubtful print that counts.
+    other-reading: option<rc-other-reading>,
+  }
+
+  /// One limit and what the member has; both in SI units, or ratios and counts.
+  record rc-detail-check {
+    rule: rc-detail-rule,
+    clause: clause,
+    provided: f64,
+    limit: f64,
+    utilization: f64,
+    satisfied: bool,
+  }
+
+  /// What a limit is put on.
+  enum rc-detail-rule {
+    beam-tension-minimum,
+    beam-tension-maximum,
+    beam-compression-maximum,
+    beam-stirrup-area,
+    beam-stirrup-spacing,
+    beam-compressed-bar-ties,
+    column-bar-diameter,
+    column-bar-spacing,
+    column-minimum,
+    column-maximum,
+    column-stirrup-spacing,
+    column-stirrup-diameter,
+    seismic-beam-width,
+    seismic-beam-width-ratio,
+    seismic-beam-top-bars,
+    seismic-beam-bottom-bars,
+    seismic-beam-tension-minimum,
+    seismic-beam-tension-maximum,
+    seismic-beam-compression-minimum,
+    seismic-beam-stirrup-spacing,
+    seismic-beam-stirrup-diameter,
+    seismic-beam-first-stirrup,
+    seismic-flat-beam-width,
+    seismic-beam-joint-bars,
+    seismic-column-side,
+    seismic-column-bar-spacing,
+    seismic-column-minimum,
+    seismic-column-maximum,
+    seismic-column-tied-bar-spacing,
+    seismic-column-stirrup-diameter,
+    seismic-column-stirrup-spacing,
+    seismic-column-confinement,
+    seismic-column-ductility,
+    seismic-wall-thickness,
+    seismic-wall-vertical-minimum,
+    seismic-wall-horizontal-minimum,
+    seismic-wall-bar-diameter,
+    seismic-wall-bar-spacing,
+    seismic-wall-faces,
+    seismic-wall-ties,
+    seismic-wall-ductility,
+    concrete-jacket-thickness,
+    masonry-horizontal-minimum,
+    masonry-horizontal-maximum,
+    masonry-horizontal-spacing,
+    masonry-vertical-minimum,
+    masonry-vertical-maximum,
+    masonry-vertical-spacing,
+    masonry-edge-bars,
+  }
+
+  /// A beam-column joint of an existing building, without stirrups.
+  record rc-existing-joint {
+    concrete-tensile-strength: f64,
+    concrete-strength: f64,
+    /// Of the column, over the concrete strength.
+    normalized-axial: f64,
+    /// Of the horizontal bars across the joint.
+    normal-stress: f64,
+  }
+
+  /// What a clause gives when what is printed is read otherwise: only to warn.
+  record rc-other-reading {
+    clause: clause,
+    capacity: f64,
+  }
+
+  /// How bars across the thickness add to the resistance of the concrete.
+  record rc-punching-bars {
+    /// Of the resistance of the concrete alone.
+    concrete-share: f64,
+    /// Rows of bars that work, for each effective depth over their spacing.
+    row-factor: f64,
+    /// That the bars reach.
+    steel-strength: f64,
+  }
+
+  /// Stresses on a perimeter times the effective depth.
+  record rc-punching-face-resistance {
+    perimeter: f64,
+    capacity: f64,
+    /// Of the force, for the moment that comes with it.
+    eccentricity-factor: f64,
+  }
+
+  record rc-punching-resistance {
+    perimeter: f64,
+    size-factor: f64,
+    reinforcement-ratio: f64,
+    capacity: f64,
+    minimum-capacity: f64,
+    eccentricity-factor: f64,
+  }
+
+  /// A slab over an interior column.
+  record rc-punching-section {
+    /// The sides of the column.
+    column: tuple<f64, f64>,
+    effective-depth: f64,
+    /// Of the bars in tension, along the two directions.
+    reinforcement-ratios: tuple<f64, f64>,
+    average-compression: f64,
+    concrete-characteristic-strength: f64,
+    concrete-design-strength: f64,
+    concrete-safety-factor: f64,
+  }
+
+  /// Shares of an action that may move from one element to the others.
+  record rc-redistribution-limits {
+    walls: f64,
+    coupling-beams: f64,
+  }
+
+  enum rc-reinforcement-sensitivity {
+    sensitive,
+    less-sensitive,
+  }
+
+  record rc-second-order {
+    slenderness-limit: f64,
+    required: bool,
+    /// Of the curvature, for the axial force and for the creep.
+    axial-factor: f64,
+    creep-factor: f64,
+    curvature: f64,
+    equivalent-first-order-moment: f64,
+    imperfection-moment: f64,
+    second-order-moment: f64,
+    design-moment: f64,
+  }
+
+  /// A member of a dissipative structure and whether the section lies in one of its dissipative zones.
+  record rc-seismic-zone {
+    ductility-class: choice-id,
+    dissipative-zone: bool,
+  }
+
+  enum rc-service-combination {
+    characteristic,
+    quasi-permanent,
+  }
+
+  /// Shares of the characteristic strengths that the stresses in service may reach.
+  record rc-service-stress-limits {
+    concrete: f64,
+    /// None where the code sets no limit.
+    steel: option<f64>,
+  }
+
+  /// A rectangular section, or the part of one, without bars for the shear.
+  record rc-shear-without-bars {
+    width: f64,
+    height: f64,
+    effective-depth: f64,
+    /// Of the bars in tension.
+    reinforcement-area: f64,
+    concrete-characteristic-strength: f64,
+    concrete-design-strength: f64,
+    /// MPa.
+    concrete-design-tensile-strength: f64,
+    concrete-safety-factor: f64,
+    axial-compression: f64,
+  }
+
+  record rc-shear-without-bars-resistance {
+    size-factor: f64,
+    reinforcement-ratio: f64,
+    /// As it counts, MPa.
+    compression-stress: f64,
+    capacity: f64,
+    minimum-capacity: f64,
+  }
+
+  /// A compressed column and its bending in one plane.
+  record rc-slender-column {
+    effective-length: f64,
+    /// Effective length over the radius of gyration of the concrete.
+    slenderness: f64,
+    /// Between the floors.
+    height: f64,
+    effective-depth: f64,
+    axial-compression: f64,
+    /// Over the design resistance of the concrete.
+    normalized-axial: f64,
+    /// Design resistance of the bars over that of the concrete.
+    mechanical-ratio: f64,
+    steel-yield-strain: f64,
+    concrete-characteristic-strength: f64,
+    effective-creep-ratio: f64,
+    /// Of the first order, with their signs.
+    end-moments: tuple<f64, f64>,
+  }
+
+  /// What the members and the joints of concrete without bars start from; the areas and the spacings are those of the least the code asks.
+  record rc-starting-bars {
+    /// Diameters of the bars of a beam and of a column.
+    beam-bar: f64,
+    column-bar: f64,
+    /// Bars of a face at least.
+    least-bars: u32,
+    stirrup: f64,
+    /// Along each direction, in a member and in a joint.
+    stirrup-legs: u32,
+    /// What the spacing of the stirrups is rounded down to, outside the dissipative zones and in them; never under it.
+    spacing-steps: tuple<f64, f64>,
+  }
+
+  /// How stirrups are laid.
+  record rc-stirrup-layout {
+    /// Straight end of their hooks, in diameters.
+    hook-diameters: f64,
+    /// Greatest distance of the first one from the face of the support.
+    first: f64,
+  }
+
+  /// Closed stirrups: total area of the legs that cross the section at one position. All zero when there are none.
+  record rc-stirrups {
+    area: f64,
+    spacing: f64,
+    diameter: f64,
+  }
+
+  enum rc-strain-distribution {
+    bending,
+    pure-tension,
+  }
+
+  /// The truss that carries the shear of a member with stirrups.
+  record rc-truss {
+    /// Over the effective depth.
+    lever-arm: f64,
+    /// Least and greatest cotangent of the angle of the struts.
+    cot-theta: tuple<f64, f64>,
+    /// Of the struts of a member that gives none.
+    proposed-cot-theta: f64,
+    /// Share of the strength of the concrete left to the struts, for a member that gives none.
+    strut-strength-factor: f64,
+    /// Greatest share of the shear on bent bars.
+    bent-bar-share: f64,
+    /// Lever arm of a round section, over its effective depth.
+    round-lever-arm: f64,
+  }
+
+  /// The two layers of web reinforcement of a wall, alike on its two faces.
+  record rc-wall-detailing-input {
+    thickness: f64,
+    storey-clear-height: f64,
+    /// The coupling beams carry inclined bars.
+    inclined-coupling-bars: bool,
+    /// The concrete strain exceeds 0.2% in the seismic combination.
+    compressed-beyond-two-per-mille: bool,
+    vertical-diameter: f64,
+    vertical-spacing: f64,
+    horizontal-diameter: f64,
+    horizontal-spacing: f64,
+    faces: u32,
+    ties-per-square-metre: f64,
+  }
+
+  record rebar-steel {
+    yielding: f64,
+    ultimate: f64,
+    elastic-modulus: f64,
+  }
+
+  record refusal-not-covered {
+    subject: string,
+  }
+
+  record refusal-not-admitted {
+    clause: clause,
+    why: string,
+  }
+
+  record refusal-missing-datum {
+    name: string,
+  }
+
+  record refusal-invalid-datum {
+    name: string,
+  }
+
+  record refusal-out-of-range {
+    name: string,
+    value: f64,
+    limits: tuple<f64, f64>,
+    clause: clause,
+  }
+
+  record refusal-failed {
+    module: string,
+    why: string,
+  }
+
+  /// Never replaced by a value: the check it was asked for stays "not verified", or fails where the code forbids it.
+  variant refusal {
+    /// The code says nothing of it, or this module does not have it.
+    not-covered(refusal-not-covered),
+    /// The code forbids it: a failed check.
+    not-admitted(refusal-not-admitted),
+    /// The project does not give it.
+    missing-datum(refusal-missing-datum),
+    /// A datum without meaning: not finite, or of the wrong sign.
+    invalid-datum(refusal-invalid-datum),
+    /// Beyond what the clause covers.
+    out-of-range(refusal-out-of-range),
+    /// The module stopped, or could not be loaded: nothing is known of what the code says.
+    failed(refusal-failed),
+  }
+
+  enum roof-shape {
+    flat,
+    single-slope,
+    double-slope,
+  }
+
+  /// What the ratio θ of the second-order moment of a storey asks for.
+  record second-order {
+    level: second-order-level,
+    /// 1/(1 − θ), with θ no greater than the admitted one; 1 where it is neglected.
+    amplification: f64,
+  }
+
+  enum second-order-level {
+    neglected,
+    /// The effects of the horizontal action are amplified.
+    amplified,
+    nonlinear,
+    not-admitted,
+  }
+
+  /// What a code asks of the members that carry weight alone.
+  record secondary-members {
+    /// The greatest stiffness and strength under horizontal forces, over those of the other members.
+    greatest-share: f64,
+    /// The displacements that they follow, over those of the limit state of life safety.
+    displacement-ratio: f64,
+  }
+
+  /// What αu/α1 goes by.
+  enum seismic-layout {
+    one-storey-frame,
+    one-bay-frame,
+    frame,
+    two-uncoupled-walls,
+    uncoupled-walls,
+    coupled-walls,
+  }
+
+  enum seismic-limit-state {
+    /// SLO.
+    operational,
+    /// SLD.
+    damage,
+    /// SLV.
+    life-safety,
+    /// SLC, for the ductility of the nonlinear analyses.
+    collapse,
+  }
+
+  /// The material that a project declares for its behaviour factor.
+  enum seismic-structure {
+    concrete,
+    steel,
+    composite,
+    timber,
+  }
+
+  /// How the structure resists the earthquake.
+  enum seismic-system {
+    /// Frames, coupled walls, and frames with walls.
+    frames,
+    uncoupled-walls,
+    torsionally-deformable,
+    inverted-pendulum,
+    /// Of one storey, its columns fixed to the beams along both directions.
+    framed-pendulum,
+  }
+
+  /// The site parameters of one limit state on rigid horizontal ground.
+  record site-hazard {
+    /// Peak ground acceleration ag (m/s²).
+    ag: f64,
+    /// Maximum spectral amplification F0.
+    f0: f64,
+    /// Start of the constant-velocity branch on rigid ground, Tc* (s).
+    tc-star: f64,
+  }
+
+  /// Design moments along the two directions of the mesh: positive for the bars of the lower face, negative for those of the upper one.
+  record slab-moments {
+    bottom: tuple<f64, f64>,
+    top: tuple<f64, f64>,
+  }
+
+  /// The part of a slab without bars on the face in tension.
+  record slab-plain-section {
+    thickness: f64,
+    concrete-design-strength: f64,
+    axial-compression: f64,
+  }
+
+  record slab-punched-depth {
+    effective-depth: f64,
+    /// ρl.
+    reinforcement-ratios: tuple<f64, f64>,
+  }
+
+  /// The bars of the face in tension over a column: two crossed layers of one diameter, the first at the cover.
+  record slab-punched-mesh {
+    thickness: f64,
+    cover: f64,
+    diameter: f64,
+    /// Per metre, along the two directions.
+    area: tuple<f64, f64>,
+  }
+
+  enum snow-exposure {
+    windswept,
+    normal,
+    sheltered,
+  }
+
+  record snow-input {
+    /// One of `ActionRules::snow_zones`.
+    zone: choice-id,
+    altitude: f64,
+    exposure: snow-exposure,
+    shape: roof-shape,
+    slope-degrees: f64,
+    thermal-coefficient: f64,
+    prevent-sliding: bool,
+  }
+
+  /// Partial factors on the parameters of the soil, and on the variable actions that go with them.
+  record soil-factor-set {
+    /// On the tangent of the angle of friction.
+    friction: f64,
+    cohesion: f64,
+    variable-actions: f64,
+  }
+
+  record spectrum-kind-elastic {
+    damping-ratio: f64,
+  }
+
+  record spectrum-kind-design {
+    q: f64,
+  }
+
+  variant spectrum-kind {
+    /// Elastic, with the viscous damping ratio (0.05 for 5 %).
+    elastic(spectrum-kind-elastic),
+    /// Design spectrum with behaviour factor q.
+    design(spectrum-kind-design),
+  }
+
+  /// The shape of a spectrum.
+  record spectrum-shape {
+    /// Of subsoil and topography together.
+    soil-factor: f64,
+    tb: f64,
+    tc: f64,
+    td: f64,
+    /// The plateau before the damping or behaviour factor (m/s²).
+    plateau: f64,
+    /// The code gives no ordinates beyond it (s).
+    longest-period: f64,
+  }
+
+  /// Greatest slenderness over ε of an angle in class 3: the longer leg over the thickness, and the mean of the two.
+  record steel-angle-limits {
+    leg: f64,
+    mean: f64,
+  }
+
+  record steel-beam-column-interaction {
+    axial-term: f64,
+    moment-terms: tuple<f64, f64>,
+    utilization: f64,
+  }
+
+  /// Actions on a member in compression and bending, and its resistances to buckling.
+  record steel-beam-column-ratios {
+    /// Over the lesser of the two resistances to buckling in compression.
+    axial: f64,
+    /// Equivalent moments times the partial factor, not amplified.
+    bending: tuple<f64, f64>,
+    /// Characteristic resistances, with their lateral reduction.
+    bending-resistances: tuple<f64, f64>,
+    /// NEd over Ncr of each axis.
+    critical: tuple<f64, f64>,
+  }
+
+  /// A plate against the shank of a bolt.
+  record steel-bearing {
+    /// e1 and e2: from the edge along the force and across it.
+    edges: tuple<f64, f64>,
+    /// p1 and p2, infinite without another bolt.
+    spacings: tuple<f64, f64>,
+    hole: f64,
+    diameter: f64,
+    thickness: f64,
+    bolt-strength: f64,
+    plate-strength: f64,
+    partial-factor: f64,
+  }
+
+  record steel-bearing-resistance {
+    /// α.
+    along: f64,
+    /// k.
+    across: f64,
+    resistance: f64,
+  }
+
+  /// A group of bolts that tears its block out of the plate.
+  record steel-block-tearing {
+    /// Between the outer bolts, along the force and across it.
+    gauges: tuple<f64, f64>,
+    /// Stations of the bolts along the force and across it.
+    stations: tuple<u32, u32>,
+    /// From the last bolt to the edge along the force, the lesser of the two ends.
+    edge: f64,
+    hole: f64,
+    thickness: f64,
+    ultimate-strength: f64,
+    yield-strength: f64,
+    /// Of yielding and of joints.
+    partial-factors: tuple<f64, f64>,
+  }
+
+  /// An area not above zero is a plate without the block.
+  record steel-block-tearing-resistance {
+    tension-area: f64,
+    shear-area: f64,
+    resistance: f64,
+  }
+
+  /// Of a bolt in shear and tension: it holds up to 1.
+  record steel-bolt-interaction {
+    tension-ratio: f64,
+    utilization: f64,
+  }
+
+  record steel-bolt-resistance {
+    /// Share of the ultimate strength.
+    factor: f64,
+    resistance: f64,
+  }
+
+  /// One plane of shear of a bolt.
+  record steel-bolt-shear {
+    ultimate-strength: f64,
+    /// Ares.
+    stressed-area: f64,
+    /// Of the shank without thread.
+    shank-area: f64,
+    threads-in-plane: bool,
+    partial-factor: f64,
+  }
+
+  /// How the diagonals of a concentric bracing are laid out.
+  enum steel-bracing {
+    /// Two that cross, as an X.
+    crossed,
+    /// Two that meet on a beam, as a V upright or upside down.
+    chevron,
+    /// One for each bay.
+    single,
+  }
+
+  /// Of the steel of structures, whatever its grade.
+  record steel-constants {
+    elastic-modulus: f64,
+    poisson: f64,
+  }
+
+  /// γM0, γM1 and γM2 of the members of steel.
+  record steel-factors {
+    section: f64,
+    stability: f64,
+    fracture: f64,
+  }
+
+  /// What the flanges add to a web in shear.
+  record steel-flange-shear {
+    /// c/a: distance of the plastic hinges over the length of the panel.
+    hinge-distance: f64,
+    /// Share left by the moment the flanges already carry.
+    share: f64,
+  }
+
+  /// Equal flats along a web, on one side of it.
+  record steel-flat-stiffeners {
+    count: u32,
+    /// Out of the web.
+    width: f64,
+    thickness: f64,
+  }
+
+  /// Which modulus of a steel section makes its resisting moment.
+  enum steel-hinge-modulus {
+    plastic,
+    elastic,
+  }
+
+  /// Distances between holes and from the edges, each pair along the force and across it.
+  record steel-hole-distances {
+    least-edge: tuple<f64, f64>,
+    least-spacing: tuple<f64, f64>,
+    /// Of staggered lines: between the lines, when the holes are at least the second value apart.
+    staggered: tuple<f64, f64>,
+    /// Infinite where there is no limit.
+    greatest-edge: tuple<f64, f64>,
+    greatest-spacing: f64,
+    /// Along an inner line, staggered with its neighbours.
+    greatest-inner-spacing: f64,
+  }
+
+  /// Welded to angles at the corners, or turned round them.
+  record steel-jacket {
+    /// Of the section inside.
+    sides: tuple<f64, f64>,
+    thickness: f64,
+    /// Along the member; equal to the spacing for a jacket without gaps.
+    band-height: f64,
+    spacing: f64,
+    /// Of the corners without angles.
+    corner-radius: f64,
+    /// Leg and thickness of the angles; 0 without them.
+    angle: tuple<f64, f64>,
+    /// Design value.
+    yield-strength: f64,
+  }
+
+  /// What holds the lap of the bars at an end of a member with a steel jacket. Lengths are from the end section.
+  record steel-jacket-lap {
+    lap: f64,
+    jacket-length: f64,
+    /// Rows of high-strength bolts that press the jacket on the faces.
+    bolt-rows: list<f64>,
+    column-base: bool,
+  }
+
+  /// Lateral buckling of a member in bending.
+  record steel-lateral-buckling {
+    /// λLT.
+    slenderness: f64,
+    /// Rolled or welded I or H.
+    i-or-h-profile: bool,
+    /// kc, from the shape of the moment diagram.
+    moment-shape: f64,
+  }
+
+  record steel-lateral-reduction {
+    /// f.
+    moment-factor: f64,
+    /// χLT.
+    reduction: f64,
+    /// False when the member is too stocky to buckle.
+    due: bool,
+  }
+
+  /// The seismic link of an eccentric bracing, by its length.
+  record steel-link-limits {
+    short-length: f64,
+    long-length: f64,
+    rotation: f64,
+  }
+
+  /// The web stiffeners of a link between those at its ends; the welds are asked as for those.
+  record steel-link-middle-stiffening {
+    thickness: f64,
+    width: f64,
+    /// Height over that of the web.
+    height-share: f64,
+    both-sides: bool,
+    /// Greatest interval along the link, where the code sets one.
+    greatest-spacing: option<f64>,
+  }
+
+  /// What keeps the plates of a link from buckling before its section is plastic.
+  record steel-link-plates {
+    /// Their highest class, with a web that does not buckle by shear; None where the length of the link asks for neither.
+    class: option<u8>,
+    /// The section is also within the class of the dissipative members.
+    dissipative-class: bool,
+  }
+
+  record steel-link-resistance {
+    moment: f64,
+    shear: f64,
+  }
+
+  /// Section of a seismic link of double-T shape, bent in the plane of its web.
+  record steel-link-section {
+    height: f64,
+    width: f64,
+    flange: f64,
+    web: f64,
+    /// Design strength of the steel.
+    strength: f64,
+  }
+
+  /// The web stiffeners that a seismic link has to have at its ends.
+  record steel-link-stiffening {
+    thickness: f64,
+    width: f64,
+    /// Height over that of the web.
+    height-share: f64,
+    both-sides: bool,
+    /// Farthest from the end of the link, where the code wants others.
+    greatest-distance: option<f64>,
+    /// Resistance of the welds to the web and to the flanges over the area of a stiffener by its yield strength.
+    weld-shares: tuple<f64, f64>,
+  }
+
+  record steel-longitudinal-stiffeners {
+    count: u32,
+    web-thickness: f64,
+    /// Isl.
+    inertia: f64,
+  }
+
+  /// Plates welded on the web of a column, within its flanges, where the beams of a frame reach it.
+  record steel-panel-plates {
+    /// Of the column.
+    web: f64,
+    /// Of each plate.
+    thickness: f64,
+    /// Along the web, across the column.
+    width: f64,
+    both-sides: bool,
+  }
+
+  record steel-plate-internal {
+    compressed: f64,
+    stress-ratio: f64,
+  }
+
+  /// A plate of a section, by how it is held and stressed.
+  variant steel-plate {
+    /// Held along one edge, all in compression.
+    outstand,
+    /// Held along both edges. `compressed` is the part in compression at the plastic state, `stress_ratio` ψ the least over the
+    /// greatest elastic stress.
+    internal(steel-plate-internal),
+    /// The wall of a round tube, whose ratio is d/t and whose limits go with ε².
+    round-tube,
+  }
+
+  /// The steel whose slenderness limits are those of the tables: another one takes them times ε, the root of the ratio of the strengths.
+  record steel-reference {
+    yield-strength: f64,
+    /// Width over thickness of a plate of this steel that buckles at its yield strength, for a buckling coefficient of 1.
+    plate-slenderness: f64,
+  }
+
+  /// A section without its fillets. Height goes along z and width along y.
+  record steel-shear-section {
+    shape: steel-shear-shape,
+    area: f64,
+    height: f64,
+    width: f64,
+    flange: f64,
+    web: f64,
+  }
+
+  /// Shape of a section, for its shear areas.
+  enum steel-shear-shape {
+    solid,
+    i,
+    channel,
+    tee,
+    rectangular-tube,
+    round-tube,
+    angle,
+  }
+
+  /// An equivalent T-stub in tension with a bolt on each side.
+  record steel-t-stub {
+    /// Between the axes of the two bolts.
+    gauge: f64,
+    web-thickness: f64,
+    edge-distance: f64,
+    flange-thickness: f64,
+    /// Of the first and of the second mode.
+    effective-lengths: tuple<f64, f64>,
+    yield-strength: f64,
+    /// Of yielding.
+    partial-factor: f64,
+    /// Of the two bolts together.
+    bolts: f64,
+  }
+
+  record steel-t-stub-resistance {
+    /// m; not above zero is a bolt on the web.
+    lever-arm: f64,
+    /// n.
+    edge-distance: f64,
+    plastic-moments: tuple<f64, f64>,
+    /// Yielding of the flange, of the flange with the bolts, failure of the bolts.
+    modes: tuple<f64, f64, f64>,
+  }
+
+  /// A web in shear.
+  record steel-web-buckling {
+    /// fy/τcr.
+    strength-ratio: f64,
+    /// η.
+    hardening: f64,
+    rigid-end-posts: bool,
+  }
+
+  /// A web panel between transverse stiffeners.
+  record steel-web-panel {
+    height: f64,
+    length: f64,
+    longitudinal: option<steel-longitudinal-stiffeners>,
+  }
+
+  record steel-web-reduction {
+    /// λw.
+    slenderness: f64,
+    /// χw.
+    reduction: f64,
+  }
+
+  /// What a composite strengthens.
+  enum strengthened-material {
+    concrete,
+    masonry,
+  }
+
+  /// The behaviour factor that a project declares along a direction for a structure that is not of masonry.
+  record structure-behaviour {
+    structure: seismic-structure,
+    system: seismic-system,
+    layout: seismic-layout,
+    ductility: choice-id,
+    /// Layouts of the concentric bracings of steel, each once, and whether there are eccentric ones.
+    bracings: list<steel-bracing>,
+    eccentric: bool,
+    regular-plan: bool,
+    /// Without what follows and the regularity in elevation.
+    q0: f64,
+    /// αu/α1.
+    overstrength-ratio: f64,
+    /// kw; whether the walls govern the collapse, and their prevailing height over length.
+    wall-factor: f64,
+    walls: bool,
+    wall-slenderness: f64,
+  }
+
+  /// What a code reads in it.
+  record structure-behaviour-reading {
+    /// The greatest αu/α1 without a nonlinear analysis.
+    overstrength-ratio: f64,
+    /// The data do not tell the type of structure: q0 is within the greatest of all.
+    open: bool,
+  }
+
+  enum timber-beam-scheme {
+    simply-supported,
+    cantilever,
+  }
+
+  /// The figures a code gives for the bracing of timber beams and columns.
+  record timber-bracing-parameters {
+    ks: f64,
+    kf1: f64,
+    kf2: f64,
+    kf3: f64,
+    /// Span in metres beyond which the load on the bracing is reduced.
+    reference-span: f64,
+    /// Span over the admitted deflection of the bracing.
+    deflection-ratio: f64,
+  }
+
+  enum timber-column-type {
+    solid,
+    glulam,
+  }
+
+  /// The section holds when both expressions are at most 1.
+  record timber-interaction {
+    /// Of the lesser of the two bending ratios in each expression.
+    bending-factor: f64,
+    /// The axial ratio as it enters the expressions.
+    axial-term: f64,
+    expressions: tuple<f64, f64>,
+  }
+
+  enum timber-load-pattern {
+    constant-moment,
+    uniform-load,
+    midspan-point-load,
+    free-end-point-load,
+  }
+
+  enum timber-load-position {
+    centroid,
+    compression-edge,
+    tension-edge,
+  }
+
+  enum timber-product {
+    solid,
+    glued-laminated,
+  }
+
+  /// Of a strength, for buckling at a relative slenderness.
+  record timber-reduction {
+    factor: f64,
+    /// False below the slenderness at which the code neglects buckling.
+    required: bool,
+  }
+
+  enum timber-section-shape {
+    rectangular,
+    circular,
+    other,
+  }
+
+  /// Stress over design strength.
+  record timber-stress-ratios {
+    /// Positive in tension.
+    axial: f64,
+    /// About y and about z, without sign.
+    bending: tuple<f64, f64>,
+  }
+
+  /// Importance of the building.
+  enum usage-class {
+    i,
+    ii,
+    iii,
+    iv,
+  }
+
+  enum use-category {
+    a,
+    b,
+    c,
+    d,
+    e,
+    f,
+    g,
+    h,
+    wind,
+    snow-low,
+    snow-high,
+    /// Temperature (non-fire): NTC 2018 table 2.5.I and EN 1990 table A1.1.
+    thermal,
+  }
+
+  /// Beyond these the vertical component of the earthquake is due.
+  record vertical-component-limits {
+    /// Least ag for which it is considered at all (m/s²).
+    ground-acceleration: f64,
+    /// Of a nearly horizontal element (m).
+    span: f64,
+    cantilever: f64,
+  }
+
+  /// What raises the shear of the analysis of a dissipative wall.
+  record wall-shear-growth {
+    slender: bool,
+    behaviour-factor: f64,
+    overstrength: f64,
+    /// Resistance over demand of the moment at the base.
+    moment-ratio: f64,
+    /// Ordinate of the spectrum at TC over that at T1.
+    spectrum-ratio: f64,
+  }
+
+  /// A plane of a wall on which it can slide.
+  record wall-sliding {
+    /// Of the whole wall, from its base; `None` when it is not known.
+    height: option<f64>,
+    vertical-area: f64,
+    inclined-area: f64,
+    /// Of the inclined bars to the plane, radians.
+    inclined-angle: f64,
+    length: f64,
+    thickness: f64,
+    /// Compressed zone over the length.
+    neutral-axis-ratio: f64,
+    axial-compression: f64,
+    moment: f64,
+    characteristic-strength: f64,
+    design-strength: f64,
+    bar-strength: f64,
+  }
+
+  record wall-sliding-resistance {
+    dowels: f64,
+    inclined: f64,
+    friction: f64,
+    /// Share of the shear that the inclined bars alone have to exceed.
+    inclined-share: f64,
+    /// Whether the code asks for that share; `None` when it takes the height of the wall to say it and that is not known.
+    inclined-due: option<bool>,
+  }
+
+  /// The web of a wall in shear.
+  record wall-web {
+    /// M/(V·l)
+    shear-ratio: f64,
+    length: f64,
+    thickness: f64,
+    horizontal-ratio: f64,
+    vertical-ratio: f64,
+    bar-strength: f64,
+    axial-compression: f64,
+    dissipative: bool,
+  }
+
+  record wall-web-resistance {
+    /// The horizontal bars alone, as the ties of a truss.
+    truss: bool,
+    /// The resistance without bars adds to that of the bars.
+    concrete-counts: bool,
+    horizontal-bars: f64,
+    /// Force of the horizontal bars that the vertical ones have to balance.
+    vertical-demand: f64,
+    vertical-capacity: f64,
+  }
+
+  /// The vertical bars between the two edges of a wall.
+  record wall-web-rows {
+    greatest-spacing: f64,
+    greatest-diameter: f64,
+  }
+
+  /// How a wrap holds the tie of the truss of a web.
+  record web-wrap {
+    kind: composite-kind,
+    /// All round; otherwise on the two sides and the soffit.
+    closed: bool,
+    /// Of a beam, not of a column.
+    beam: bool,
+    /// The compressed side is the soffit, as at the support of a beam.
+    compressed-below: bool,
+    /// The ends of a U are held by devices.
+    anchored: bool,
+  }
+
+  /// Pitch of a roof without walls below. `degrees` is negative for a valley.
+  record wind-canopy {
+    zone: wind-canopy-zone,
+    degrees: f64,
+    /// Place of the valley in a row of them, from 1 at the nearer end.
+    place: option<u32>,
+  }
+
+  /// Pitches of a canopy pushed at the same time: all, or one of each couple.
+  enum wind-canopy-pitches {
+    both,
+    windward,
+    leeward,
+  }
+
+  enum wind-canopy-zone {
+    /// The resultant on a single pitch is a quarter of its depth from the windward edge: the whole of it is on this half.
+    single-windward-half,
+    single-leeward-half,
+    double-windward,
+    double-leeward,
+  }
+
+  enum wind-direction {
+    positive-x,
+    negative-x,
+    positive-y,
+    negative-y,
+  }
+
+  /// Spherical roof on a circular plan. The height of the building is that of the crown.
+  record wind-dome {
+    /// Along the development in the direction of the wind: -1 at the windward edge, 0 at the crown, 1 at the leeward edge.
+    place: f64,
+    rise: f64,
+    diameter: f64,
+  }
+
+  /// Area of an outer face of the building and of the openings in it.
+  record wind-face {
+    area: f64,
+    openings: f64,
+  }
+
+  /// Building dimensions at zero are not given. A coefficient left out is taken from the code of practice.
+  record wind-input {
+    /// One of `ActionRules::wind_zones`.
+    zone: choice-id,
+    altitude: f64,
+    /// One of `ActionRules::wind_terrains`.
+    exposure: choice-id,
+    height: f64,
+    /// Plan dimension across the wind.
+    width: f64,
+    /// Plan dimension along the wind.
+    depth: f64,
+    /// 1 but near the top of isolated hills and slopes, where it comes from documented data.
+    topographic-coefficient: f64,
+    return-period: f64,
+    dynamic-coefficient: f64,
+    windward-pressure-coefficient: option<f64>,
+    leeward-pressure-coefficient: option<f64>,
+    side-pressure-coefficient: option<f64>,
+    roof-pressure: wind-roof-pressure,
+    /// Without them the internal pressure is left out, and the loading says so.
+    openings: option<wind-openings>,
+    /// Coefficient taken off the external one, positive when the inside pushes outwards.
+    internal-pressure-coefficient: option<f64>,
+    /// Given for a roof without walls below: share of the section under it that is obstructed, from 0 to 1.
+    canopy-blockage: option<f64>,
+    canopy-pitches: wind-canopy-pitches,
+    friction-coefficient: f64,
+    direction: wind-direction,
+  }
+
+  /// Faces named by the axis they look along.
+  record wind-openings {
+    negative-x: wind-face,
+    positive-x: wind-face,
+    negative-y: wind-face,
+    positive-y: wind-face,
+    roof: wind-face,
+  }
+
+  /// `degrees` is positive when the pitch rises downwind, or when two pitches meet in a ridge; negative in the opposite cases.
+  record wind-pitch {
+    zone: wind-pitch-zone,
+    degrees: f64,
+    row: wind-pitch-row,
+  }
+
+  /// Place of a pitch in a row of roofs side by side, by stretches counted from the windward one, from 0.
+  variant wind-pitch-row {
+    alone,
+    /// Single pitches all the same way: one is a stretch.
+    sawtooth(u32),
+    /// Two-pitch roofs: the first pitch alone, then a valley is a stretch.
+    gables(u32),
+    /// Valleys from edge to edge: one is a stretch.
+    valleys(u32),
+  }
+
+  /// Where a sloping roof surface stands with respect to the wind.
+  enum wind-pitch-zone {
+    /// Wind across the ridge: a single pitch, or the windward one of two.
+    windward,
+    /// Wind across the ridge: the leeward one of two pitches.
+    leeward,
+    /// Wind along the ridge of a single pitch: windward strip and rest.
+    single-strip,
+    single-rest,
+    /// Wind along the ridge of two pitches: windward strip and rest.
+    double-strip,
+    double-rest,
+    /// Side pitch of a hip roof.
+    hip-side,
+  }
+
+  /// Sign of the pressure where a roof can take both, which have both to be considered.
+  enum wind-roof-pressure {
+    suction,
+    pressure,
+  }
+
+  /// How the tables of the code divide the roofs.
+  record wind-roof-rule {
+    /// Up to this slope a roof is flat.
+    flat-slope: f64,
+    /// Beyond it a pitch has no coefficients.
+    steepest-pitch: f64,
+    /// The leeward and side pitches go by the slope of the windward one; else each by its own.
+    by-windward-slope: bool,
+    /// Depth of the windward strip of the flat roofs and of the pitches along the wind.
+    windward-strip: f64,
+    /// Steepest canopy of one pitch, of two about a ridge, of two about a valley.
+    steepest-canopy: tuple<f64, f64, f64>,
+    /// With the wind along the ridge a canopy is a flat one; else it has no coefficients.
+    canopy-along-as-flat: bool,
+    /// The force on a canopy of one pitch is all on its windward half: the other one is bare, and not left out.
+    canopy-leeward-half-bare: bool,
+    /// Up to this rise over span a vault is a flat roof.
+    flattest-vault: f64,
+    /// Ends of the windward zone and of the middle one of a vault, as shares of its development.
+    vault-zones: tuple<f64, f64>,
+    /// With the wind along the generatrices a vault is a flat roof; else it has no coefficients.
+    vault-along-as-flat: bool,
+    /// Height, in diameters, of the lower zone of the walls on a circular plan.
+    round-lower-zone: f64,
+  }
+
+  /// Wall of a building on a circular plan.
+  record wind-round {
+    /// Angle in plan from the point that faces the wind, 0 to 180.
+    degrees: f64,
+    diameter: f64,
+    /// Whole within a diameter from the ground.
+    lower: bool,
+  }
+
+  variant wind-side {
+    none,
+    windward,
+    leeward,
+    /// Side face, parallel to the wind: suction and friction.
+    parallel,
+    /// Strip of a flat roof along the windward edge.
+    roof-windward,
+    /// Rest of a flat roof.
+    roof,
+    pitch(wind-pitch),
+    canopy(wind-canopy),
+    vault(wind-vault),
+    dome(wind-dome),
+    round(wind-round),
+  }
+
+  /// The height of the building is that of the crown.
+  record wind-vault {
+    zone: wind-vault-zone,
+    /// From the springings to the crown.
+    rise: f64,
+    span: f64,
+  }
+
+  /// Quarters of the development of a cylindrical vault with the wind across its generatrices.
+  enum wind-vault-zone {
+    windward,
+    /// The two in the middle.
+    middle,
+    leeward,
+  }
+
+  /// A value and the clause that gives it.
+  record ruled-f64 {
+    value: f64,
+    clause: clause,
+  }
+}
+
+/// Which code it is.
+interface code {
+  use types.{norm-descriptor};
+
+  descriptor: func() -> norm-descriptor;
+}
+
+/// The elementary functions of the host: a module that takes them from here has the same bits as the code compiled in.
+interface math {
+  exp: func(x: f64) -> f64;
+  exp-minus-one: func(x: f64) -> f64;
+  exp2: func(x: f64) -> f64;
+  ln: func(x: f64) -> f64;
+  ln-one-plus: func(x: f64) -> f64;
+  log2: func(x: f64) -> f64;
+  log10: func(x: f64) -> f64;
+  sin: func(x: f64) -> f64;
+  cos: func(x: f64) -> f64;
+  tan: func(x: f64) -> f64;
+  asin: func(x: f64) -> f64;
+  acos: func(x: f64) -> f64;
+  atan: func(x: f64) -> f64;
+  sinh: func(x: f64) -> f64;
+  cosh: func(x: f64) -> f64;
+  tanh: func(x: f64) -> f64;
+  cube-root: func(x: f64) -> f64;
+  power: func(x: f64, y: f64) -> f64;
+  atan2: func(x: f64, y: f64) -> f64;
+  hypot: func(x: f64, y: f64) -> f64;
+}
+
+/// Snow and wind.
+interface action-rules {
+  use types.{choice, choice-id, refusal, snow-input, wind-input, wind-side};
+
+  /// Zones of the map of the snow, by the ids that `SnowInput` takes; none when the module has no map.
+  snow-zones: func() -> list<choice>;
+
+  /// Zones of the map of the wind, by the ids that `WindInput` takes; none when the module has no map.
+  wind-zones: func() -> list<choice>;
+
+  /// Terrains, or exposure categories, of the wind, by the ids that `WindInput::exposure` takes.
+  wind-terrains: func() -> list<choice>;
+
+  snow-ground-load: func(zone: choice-id, altitude: f64) -> result<f64, refusal>;
+
+  /// Zero where the slope carries no snow.
+  snow-shape-coefficient: func(input: snow-input) -> result<f64, refusal>;
+
+  /// Vertical, on the horizontal projection of the roof.
+  snow-pressure: func(input: snow-input) -> result<f64, refusal>;
+
+  wind-reference-velocity: func(input: wind-input) -> result<f64, refusal>;
+
+  wind-kinetic-pressure: func(input: wind-input) -> result<f64, refusal>;
+
+  wind-exposure-coefficient: func(input: wind-input) -> result<f64, refusal>;
+
+  wind-normal-pressure: func(input: wind-input, side: wind-side) -> result<f64, refusal>;
+
+  wind-tangential-pressure: func(input: wind-input) -> result<f64, refusal>;
+
+  /// Internal pressure coefficients to be considered, one at a time.
+  wind-internal-coefficients: func(input: wind-input) -> result<list<f64>, refusal>;
+
+  /// The same on a circular plan, where the face that dominates has the coefficient of its own angle.
+  wind-round-internal-coefficients: func(input: wind-input, diameter: f64) -> result<list<f64>, refusal>;
+
+  /// The same when the largest openings are in the roof, whose sides are given: `None` when they are not there. The coefficients go
+  /// with the pressure at the height of the building.
+  wind-roof-internal-coefficients: func(input: wind-input, roof: list<wind-side>) -> result<option<list<f64>>, refusal>;
+
+  /// Every case to be considered for one direction: each sign of the roof with each internal pressure, or with the pitches of a
+  /// canopy pushed together and one at a time.
+  wind-states: func(input: wind-input) -> result<list<wind-input>, refusal>;
+
+  /// The same with the largest openings in the roof, `None` when they are not there: the internal pressure goes with the sign of the
+  /// roof.
+  wind-roof-states: func(input: wind-input, roof: list<wind-side>) -> result<option<list<wind-input>>, refusal>;
+
+  /// The same for a building on a circular plan.
+  wind-round-states: func(input: wind-input, diameter: f64) -> result<list<wind-input>, refusal>;
+}
+
+/// Partial and combination factors.
+interface combination-rules {
+  use types.{action-kind, combination-action as combination-action-data, combination-rule, psi-factors, refusal, use-category};
+
+  /// The action with the partial factors of its kind.
+  combination-action: func(case: u64, kind: action-kind, psi: psi-factors) -> result<combination-action-data, refusal>;
+
+  use-category-factors: func(category: use-category) -> result<psi-factors, refusal>;
+
+  /// What multiplies an action in a combination; `leading` is the variable action that the others go with.
+  action-factor: func(action: combination-action-data, rule: combination-rule, leading: bool) -> result<f64, refusal>;
+
+  allows-custom-partial-factors: func() -> bool;
+}
+
+interface existing-building-rules {
+  use types.{choice, choice-id, concrete-jacket-rule, jacketed-concrete, knowledge-level, masonry-condition, masonry-improvement as masonry-improvement-data, masonry-reference as masonry-reference-data, rc-detail-check, refusal, steel-jacket, steel-jacket-lap};
+
+  existing-knowledge-factor: func(level: knowledge-level) -> result<f64, refusal>;
+
+  /// Types of existing masonry, by the ids that the rules below take.
+  masonry-types: func() -> list<choice>;
+
+  masonry-reference: func(masonry: choice-id) -> result<masonry-reference-data, refusal>;
+
+  masonry-improvement: func(condition: masonry-condition) -> result<masonry-improvement-data, refusal>;
+
+  concrete-jacket: func() -> result<concrete-jacket-rule, refusal>;
+
+  /// Whether a jacket of reinforced concrete has in its thickness its cover, stirrups and bars; `reach` is how far from its face the
+  /// innermost bar goes.
+  concrete-jacket-thickness: func(thickness: f64, reach: f64) -> result<rc-detail-check, refusal>;
+
+  /// Strength of the concrete within a steel jacket over the one it has without; `concrete_strength` is the mean one of the tests over
+  /// the confidence factor.
+  steel-jacket-confinement: func(jacket: steel-jacket, concrete-strength: f64) -> result<f64, refusal>;
+
+  /// The same concrete up to its greatest strain.
+  steel-jacketed-concrete: func(jacket: steel-jacket, concrete-strength: f64) -> result<jacketed-concrete, refusal>;
+
+  /// Whether a steel jacket holds the lap of the bars.
+  steel-jacket-holds-lap: func(lap: steel-jacket-lap) -> result<bool, refusal>;
+
+  /// Shear that a steel jacket adds to the resistance of the member, along the side whose effective depth is given.
+  steel-jacket-shear: func(jacket: steel-jacket, effective-depth: f64, cot-theta: f64) -> result<f64, refusal>;
+}
+
+interface seismic-rules {
+  use types.{capacity-protected, choice, choice-id, combination-action, component-input, drift-limit as drift-limit-data, drift-limit-kind, limit-state-spectra as limit-state-spectra-data, modal-mass as modal-mass-data, principal-forces, pushover-mode, refusal, second-order as second-order-data, secondary-members as secondary-members-data, seismic-limit-state, seismic-structure, site-hazard, spectrum-kind, spectrum-shape, structure-behaviour as structure-behaviour-data, structure-behaviour-reading, usage-class, vertical-component-limits as vertical-component-limits-data};
+
+  /// Topographic categories, by the ids that `topographic_factor` takes.
+  topographic-categories: func() -> list<choice>;
+
+  /// Greatest amplification of a topographic category, at the top of the relief.
+  topographic-factor: func(category: choice-id) -> result<f64, refusal>;
+
+  /// Categories of the subsoil, by the ids that the rules below take.
+  soil-categories: func() -> list<choice>;
+
+  /// Amplification of the horizontal acceleration by the subsoil alone.
+  stratigraphic-factor: func(hazard: site-hazard, soil: choice-id) -> result<f64, refusal>;
+
+  /// `topographic` is the factor of the site, already between the foot and the top of the relief.
+  horizontal-spectrum-shape: func(hazard: site-hazard, soil: choice-id, topographic: f64) -> result<spectrum-shape, refusal>;
+
+  vertical-spectrum-shape: func(hazard: site-hazard, soil: choice-id, topographic: f64) -> result<spectrum-shape, refusal>;
+
+  /// Ordinate at a period of a shape that this module gave.
+  spectral-acceleration: func(shape: spectrum-shape, hazard: site-hazard, kind: spectrum-kind, period: f64) -> result<f64, refusal>;
+
+  /// Structural behaviours that a design can choose, by the ids that `limit_state_spectra` takes.
+  structural-behaviours: func() -> list<choice>;
+
+  /// Whether the structure of a behaviour is designed to dissipate.
+  dissipates: func(structural-behaviour: choice-id) -> result<bool, refusal>;
+
+  /// The spectra of a limit state for the behaviour factors along x and y; those it does not admit are refused. Without a
+  /// structural behaviour the limits are those common to all.
+  limit-state-spectra: func(limit-state: seismic-limit-state, structural: option<choice-id>, behaviour: tuple<f64, f64>) -> result<limit-state-spectra-data, refusal>;
+
+  /// The greatest q of an existing structure that is not of masonry, without a justification of its own.
+  existing-behaviour: func(structure: seismic-structure) -> result<f64, refusal>;
+
+  secondary-members: func() -> result<secondary-members-data, refusal>;
+
+  /// Refuses a q0, an αu/α1 or a kw that the code does not give to the structure.
+  structure-behaviour: func(behaviour: structure-behaviour-data) -> result<structure-behaviour-reading, refusal>;
+
+  /// The factor of q for the regularity in elevation, of an existing building of masonry or of any other.
+  elevation-regularity-factor: func(regular: bool, existing-masonry: bool) -> result<f64, refusal>;
+
+  drift-limit: func(kind: drift-limit-kind, usage: usage-class) -> result<drift-limit-data, refusal>;
+
+  /// Whether the resistance of the structural elements is checked under the earthquake of a limit state.
+  strength-due: func(usage: usage-class, limit-state: seismic-limit-state) -> result<bool, refusal>;
+
+  /// γRd; `ductility` is one of the ids "High" and "Medium".
+  overstrength-factor: func(protected: capacity-protected, ductility: choice-id) -> result<f64, refusal>;
+
+  vertical-component-limits: func() -> result<vertical-component-limits-data, refusal>;
+
+  /// The share of the effects of the other components that goes with the whole ones of the leading component.
+  directional-share: func() -> result<f64, refusal>;
+
+  /// Accidental eccentricity of the masses, over the dimension of the building across the action. `irregular_infills` when
+  /// it has to cover infills irregular in plan too.
+  accidental-eccentricity: func(irregular-infills: bool) -> result<f64, refusal>;
+
+  /// The part of the vertical loads of an action that is a mass in the seismic analyses. A code that reduces ψ2 by storey wants
+  /// `storey_factor` of the action; the others do not read it.
+  seismic-mass-factor: func(action: combination-action) -> result<f64, refusal>;
+
+  /// Greatest acceleration of a component that is not structural, over g, before its own behaviour factor.
+  component-acceleration: func(input: component-input) -> result<f64, refusal>;
+
+  modal-mass: func() -> result<modal-mass-data, refusal>;
+
+  /// Whether the lateral forces can stand for the modal analysis; `corners` are TC and TD, `regular` is in elevation.
+  admits-lateral-forces: func(period: f64, corners: tuple<f64, f64>, regular: bool) -> result<bool, refusal>;
+
+  /// First period from the displacement of the top under the vertical loads applied horizontally.
+  approximate-period: func(displacement: f64) -> result<f64, refusal>;
+
+  second-order: func(theta: f64) -> result<second-order-data, refusal>;
+
+  /// The displacements over those of the linear analysis with the design spectrum.
+  displacement-ductility: func(behaviour-factor: f64, period: f64, corner-period: f64) -> result<f64, refusal>;
+
+  /// Its least and greatest value at a limit state where the period is not known; `behaviour` is q along x and y.
+  displacement-ductility-range: func(limit-state: seismic-limit-state, behaviour: tuple<f64, f64>) -> result<tuple<f64, f64>, refusal>;
+
+  /// The principal forces of a pushover.
+  pushover-forces: func(mode: pushover-mode) -> result<principal-forces, refusal>;
+
+  /// The λ factor of the equivalent static analysis; `levels` is the number of storeys above the base.
+  static-seismic-lambda: func(period: f64, characteristic-period: option<f64>, levels: u64) -> result<f64, refusal>;
+}
+
+/// Classes of ductility go by the ids "High" and "Medium".
+interface capacity-design-rules {
+  use types.{beam-diagonals as beam-diagonals-data, brace-slenderness, brace-tubes, capacity-checks as capacity-checks-data, capacity-protected, choice-id, clause, cyclic-beam-shear, dissipative-steel-member, joint-strut as joint-strut-data, joint-strut-resistance, overstrength-choice as overstrength-choice-data, pendulum-limits, pendulum-shape, refusal, steel-bracing, steel-hinge-modulus as steel-hinge-modulus-data, steel-link-limits as steel-link-limits-data, steel-link-middle-stiffening as steel-link-middle-stiffening-data, steel-link-plates as steel-link-plates-data, steel-link-resistance as steel-link-resistance-data, steel-link-section, steel-link-stiffening as steel-link-stiffening-data, steel-panel-plates as steel-panel-plates-data, wall-shear-growth, wall-sliding as wall-sliding-data, wall-sliding-resistance, wall-web as wall-web-data, wall-web-resistance};
+
+  /// Without a class of ductility, of a structure that does not dissipate.
+  capacity-checks: func(ductility: option<choice-id>) -> result<capacity-checks-data, refusal>;
+
+  /// Whether the answer of `overstrength_factor` is a choice of the module: the report says so.
+  overstrength-choice: func(protected: capacity-protected, ductility: choice-id) -> result<option<overstrength-choice-data>, refusal>;
+
+  /// Greatest compression of a concrete column or wall over the resistance of its concrete, under the earthquake.
+  seismic-axial-ratio: func(wall: bool, ductility: choice-id) -> result<f64, refusal>;
+
+  /// Whether the foot of a column at the base of the building is bent by no less than the resistance of its top.
+  column-foot-as-top: func() -> result<bool, refusal>;
+
+  /// Sum of the moments that the columns of a node have to resist beside beams that resist `beams` in all.
+  required-column-moment: func(beams: f64, overstrength: f64) -> result<f64, refusal>;
+
+  /// Where the columns bend a node in opposite senses, whether the lesser of them goes with the beams; otherwise they resist together.
+  lesser-column-with-beams: func() -> result<bool, refusal>;
+
+  /// The clause that wants columns and beams compared at the top of the last column too; none where the code leaves that node out.
+  /// `single_storey` is of a column without another below it.
+  hierarchy-at-last-storey: func(protected: capacity-protected, single-storey: bool) -> result<option<clause>, refusal>;
+
+  beam-diagonals: func(zone: cyclic-beam-shear, ductility: choice-id) -> result<beam-diagonals-data, refusal>;
+
+  joint-strut: func(joint: joint-strut-data) -> result<joint-strut-resistance, refusal>;
+
+  /// Stress that the stirrups of a joint have to give so that its concrete does not crack; `axial_stress` is of the column.
+  joint-confinement-stress: func(shear-stress: f64, tensile-strength: f64, axial-stress: f64) -> result<f64, refusal>;
+
+  /// Share of the force of the beam bars that the stirrups of a cracked joint have to carry.
+  joint-tie-share: func(axial-ratio: f64) -> result<f64, refusal>;
+
+  diaphragm-amplification: func() -> result<f64, refusal>;
+
+  wall-is-slender: func(height: f64, length: f64) -> result<bool, refusal>;
+
+  /// Height of the dissipative zone at the base of a wall; `storeys` is their number and `storey_height` that of the lowest.
+  wall-dissipative-height: func(height: f64, length: f64, storeys: u32, storey-height: f64) -> result<f64, refusal>;
+
+  wall-flange-width: func(width: f64, height-above: f64, web-distance: f64) -> result<f64, refusal>;
+
+  /// Of the shear of the analysis.
+  wall-shear-amplification: func(wall: wall-shear-growth) -> result<f64, refusal>;
+
+  /// The shear at a point of the wall from the amplified ones at the base and at the third of the height.
+  wall-shear-envelope: func(wall-height: f64, base: f64, third: f64, height: f64) -> result<f64, refusal>;
+
+  weak-wall-shear-amplification: func(behaviour-factor: f64) -> result<f64, refusal>;
+
+  /// Dynamic axial force of a weakly reinforced wall, of either sign, over that of gravity.
+  weak-wall-axial-share: func(behaviour-factor: f64) -> result<f64, refusal>;
+
+  /// Lever arm of the internal forces over the length of a wall.
+  wall-lever-ratio: func() -> result<f64, refusal>;
+
+  /// Of the resistance of the compressed struts of a web, in the dissipative zone.
+  wall-strut-factor: func() -> result<f64, refusal>;
+
+  wall-web: func(web: wall-web-data) -> result<wall-web-resistance, refusal>;
+
+  wall-sliding: func(plane: wall-sliding-data) -> result<wall-sliding-resistance, refusal>;
+
+  /// Demand, from the factor q0 that the bending resistance leaves.
+  curvature-ductility: func(behaviour-factor: f64, period: f64, corner-period: f64) -> result<f64, refusal>;
+
+  /// Greatest axial force of a dissipative steel member over its plastic resistance; none where the code sets none.
+  dissipative-steel-axial-ratio: func(member: dissipative-steel-member) -> result<option<f64>, refusal>;
+
+  dissipative-brace-slenderness: func(bracing: steel-bracing, storeys: u32) -> result<brace-slenderness, refusal>;
+
+  dissipative-brace-tubes: func() -> result<brace-tubes, refusal>;
+
+  /// The highest class of the sections of dissipative steel members.
+  dissipative-steel-class: func(ductility: choice-id, behaviour-factor: f64) -> result<u8, refusal>;
+
+  /// `capacity_ratio` is the plastic moment over the plastic shear, `end_moment_ratio` the smaller end moment over the greater.
+  steel-link-limits: func(length: f64, capacity-ratio: f64, end-moment-ratio: f64) -> result<steel-link-limits-data, refusal>;
+
+  /// Rotation asked of a link where the analysis gives `analysed` and the building reaches `ductility` times its displacements.
+  steel-link-rotation-demand: func(analysed: f64, ductility: f64) -> result<f64, refusal>;
+
+  /// How much more than its plastic resistance the frame and the joints around a dissipative steel part have to bear.
+  dissipative-steel-overstrength: func(yield-strength: f64) -> result<f64, refusal>;
+
+  /// Whether the analysis takes only the diagonals in tension.
+  bracing-in-tension-alone: func(bracing: steel-bracing) -> result<bool, refusal>;
+
+  /// The clause that keeps diagonals meeting on a column between its ends out of a structure that dissipates, if there is one.
+  k-bracing-refused: func() -> result<option<clause>, refusal>;
+
+  /// Greatest difference, over their sum, between the areas on plan of the diagonals that a storey pulls in the two senses of a direction,
+  /// where the code gives a number.
+  brace-area-difference: func() -> result<option<f64>, refusal>;
+
+  /// Greatest over least overstrength of the diagonals of a building.
+  dissipative-brace-spread: func() -> result<f64, refusal>;
+
+  /// What a diagonal of a V keeps after buckling, over its plastic resistance, beside one that yields in tension. The code that gives
+  /// it wants the beam checked so, and without its diagonals out of an earthquake.
+  buckled-brace-share: func() -> result<f64, refusal>;
+
+  /// Least net over gross area of a dissipative member in tension with bolted joints; `partial_factors` are those of yielding and of rupture.
+  bolted-brace-net-area: func(yield-strength: f64, ultimate-strength: f64, partial-factors: tuple<f64, f64>) -> result<f64, refusal>;
+
+  /// What the plastic hinge of a beam or of a column is counted with; none where its section buckles first. `class` is that of the section,
+  /// of a beam under its bending alone, when it is known.
+  steel-hinge-modulus: func(beam: bool, class: option<u8>) -> result<option<steel-hinge-modulus-data>, refusal>;
+
+  /// Overstrength of a beam whose hinge has the moment `capacity`, between `still`, the moment of the vertical loads, and `shaken`, that
+  /// of the earthquake; nothing or less where the vertical loads use the hinge up.
+  steel-beam-overstrength: func(capacity: f64, still: f64, shaken: f64) -> result<f64, refusal>;
+
+  /// Greatest shear over the plastic resistance where the hinges of a steel frame form, and in its columns.
+  dissipative-steel-shear-ratio: func() -> result<f64, refusal>;
+
+  /// Without axial force.
+  steel-link-resistance: func(section: steel-link-section) -> result<steel-link-resistance-data, refusal>;
+
+  /// Shares of the moment and of the shear of `steel_link_resistance` beside an axial force, given over its plastic resistance.
+  steel-link-left-by-axial: func(axial-ratio: f64) -> result<tuple<f64, f64>, refusal>;
+
+  /// Greatest length of a link, if the code bounds it with this axial force; `axial_over_shear` is of the demands, `web_share` the area
+  /// of the web over that of the section.
+  steel-link-greatest-length: func(axial-ratio: f64, axial-over-shear: f64, web-share: f64, capacity-ratio: f64) -> result<option<f64>, refusal>;
+
+  /// Of the resistance of a link over its demand, in its overstrength.
+  steel-link-hardening: func() -> result<f64, refusal>;
+
+  /// `short` and `long` say what the length makes of the link; neither is an intermediate one. `length_ratio` is the length over that of
+  /// the plastic moment by the plastic shear.
+  steel-link-stiffening: func(section: steel-link-section, short: bool, long: bool, length-ratio: f64) -> result<steel-link-stiffening-data, refusal>;
+
+  /// The stiffeners between the ends of a link, where the code wants them; `rotation` is that asked of it, rad, where the analysis gives it.
+  steel-link-middle-stiffening: func(section: steel-link-section, short: bool, long: bool, length-ratio: f64, rotation: option<f64>) -> result<option<steel-link-middle-stiffening-data>, refusal>;
+
+  steel-link-plates: func(short: bool, long: bool) -> result<steel-link-plates-data, refusal>;
+
+  /// The area that the plates on the web of a column add to the one in shear between the flanges of the beams.
+  steel-panel-plates: func(plates: steel-panel-plates-data) -> result<f64, refusal>;
+
+  /// Whether a structure of steel is an inverted pendulum.
+  steel-pendulum: func(shape: pendulum-shape) -> result<bool, refusal>;
+
+  /// Greatest behaviour factor of an inverted pendulum of steel that is regular in elevation.
+  steel-pendulum-behaviour: func(ductility: choice-id) -> result<f64, refusal>;
+
+  steel-pendulum-limits: func() -> result<pendulum-limits, refusal>;
+
+  /// By how much the earthquake grows in the columns of an inverted pendulum of steel when their feet yield.
+  steel-pendulum-growth: func() -> result<f64, refusal>;
+
+  /// Greatest over least overstrength of the links of a building.
+  steel-link-spread: func() -> result<f64, refusal>;
+}
+
+interface lateral-force-rules {
+  use types.{refusal};
+
+  /// The acceleration at a height (m) above the base over that at another one: the horizontal force at a node goes with it and
+  /// with the weight there. Any scale.
+  lateral-force-shape: func(height: f64) -> result<f64, refusal>;
+}
+
+interface nonlinear-rules {
+  use types.{bilinear-rule as bilinear-rule-data, equivalent-demand, refusal};
+
+  bilinear-rule: func() -> result<bilinear-rule-data, refusal>;
+
+  /// The greatest displacement of the inelastic system.
+  inelastic-displacement: func(demand: equivalent-demand) -> result<f64, refusal>;
+
+  /// Whether the forces have to follow the yielding, from the longest torsional period and the main periods along x and y;
+  /// infinite where there is none.
+  adaptive-distribution-due: func(torsional-period: f64, main-periods: tuple<f64, f64>) -> result<bool, refusal>;
+}
+
+interface wind-roof-rules {
+  use types.{refusal, wind-input, wind-roof-rule as wind-roof-rule-data};
+
+  /// For the building of the input.
+  wind-roof-rule: func(input: wind-input) -> result<wind-roof-rule-data, refusal>;
+}
+
+interface timber-rules {
+  use types.{choice, choice-id, refusal, timber-beam-scheme, timber-bracing-parameters as timber-bracing-parameters-data, timber-column-type, timber-interaction as timber-interaction-data, timber-load-pattern, timber-load-position, timber-reduction, timber-section-shape, timber-stress-ratios};
+
+  timber-bracing-parameters: func() -> result<timber-bracing-parameters-data, refusal>;
+
+  /// Free length of a column whose sway is prevented by bracing, from the height of its storey; `None` where the code
+  /// leaves it to an analysis.
+  timber-braced-free-length: func(storey: f64) -> result<option<f64>, refusal>;
+
+  timber-effective-length-ratio: func(scheme: timber-beam-scheme, pattern: timber-load-pattern) -> result<f64, refusal>;
+
+  timber-load-position-correction: func(scheme: timber-beam-scheme, position: timber-load-position) -> result<f64, refusal>;
+
+  /// Service classes, by the ids that `timber_strength_factor` and `timber_creep_factor` take.
+  timber-service-classes: func() -> list<choice>;
+
+  /// Load durations, by the ids that `timber_strength_factor` takes.
+  timber-load-durations: func() -> list<choice>;
+
+  /// kmod.
+  timber-strength-factor: func(service: choice-id, duration: choice-id) -> result<f64, refusal>;
+
+  /// kdef.
+  timber-creep-factor: func(service: choice-id) -> result<f64, refusal>;
+
+  /// kh of the bending strength, from the depth in the plane of bending.
+  timber-size-factor: func(depth: f64, kind: timber-column-type) -> result<f64, refusal>;
+
+  /// Axial force and bending about both axes.
+  timber-interaction: func(ratios: timber-stress-ratios, shape: timber-section-shape) -> result<timber-interaction-data, refusal>;
+
+  /// Of the shear strength against torsion. `width` is the lesser side.
+  timber-torsion-factor: func(shape: timber-section-shape, width: f64, depth: f64) -> result<f64, refusal>;
+
+  /// The section holds when it is at most 1. Each ratio is stress over strength.
+  timber-shear-torsion: func(shear: f64, torsion: f64) -> result<f64, refusal>;
+
+  /// Of the compression strength.
+  timber-column-reduction: func(relative-slenderness: f64, kind: timber-column-type) -> result<timber-reduction, refusal>;
+
+  /// Critical bending stress of a rectangular beam between torsional restraints; `elastic_modulus` is the 5% fractile.
+  timber-beam-critical-stress: func(width: f64, depth: f64, elastic-modulus: f64, effective-length: f64) -> result<f64, refusal>;
+
+  /// Of the bending strength.
+  timber-beam-reduction: func(relative-slenderness: f64) -> result<timber-reduction, refusal>;
+
+  /// Instantaneous, final and net final, to be compared with `timber_deflection_limits`, from those of the permanent and of the variable
+  /// actions; `psi2` is of the leading variable one.
+  timber-deflections: func(permanent: f64, variable: f64, camber: f64, psi2: f64, creep-factor: f64) -> result<tuple<f64, f64, f64>, refusal>;
+
+  /// Span over the greatest instantaneous, final and net final deflection, where the project gives none.
+  timber-deflection-limits: func() -> result<tuple<f64, f64, f64>, refusal>;
+
+  /// kcr: share of the width that resists the shear. `shear_strength` is the characteristic one.
+  timber-crack-factor: func(shear-strength: f64, kind: timber-column-type) -> result<f64, refusal>;
+
+  /// Column buckling and lateral buckling together, each ratio already divided by its reduction: the member holds when it is at most 1.
+  timber-buckling-interaction: func(axial: f64, bending: tuple<f64, f64>, shape: timber-section-shape) -> result<f64, refusal>;
+}
+
+interface masonry-rules {
+  use types.{masonry-bearing, masonry-bearing-enhancement as masonry-bearing-enhancement-data, masonry-behaviour as masonry-behaviour-data, masonry-beside as masonry-beside-data, masonry-chord, masonry-curve, masonry-curve-limit as masonry-curve-limit-data, masonry-curve-rule as masonry-curve-rule-data, masonry-diagonal, masonry-eccentricities as masonry-eccentricities-data, masonry-interlocking, masonry-lintel, masonry-reinforced-section as masonry-reinforced-section-data, masonry-reinforced-shear as masonry-reinforced-shear-data, masonry-residual, masonry-shear, masonry-stepped, masonry-tension, masonry-wall-bars, masonry-wall-limits as masonry-wall-limits-data, rc-detail-check, refusal};
+
+  /// qa of an infill under the earthquake across it.
+  infill-behaviour-factor: func() -> result<f64, refusal>;
+
+  /// Characteristic, under the vertical load.
+  masonry-shear-strength: func(wall: masonry-shear) -> result<f64, refusal>;
+
+  /// Of the vertical load on a wall of this height, from its construction alone.
+  masonry-execution-eccentricity: func(height: f64) -> result<f64, refusal>;
+
+  /// `load` is the eccentricity of the load on top and `moment` that of the horizontal actions.
+  masonry-eccentricities: func(height: f64, load: f64, moment: f64) -> result<masonry-eccentricities-data, refusal>;
+
+  /// Of the compression strength; `eccentricity_ratio` is 6e/t. `NotAdmitted` where the code allows no load.
+  masonry-axial-reduction: func(slenderness: f64, eccentricity-ratio: f64) -> result<f64, refusal>;
+
+  /// Beyond them the check fails at any load.
+  masonry-wall-limits: func() -> result<masonry-wall-limits-data, refusal>;
+
+  /// Uniform stress of the compressed zone over the design strength.
+  masonry-stress-block: func() -> result<f64, refusal>;
+
+  /// Design strength in direct tension; zero where no net tension is carried.
+  masonry-tension-strength: func() -> result<f64, refusal>;
+
+  /// Under a concentrated load.
+  masonry-bearing-enhancement: func(load: masonry-bearing) -> result<masonry-bearing-enhancement-data, refusal>;
+
+  /// Diagonal capacity and that of the flexural mechanism; `shear_strength` is the design one without vertical load.
+  masonry-coupling-beam-shear: func(shear-strength: f64, height: f64, thickness: f64, moment-capacity: f64, span: f64) -> result<tuple<f64, f64>, refusal>;
+
+  /// Compression along a spandrel that an element beside it balances with its tensile `capacity`; `strength` is that of the
+  /// masonry in compression along its courses.
+  masonry-tied-compression: func(capacity: f64, strength: f64, height: f64, thickness: f64) -> result<f64, refusal>;
+
+  /// Tension that the ends of a spandrel of an existing wall take from the blocks they share with the piers.
+  masonry-interlocking-tension: func(end: masonry-interlocking) -> result<masonry-tension, refusal>;
+
+  /// Shear that cracks a panel of an existing masonry along its diagonal.
+  masonry-diagonal-shear: func(panel: masonry-diagonal) -> result<f64, refusal>;
+
+  /// Shear that cracks a panel of a regular existing masonry along its joints or through its blocks.
+  masonry-stepped-shear: func(panel: masonry-stepped) -> result<f64, refusal>;
+
+  /// Greatest rotation of the chord at an end of a pier or of a spandrel, at the limit state of collapse.
+  masonry-chord-rotation: func(chord: masonry-chord) -> result<f64, refusal>;
+
+  /// Shear that a spandrel keeps over a lintel once it is cracked.
+  masonry-residual-shear: func(lintel: masonry-lintel) -> result<masonry-residual, refusal>;
+
+  /// Mean shear strength of a new masonry without vertical load, from its characteristic one.
+  masonry-mean-shear-strength: func(characteristic: f64) -> result<f64, refusal>;
+
+  masonry-reinforced-section: func() -> result<masonry-reinforced-section-data, refusal>;
+
+  /// Least and greatest bars of a wall of reinforced masonry, each with its clause.
+  masonry-reinforcement-detailing: func(bars: masonry-wall-bars) -> result<list<rc-detail-check>, refusal>;
+
+  /// Shear strength of a wall of reinforced masonry.
+  masonry-reinforced-shear: func(wall: masonry-reinforced-shear-data) -> result<f64, refusal>;
+
+  /// The greatest αu/α1 that a building takes without a nonlinear analysis; a q0 or an αu/α1 that the code does not give to it is refused.
+  masonry-behaviour: func(behaviour: masonry-behaviour-data) -> result<f64, refusal>;
+
+  /// The greatest q of a structure of another material that resists the earthquake with walls of masonry; refused where a linear analysis or that q
+  /// is not admitted.
+  masonry-beside: func(beside: masonry-beside-data) -> result<f64, refusal>;
+
+  /// As `masonry_reinforced_section`, of a wall with what confines it.
+  masonry-confined-section: func() -> result<masonry-reinforced-section-data, refusal>;
+
+  /// Of an existing building of masonry, or of a new one.
+  masonry-curve-rule: func(existing: bool) -> result<masonry-curve-rule-data, refusal>;
+
+  masonry-curve-limit: func(curve: masonry-curve) -> result<masonry-curve-limit-data, refusal>;
+}
+
+/// A code gives no strengthening until it writes it. What is out of its limits is `OutOfRange` or `InvalidDatum`, never `NotCovered`.
+interface composite-rules {
+  use types.{composite-factor-limits as composite-factor-limits-data, composite-kind, composite-truss as composite-truss-data, confined-compression, confined-strength as confined-strength-data, confining-pressure, fibre-exposure, fibre-system, fibre-type, frcm-confinement, frcm-core, frcm-shear-jacket, frcm-system, frcm-vault-rules, frcm-wall-rules, frp-bond, frp-confinement, frp-panel-shear, frp-shear-strips, frp-sheet, frp-support, frp-wall-rules, refusal, strengthened-material, web-wrap};
+
+  /// ηa. A mortar does not look at the fibre.
+  composite-environment-factor: func(kind: composite-kind, fibre: fibre-type, exposure: fibre-exposure) -> result<f64, refusal>;
+
+  composite-factor-limits: func() -> result<composite-factor-limits-data, refusal>;
+
+  /// Of a strength or of a strain of the fibres, from the characteristic one.
+  composite-design-value: func(characteristic: f64, environment-factor: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Least radius of the corners a composite is turned round.
+  composite-corner-radius: func(kind: composite-kind) -> result<f64, refusal>;
+
+  /// Greatest resistance of a strengthened element over the bare one; `None` where the code sets none.
+  composite-resistance-limit: func(kind: composite-kind, material: strengthened-material, seismic: bool) -> result<option<f64>, refusal>;
+
+  /// Whether a composite can carry the seismic action on this material.
+  composite-under-earthquake: func(kind: composite-kind, material: strengthened-material) -> result<bool, refusal>;
+
+  /// Whether the wrap works as one all round, or as a U; `NotAdmitted` where it does not work.
+  composite-web-closed: func(wrap: web-wrap) -> result<bool, refusal>;
+
+  composite-truss: func(kind: composite-kind) -> result<composite-truss-data, refusal>;
+
+  /// Strength of a column under a wrap.
+  confined-strength: func(core: confined-compression) -> result<confined-strength-data, refusal>;
+
+  /// ηl, on the stress in service: under a lasting load, or a cyclic one.
+  polymer-long-term-factor: func(fibre: fibre-type, cyclic: bool) -> result<f64, refusal>;
+
+  /// `load_factor` raises the debonding from a crack.
+  polymer-bond: func(sheet: frp-sheet, support: frp-support, system: fibre-system, load-factor: f64) -> result<frp-bond, refusal>;
+
+  /// Debonding from the end of a sheet anchored over less than the optimal length.
+  polymer-end-stress: func(bond: frp-bond, anchorage: f64) -> result<f64, refusal>;
+
+  /// In bending. `yield_strain` is of the bars and `initial_strain` of the edge when the sheet was glued; zero on masonry.
+  polymer-design-strain: func(sheet: frp-sheet, bond: frp-bond, yield-strain: f64, initial-strain: f64) -> result<f64, refusal>;
+
+  /// ffed of the strips that a crack crosses.
+  polymer-web-stress: func(strips: frp-shear-strips, sheet: frp-sheet, bond: frp-bond) -> result<f64, refusal>;
+
+  /// Strain of a sheet round a circular section in shear.
+  polymer-round-strain: func(sheet: frp-sheet) -> result<f64, refusal>;
+
+  /// The inclinations of the struts of a wrapped section in torsion.
+  polymer-torsion-struts: func() -> result<tuple<f64, f64>, refusal>;
+
+  polymer-panel-shear: func() -> result<frp-panel-shear, refusal>;
+
+  polymer-wall: func() -> result<frp-wall-rules, refusal>;
+
+  /// The spacing of the upright strips of a width on a wall of a thickness, refused beyond the greatest one.
+  /// The sheet and the levelling mortar under it, set together, as one sheet that comes off the masonry.
+  polymer-levelled: func(sheet: frp-sheet, thickness: f64, elastic-modulus: f64) -> result<frp-sheet, refusal>;
+
+  polymer-upright-spacing: func(thickness: f64, width: f64, spacing: f64) -> result<f64, refusal>;
+
+  /// Over an opening the masonry that hangs, `weight` for each square metre of wall, and the design load of the floors above for each metre: the
+  /// moment, and the pull with an inner lever `arm`.
+  polymer-lintel: func(weight: f64, load: f64, span: f64, arm: f64) -> result<tuple<f64, f64>, refusal>;
+
+  /// What the friction angle of the joints leaves of the strips along the shear.
+  polymer-joint-friction: func(angle: f64) -> result<f64, refusal>;
+
+  polymer-confinement: func(wrap: frp-confinement, sheet: frp-sheet, material: strengthened-material) -> result<confining-pressure, refusal>;
+
+  /// Strain of the sheet round a compressed column.
+  polymer-confinement-strain: func(sheet: frp-sheet) -> result<f64, refusal>;
+
+  /// Strain of the sheet that sets the ductility in bending.
+  polymer-ductility-strain: func(sheet: frp-sheet) -> result<f64, refusal>;
+
+  /// Ultimate strain of a concrete confined at `polymer_ductility_strain`.
+  confined-ultimate-strain: func(design-strength: f64, effective-pressure: f64) -> result<f64, refusal>;
+
+  /// εfd for debonding: from the end with an `amplification` of 1, along the member with that of the system.
+  mortar-debonding-strain: func(system: frcm-system, amplification: f64) -> result<f64, refusal>;
+
+  mortar-wall: func() -> result<frcm-wall-rules, refusal>;
+
+  mortar-vault: func() -> result<frcm-vault-rules, refusal>;
+
+  /// The spacing of the strips of mesh along a vault, when it is near enough.
+  mortar-vault-spacing: func(thickness: f64, width: f64, spacing: f64) -> result<f64, refusal>;
+
+  /// Least lap of the mesh at the corners of an edge beam as wide as the wall.
+  mortar-beam-overlap: func(thickness: f64) -> result<f64, refusal>;
+
+  /// Mean strength of the concrete a reinforced mortar can be bonded to.
+  mortar-least-concrete: func() -> result<f64, refusal>;
+
+  /// Share of the design stress that a U of mesh has on the whole web.
+  mortar-web-share: func(jacket: frcm-shear-jacket) -> result<f64, refusal>;
+
+  mortar-confinement: func(jacket: frcm-confinement) -> result<confining-pressure, refusal>;
+
+  /// Strain of the mesh round a compressed column.
+  mortar-confinement-strain: func(jacket: frcm-confinement, system: frcm-system, core: frcm-core) -> result<f64, refusal>;
+}
+
+interface slab-rules {
+  use types.{refusal, slab-moments, slab-plain-section, slab-punched-depth as slab-punched-depth-data, slab-punched-mesh};
+
+  /// The moments that the bars resist, from mx, my and mxy along the mesh, positive when they pull the lower face.
+  slab-design-moments: func(moments: tuple<f64, f64, f64>) -> result<slab-moments, refusal>;
+
+  /// The axial forces along the mesh that stand for nx, ny and nxy, positive in tension.
+  slab-design-membrane: func(forces: tuple<f64, f64, f64>) -> result<tuple<f64, f64>, refusal>;
+
+  /// Resistance to a moment that pulls a face without bars.
+  slab-plain-moment: func(section: slab-plain-section) -> result<f64, refusal>;
+
+  /// The diameter that stands for different bars in the check of cracks, from the sums of their areas and perimeters.
+  slab-equivalent-diameter: func(area: f64, perimeter: f64) -> result<f64, refusal>;
+
+  slab-punched-depth: func(mesh: slab-punched-mesh) -> result<slab-punched-depth-data, refusal>;
+
+  /// The width of slab whose bars count for the punching of a column with a side.
+  slab-punched-width: func(side: f64, effective-depth: f64) -> result<f64, refusal>;
+}
+
+/// Sections and members of reinforced concrete.
+interface concrete-rules {
+  use types.{choice, rc-crack-demand, rc-crack-verdict, rc-crack-width, rc-cracked-tie, rc-cyclic-shear, rc-cyclic-shear-resistance, rc-existing-joint, rc-punching-bars, rc-punching-face-resistance, rc-punching-resistance, rc-punching-section, rc-redistribution-limits, rc-second-order, rc-service-combination, rc-service-stress-limits, rc-shear-without-bars, rc-shear-without-bars-resistance, rc-slender-column, rc-truss, refusal};
+
+  /// Shares of the characteristic strengths.
+  concrete-stress-limits: func(combination: rc-service-combination) -> result<rc-service-stress-limits, refusal>;
+
+  /// Conditions of the environment, by the ids that `concrete_crack_verdict` takes.
+  concrete-environments: func() -> list<choice>;
+
+  /// Of the concrete in tension around the bars of a section in bending.
+  concrete-effective-tension-depth: func(height: f64, effective-depth: f64, neutral-axis: f64) -> result<f64, refusal>;
+
+  concrete-crack-width: func(tie: rc-cracked-tie) -> result<rc-crack-width, refusal>;
+
+  concrete-crack-verdict: func(demand: rc-crack-demand) -> result<rc-crack-verdict, refusal>;
+
+  /// How much of the curvature is that of the cracked section; `coefficient` is that of the duration of the load.
+  concrete-cracked-share: func(coefficient: f64, cracking-moment: f64, moment: f64) -> result<f64, refusal>;
+
+  /// Between the curvatures of the section uncracked and wholly cracked, at the share of the cracked one.
+  concrete-effective-curvature: func(uncracked: f64, cracked: f64, share: f64) -> result<f64, refusal>;
+
+  concrete-deflection-limit: func(span: f64) -> result<f64, refusal>;
+
+  concrete-truss: func() -> result<rc-truss, refusal>;
+
+  /// Of the struts, from the mean compression over the design strength.
+  concrete-strut-factor: func(compression-ratio: f64) -> result<f64, refusal>;
+
+  concrete-shear-without-bars: func(section: rc-shear-without-bars) -> result<rc-shear-without-bars-resistance, refusal>;
+
+  /// Of the tube that carries the torsion of a solid section.
+  concrete-torsion-wall-thickness: func(area: f64, perimeter: f64, cover-to-bar-center: f64) -> result<f64, refusal>;
+
+  /// The struts hold when it is at most 1. Each ratio is demand over the capacity of the struts.
+  concrete-strut-interaction: func(shear: f64, torsion: f64) -> result<f64, refusal>;
+
+  concrete-cyclic-shear: func(member: rc-cyclic-shear) -> result<rc-cyclic-shear-resistance, refusal>;
+
+  /// On the perimeter of the column.
+  concrete-punching-face: func(slab: rc-punching-section) -> result<rc-punching-face-resistance, refusal>;
+
+  /// Of the concrete alone, around an interior column.
+  concrete-punching-interior: func(slab: rc-punching-section) -> result<rc-punching-resistance, refusal>;
+
+  concrete-punching-bars: func(effective-depth: f64, steel-design-strength: f64) -> result<rc-punching-bars, refusal>;
+
+  /// Of the axial force of a compressed column.
+  concrete-least-eccentricity: func(effective-length: f64) -> result<f64, refusal>;
+
+  concrete-second-order: func(column: rc-slender-column) -> result<rc-second-order, refusal>;
+
+  /// Joint shear stresses that crack and that crush the concrete.
+  concrete-existing-joint-strengths: func(joint: rc-existing-joint) -> result<tuple<f64, f64>, refusal>;
+
+  concrete-redistribution-limits: func() -> result<rc-redistribution-limits, refusal>;
+}
+
+interface concrete-member-rules {
+  use types.{chord-rotations as chord-rotations-data, chord-section, refusal, seismic-limit-state, wall-web-rows as wall-web-rows-data};
+
+  /// Modulus of the steel over that of the concrete, for one check of the stresses in service whatever the time.
+  concrete-modular-ratio: func() -> result<f64, refusal>;
+
+  /// The ratio that the width of the cracks takes, from the modulus of the steel and the mean secant one of the concrete.
+  crack-modular-ratio: func(steel-modulus: f64, concrete-modulus: f64) -> result<f64, refusal>;
+
+  /// Ultimate rotation from the curvature of the end section at its greatest strains, `yielding` being the rotation at yield.
+  chord-rotation-by-curvature: func(section: chord-section, yielding: f64, ultimate-curvature: f64) -> result<f64, refusal>;
+
+  chord-rotations: func(section: chord-section) -> result<chord-rotations-data, refusal>;
+
+  /// The greatest rotation at a limit state.
+  chord-rotation-limit: func(rotations: chord-rotations-data, limit-state: seismic-limit-state) -> result<f64, refusal>;
+
+  /// Share of a rectangular core that its stirrups confine; the core is measured between their centrelines and `tied_distances`
+  /// are those between consecutive tied bars, all round.
+  confined-share: func(core: tuple<f64, f64>, tied-distances: list<f64>, spacing: f64) -> result<f64, refusal>;
+
+  /// Of a round core.
+  round-confined-share: func(diameter: f64, spacing: f64, spiral: bool) -> result<f64, refusal>;
+
+  /// Length of the confined edge at each end of a wall.
+  wall-edge-length: func(length: f64, thickness: f64) -> result<f64, refusal>;
+
+  wall-web-rows: func(thickness: f64) -> result<wall-web-rows-data, refusal>;
+
+  /// How far up goes the straight line that covers the bending of the analysis, `None` where the analysis itself is the demand;
+  /// `storeys` is their number and `storey_height` that of the lowest.
+  wall-bending-shift: func(height: f64, length: f64, storeys: u32, storey-height: f64) -> result<option<f64>, refusal>;
+}
+
+/// Bars of concrete members as laid.
+interface detailing-rules {
+  use types.{choice-id, rc-anchorage, rc-anchored-bar, rc-bar-place, rc-beam-detailing-input, rc-column-detailing-input, rc-detail-check, rc-detail-rule, rc-starting-bars, rc-stirrup-layout, rc-wall-detailing-input, refusal, ruled-f64};
+
+  /// The rules that the data of the beam do not allow to check are left out.
+  beam-detailing: func(beam: rc-beam-detailing-input) -> result<list<rc-detail-check>, refusal>;
+
+  /// The rules due for this beam that its data do not allow to check.
+  beam-detailing-missing: func(beam: rc-beam-detailing-input) -> result<list<rc-detail-rule>, refusal>;
+
+  /// The rules that the data of the column do not allow to check are left out.
+  column-detailing: func(column: rc-column-detailing-input) -> result<list<rc-detail-check>, refusal>;
+
+  /// The rules due for this column that its data do not allow to check.
+  column-detailing-missing: func(column: rc-column-detailing-input) -> result<list<rc-detail-rule>, refusal>;
+
+  /// Of a dissipative structure.
+  wall-detailing: func(wall: rc-wall-detailing-input) -> result<list<rc-detail-check>, refusal>;
+
+  /// Area of the bars in tension.
+  least-beam-bars: func(concrete-tensile-strength: f64, steel-yield-strength: f64, tension-width: f64, effective-depth: f64) -> result<f64, refusal>;
+
+  /// Area of all the bars.
+  least-column-bars: func(axial-compression: f64, steel-design-strength: f64, concrete-area: f64) -> result<f64, refusal>;
+
+  /// Greatest spacing of stirrups whose legs have `area` in all.
+  beam-stirrup-spacing: func(width: f64, effective-depth: f64, area: f64) -> result<f64, refusal>;
+
+  column-stirrup-spacing: func(least-bar: f64) -> result<f64, refusal>;
+
+  /// Area by unit of length of one leg of the stirrups that carry both, from what each asks of it alone.
+  shear-torsion-stirrups: func(shear: f64, torsion: f64) -> result<f64, refusal>;
+
+  /// From the face of the joint.
+  dissipative-beam-length: func(height: f64, ductility: choice-id) -> result<f64, refusal>;
+
+  /// At each end.
+  dissipative-column-length: func(depth: f64, clear-height: f64) -> result<f64, refusal>;
+
+  dissipative-beam-stirrup-spacing: func(effective-depth: f64, least-bar: f64, stirrup-diameter: f64, ductility: choice-id) -> result<f64, refusal>;
+
+  dissipative-column-stirrup-spacing: func(least-side: f64, least-bar: f64, ductility: choice-id) -> result<f64, refusal>;
+
+  /// Effective mechanical ratio of the stirrups of a column, or of the edge of a wall, that makes a check of its ductility needless.
+  confinement-requirement: func(wall: bool, curvature-demand: f64, normalized-axial: f64, yield-strain: f64, width-ratio: f64) -> result<ruled-f64, refusal>;
+
+  /// Mechanical ratio of the stirrups at the base of the building.
+  least-confinement-ratio: func(ductility: choice-id) -> result<f64, refusal>;
+
+  /// Whether the concrete around a bar holds it well.
+  bar-well-bonded: func(place: rc-bar-place) -> result<bool, refusal>;
+
+  bar-anchorage: func(bar: rc-anchored-bar) -> result<rc-anchorage, refusal>;
+
+  starting-bars: func() -> result<rc-starting-bars, refusal>;
+
+  stirrup-layout: func() -> result<rc-stirrup-layout, refusal>;
+}
+
+/// Environment and concrete cover.
+interface durability-rules {
+  use types.{choice-id, construction-type, refusal};
+
+  /// The environment, for this code, of an exposure class of EN 206.
+  exposure-environment: func(class: choice-id) -> result<choice-id, refusal>;
+
+  /// Design life in years, for a project that does not give it.
+  nominal-life: func(construction: construction-type) -> result<f64, refusal>;
+
+  /// Of ordinary bars, with the tolerance of their laying; `plate` is a slab or a wall.
+  nominal-cover: func(environment: choice-id, concrete-strength: f64, plate: bool, nominal-life: f64) -> result<f64, refusal>;
+}
+
+interface foundation-rules {
+  use types.{choice, choice-id, foundation-bearing-factors as foundation-bearing-factors-data, foundation-resistance-factors as foundation-resistance-factors-data, geotechnical-factors as geotechnical-factors-data, inclined-footing-load, pile-correlation-factors as pile-correlation-factors-data, pile-pressure, pile-resistance-factors as pile-resistance-factors-data, refusal};
+
+  /// From the angle of friction of the soil.
+  foundation-bearing-factors: func(friction-angle: f64) -> result<foundation-bearing-factors-data, refusal>;
+
+  /// On cohesion, overburden and weight of the soil.
+  foundation-inclination-factors: func(load: inclined-footing-load) -> result<tuple<f64, f64, f64>, refusal>;
+
+  /// Of footings, and of the building against sliding and overturning.
+  foundation-resistance-factors: func() -> result<foundation-resistance-factors-data, refusal>;
+
+  /// Sets M1 and M2 on the soil, R1 to R4 on the resistance of piles.
+  geotechnical-factors: func() -> result<geotechnical-factors-data, refusal>;
+
+  /// Ways of making a pile, by the ids that `pile_resistance_factors` takes.
+  pile-installations: func() -> list<choice>;
+
+  pile-resistance-factors: func(installation: choice-id) -> result<pile-resistance-factors-data, refusal>;
+
+  /// Partial factor on the resistance of a pile to a force across it.
+  pile-lateral-factor: func() -> result<f64, refusal>;
+
+  /// Greatest pressure of the ground on a pile pushed across it; `None` where the code leaves it to the designer.
+  pile-lateral-pressure: func(drained: bool) -> result<option<pile-pressure>, refusal>;
+
+  /// Whether the resistance of piles across their axis is less in a group: how much is of the designer.
+  pile-lateral-group: func() -> result<bool, refusal>;
+
+  pile-correlation-factors: func(investigated-verticals: u32) -> result<pile-correlation-factors-data, refusal>;
+}
+
+/// Sections and members of steel.
+interface steel-rules {
+  use types.{choice, choice-id, joint-exposure, refusal, steel-angle-limits as steel-angle-limits-data, steel-beam-column-interaction, steel-beam-column-ratios, steel-bearing as steel-bearing-data, steel-bearing-resistance, steel-block-tearing as steel-block-tearing-data, steel-block-tearing-resistance, steel-bolt-interaction as steel-bolt-interaction-data, steel-bolt-resistance, steel-bolt-shear as steel-bolt-shear-data, steel-flange-shear as steel-flange-shear-data, steel-hole-distances as steel-hole-distances-data, steel-lateral-buckling, steel-lateral-reduction as steel-lateral-reduction-data, steel-plate, steel-reference as steel-reference-data, steel-shear-section, steel-t-stub as steel-t-stub-data, steel-t-stub-resistance, steel-web-buckling, steel-web-panel, steel-web-reduction as steel-web-reduction-data};
+
+  steel-reference: func() -> result<steel-reference-data, refusal>;
+
+  /// Slenderness over ε, ε² for a round tube, up to which a plate is in classes 1, 2 and 3.
+  steel-plate-limits: func(plate: steel-plate) -> result<tuple<f64, f64, f64>, refusal>;
+
+  /// Beyond them an angle is in class 4.
+  steel-angle-limits: func() -> result<steel-angle-limits-data, refusal>;
+
+  /// kσ.
+  steel-plate-buckling-coefficient: func(plate: steel-plate) -> result<f64, refusal>;
+
+  /// ρ: effective share of a plate in class 4, at its normalised slenderness.
+  steel-plate-reduction: func(plate: steel-plate, slenderness: f64) -> result<f64, refusal>;
+
+  /// Of the effective width of a plate partly in tension, the share at its compressed edge; the rest is at the neutral axis.
+  steel-effective-edge-share: func() -> result<f64, refusal>;
+
+  /// To be compared with the design yield stress.
+  steel-equivalent-stress: func(normal: f64, shear: f64) -> result<f64, refusal>;
+
+  /// Share of the plastic moment left by a shear, over its resistance.
+  steel-moment-left-by-shear: func(shear: f64) -> result<f64, refusal>;
+
+  /// Share of the plastic moment about one axis left by an axial force, over its resistance. `web_share` is what the flanges leave of
+  /// the area of a doubly symmetric I profile in class 1 or 2; none for any other section.
+  steel-moment-left-by-axial: func(axial: f64, weak-axis: bool, web-share: option<f64>) -> result<f64, refusal>;
+
+  /// Of the axial force and of the two moments, each over its plastic resistance: the section holds up to 1.
+  steel-plastic-interaction: func(axial: f64, bending: tuple<f64, f64>) -> result<f64, refusal>;
+
+  /// Curves of buckling, by the ids the rules below take.
+  steel-buckling-curves: func() -> list<choice>;
+
+  /// χ at a normalised slenderness.
+  steel-column-reduction: func(curve: choice-id, slenderness: f64) -> result<f64, refusal>;
+
+  /// False when the member is too stocky, or its force too small a share of the critical one.
+  steel-column-buckling-due: func(slenderness: f64, critical-ratio: f64) -> result<bool, refusal>;
+
+  /// Greatest l0/i of a compressed member.
+  steel-slenderness-limit: func(secondary: bool) -> result<f64, refusal>;
+
+  /// kc of a linear diagram, from the lesser end moment over the greater, with their signs.
+  steel-moment-shape: func(end-ratio: f64) -> result<f64, refusal>;
+
+  /// The curve of lateral buckling when the project gives none.
+  steel-lateral-curve: func(i-or-h-profile: bool, height-over-width: f64) -> result<choice-id, refusal>;
+
+  /// χLT.
+  steel-lateral-reduction: func(curve: choice-id, member: steel-lateral-buckling) -> result<steel-lateral-reduction-data, refusal>;
+
+  /// Uniform moment as heavy as a diagram, from its mean and its greatest.
+  steel-equivalent-moment: func(mean: f64, greatest: f64) -> result<f64, refusal>;
+
+  /// The same for end moments alone, of one sign when the same side is in tension.
+  steel-equivalent-end-moment: func(greater: f64, lesser: f64) -> result<f64, refusal>;
+
+  /// Buckling in compression and bending: the member holds up to 1.
+  steel-beam-column: func(ratios: steel-beam-column-ratios) -> result<steel-beam-column-interaction, refusal>;
+
+  /// hw/(tw·ε) beyond which a web can buckle in shear. `stiffened` is kτ of a web with stiffeners.
+  steel-web-slenderness-limit: func(hardening: f64, stiffened: option<f64>) -> result<f64, refusal>;
+
+  /// χw.
+  steel-web-reduction: func(web: steel-web-buckling) -> result<steel-web-reduction-data, refusal>;
+
+  /// `stiffness` is bf·tf²·fyf/(tw·hw²·fyw), `moment_ratio` the moment over that of the flanges alone.
+  steel-flange-shear: func(stiffness: f64, moment-ratio: f64) -> result<steel-flange-shear-data, refusal>;
+
+  /// Width of flange that works with a web, on each side, over ε·tf.
+  steel-web-flange-outstand: func() -> result<f64, refusal>;
+
+  /// Shear areas along y and z.
+  steel-shear-areas: func(section: steel-shear-section) -> result<tuple<f64, f64>, refusal>;
+
+  /// kτ.
+  steel-web-shear-coefficient: func(panel: steel-web-panel) -> result<f64, refusal>;
+
+  /// What a hole exceeds its bolt by, when the project does not say.
+  steel-hole-clearance: func(diameter: f64) -> result<f64, refusal>;
+
+  steel-hole-distances: func(hole: f64, thickness: f64, exposure: joint-exposure) -> result<steel-hole-distances-data, refusal>;
+
+  /// Classes of bolts, by the ids the rules below take.
+  steel-bolt-classes: func() -> list<choice>;
+
+  /// The class is one of `steel_bolt_classes`.
+  steel-bolt-shear: func(class: choice-id, bolt: steel-bolt-shear-data) -> result<steel-bolt-resistance, refusal>;
+
+  steel-bolt-tension: func(class: choice-id, ultimate-strength: f64, stressed-area: f64, partial-factor: f64) -> result<steel-bolt-resistance, refusal>;
+
+  /// Of the shear and of the tension, each over its resistance.
+  steel-bolt-interaction: func(shear: f64, tension: f64) -> result<steel-bolt-interaction-data, refusal>;
+
+  steel-bearing: func(plate: steel-bearing-data) -> result<steel-bearing-resistance, refusal>;
+
+  /// Diameter a bolt is pulled through a plate on, from the width across the flats of its nut.
+  steel-punching-diameter: func(across-flats: f64) -> result<f64, refusal>;
+
+  /// Resistance of a plate to a bolt pulled through it, on `steel_punching_diameter`.
+  steel-plate-punching: func(diameter: f64, thickness: f64, ultimate-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Resistance in tension of a section short of its holes.
+  steel-net-tension: func(net-area: f64, ultimate-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Resistance in shear of a section short of its holes.
+  steel-net-shear: func(net-area: f64, ultimate-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Resistance in tension of a whole plate.
+  steel-plate-tension: func(area: f64, yield-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Resistance in shear at yield: of a plate, of the stiffeners of a joint together, of a web that does not buckle, of a
+  /// section over its shear area.
+  steel-plate-shear: func(area: f64, yield-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  /// Thickness a base plate needs to stand out by `cantilever` over a contact pressure.
+  steel-base-plate-thickness: func(cantilever: f64, pressure: f64, yield-strength: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  steel-block-tearing: func(block: steel-block-tearing-data) -> result<steel-block-tearing-resistance, refusal>;
+
+  /// βw, from the yield strength of the grade.
+  steel-weld-factor: func(yield-strength: f64) -> result<f64, refusal>;
+
+  /// Resistance of a full-penetration weld over that of the weaker part it joins.
+  steel-full-penetration-factor: func() -> result<f64, refusal>;
+
+  /// Resistance of the throat of fillet welds in any direction.
+  steel-fillet-weld: func(throat-area: f64, ultimate-strength: f64, weld-factor: f64, partial-factor: f64) -> result<f64, refusal>;
+
+  steel-t-stub: func(stub: steel-t-stub-data) -> result<steel-t-stub-resistance, refusal>;
+}
+
+interface steel-design-rules {
+  use types.{refusal, steel-constants as steel-constants-data, steel-flat-stiffeners};
+
+  /// Isl, the second moment of area that the shear coefficient of a stiffened web takes.
+  steel-stiffeners-inertia: func(stiffeners: steel-flat-stiffeners) -> result<f64, refusal>;
+
+  steel-constants: func() -> result<steel-constants-data, refusal>;
+
+  /// Short name of the text that the checks of the joints follow, for the title of their report.
+  steel-joint-text: func() -> result<string, refusal>;
+
+  /// What multiplies the elastic critical moment of a beam under uniform moment.
+  steel-critical-moment-factor: func() -> result<f64, refusal>;
+}
+
+interface deformation-rules {
+  use types.{refusal};
+
+  /// The span to which the limits of a deflection refer, for a cantilever of this length.
+  cantilever-deflection-span: func(length: f64) -> result<f64, refusal>;
+
+  /// What the settlement of the layers has grown in these years, as a share of it.
+  foundation-settlement-growth: func(years: f64) -> result<f64, refusal>;
+}
+
+interface material-rules {
+  use types.{concrete-design as concrete-design-data, concrete-factors as concrete-factors-data, material-class as material-class-data, rebar-steel as rebar-steel-data, refusal, steel-factors as steel-factors-data, timber-product};
+
+  /// The class that a word names, `None` when it is not one of the code.
+  material-class: func(word: string) -> result<option<material-class-data>, refusal>;
+
+  /// The steel of the bars that goes with the classes of concrete.
+  rebar-steel: func() -> result<rebar-steel-data, refusal>;
+
+  steel-factors: func() -> result<steel-factors-data, refusal>;
+
+  concrete-factors: func() -> result<concrete-factors-data, refusal>;
+
+  /// `strength` is the characteristic one on cylinder.
+  concrete-design: func(strength: f64) -> result<concrete-design-data, refusal>;
+
+  /// Mean tensile strength of the concrete of a characteristic `strength` on cylinder, for a project that does not give it.
+  concrete-tensile-strength: func(strength: f64) -> result<f64, refusal>;
+
+  timber-factor: func(product: timber-product) -> result<f64, refusal>;
+}
+
+/// A code of practice. A module can leave a subject out: the host refuses it as not covered.
+world norm {
+  import math;
+
+  export code;
+  export action-rules;
+  export combination-rules;
+  export existing-building-rules;
+  export seismic-rules;
+  export capacity-design-rules;
+  export lateral-force-rules;
+  export nonlinear-rules;
+  export wind-roof-rules;
+  export timber-rules;
+  export masonry-rules;
+  export composite-rules;
+  export slab-rules;
+  export concrete-rules;
+  export concrete-member-rules;
+  export detailing-rules;
+  export durability-rules;
+  export foundation-rules;
+  export steel-rules;
+  export steel-design-rules;
+  export deformation-rules;
+  export material-rules;
+}

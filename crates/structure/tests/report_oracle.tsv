@@ -1,0 +1,450 @@
+concrete as drawn	all	9362	81d24c86831df310
+concrete as drawn	Durability	208	db198cebe738860b
+concrete as drawn	FoundationBearing	28	f9bdc103d30933fb
+concrete as drawn	FoundationEffective	37	659c4d0962165065
+concrete as drawn	FoundationOverturning	37	1cfe9e4734b01c94
+concrete as drawn	FoundationPressure	48	042bacd6a63584bb
+concrete as drawn	RcDetailing	3696	b0948e3dcc695bfd
+concrete as drawn	RcFlexure	2768	14514e32ab776b10
+concrete as drawn	RcSeismicAxial	132	4d2b2a864a2b7294
+concrete as drawn	RcShear	2288	4f873e9f95ca797f
+concrete as drawn	not verified	120	6b13c48bb0233869
+concrete minimum	all	26	aa749a1c843cde30
+concrete minimum	reinforcement	26	aa749a1c843cde30
+concrete static	all	9362	81d24c86831df310
+concrete static	Durability	208	db198cebe738860b
+concrete static	FoundationBearing	28	f9bdc103d30933fb
+concrete static	FoundationEffective	37	659c4d0962165065
+concrete static	FoundationOverturning	37	1cfe9e4734b01c94
+concrete static	FoundationPressure	48	042bacd6a63584bb
+concrete static	RcDetailing	3696	b0948e3dcc695bfd
+concrete static	RcFlexure	2768	14514e32ab776b10
+concrete static	RcSeismicAxial	132	4d2b2a864a2b7294
+concrete static	RcShear	2288	4f873e9f95ca797f
+concrete static	not verified	120	6b13c48bb0233869
+concrete Spectrum	all	1268	c033774bfafa7910
+concrete Spectrum	Durability	26	607446d00c30ed44
+concrete Spectrum	FoundationBearing	6	a1f72c6b526a77e0
+concrete Spectrum	FoundationEffective	6	e1bf5532b04b1aaa
+concrete Spectrum	FoundationOverturning	6	6b88e79cee4abab7
+concrete Spectrum	FoundationPressure	6	430ccbcfd4f66a85
+concrete Spectrum	GlobalDrift	2	3d0a343ecda4f3c9
+concrete Spectrum	RcDetailing	462	16e1844351ee880c
+concrete Spectrum	RcFlexure	318	0c5b45596045dc57
+concrete Spectrum	RcSeismicAxial	132	39fa7e2bbd2878e4
+concrete Spectrum	RcShear	286	9a54d9d6ddf6388d
+concrete Spectrum	not verified	18	6314d88c9aeb390b
+concrete Spectrum beams	all	1	d39a164e96a130f6
+concrete Spectrum beams	design	1	d39a164e96a130f6
+concrete Spectrum beams set	all	26	a1c2a39d6458c9c8
+concrete Spectrum beams set	reinforcement	26	a1c2a39d6458c9c8
+concrete LateralForces	all	1	215b31771edb6342
+concrete LateralForces	refused	1	215b31771edb6342
+concrete envelope	all	1	9097ee290028dbe7
+concrete envelope	design	1	9097ee290028dbe7
+concrete envelope set	all	26	a1c2a39d6458c9c8
+concrete envelope set	reinforcement	26	a1c2a39d6458c9c8
+concrete redesign	all	1	5b288beffd276a27
+concrete redesign	design	1	5b288beffd276a27
+concrete redesign set	all	26	aa749a1c843cde30
+concrete redesign set	reinforcement	26	aa749a1c843cde30
+concrete bars	all	1	067da6b271a35612
+concrete bars	detail	1	067da6b271a35612
+shed as drawn	all	2893	863c97be46969782
+shed as drawn	FoundationBearing	23	db2d3bc77074022f
+shed as drawn	FoundationEffective	23	b2eb3f133cec18aa
+shed as drawn	FoundationOverturning	23	dc449fa51d73ea9d
+shed as drawn	FoundationPressure	42	d6b4c5461fad76a3
+shed as drawn	SteelBeamColumn	25	bb8a45042a3ea1fc
+shed as drawn	SteelLateralTorsional	440	34caaa6009accc59
+shed as drawn	SteelPlastic	1540	0650756814388f9e
+shed as drawn	SteelSlenderness	25	55f214c29ee34845
+shed as drawn	SteelStability	462	81f7ee16057cec36
+shed as drawn	not verified	290	bd7eeecb68508076
+shed minimum	all	0	cbf29ce484222325
+shed static	all	2893	863c97be46969782
+shed static	FoundationBearing	23	db2d3bc77074022f
+shed static	FoundationEffective	23	b2eb3f133cec18aa
+shed static	FoundationOverturning	23	dc449fa51d73ea9d
+shed static	FoundationPressure	42	d6b4c5461fad76a3
+shed static	SteelBeamColumn	25	bb8a45042a3ea1fc
+shed static	SteelLateralTorsional	440	34caaa6009accc59
+shed static	SteelPlastic	1540	0650756814388f9e
+shed static	SteelSlenderness	25	55f214c29ee34845
+shed static	SteelStability	462	81f7ee16057cec36
+shed static	not verified	290	bd7eeecb68508076
+shed Spectrum	all	520	aa6aa7c83b3ab4b2
+shed Spectrum	FoundationBearing	6	b1928188f90e8f6f
+shed Spectrum	FoundationEffective	6	7b5a52c9f989b157
+shed Spectrum	FoundationOverturning	6	b19ca688d29676e3
+shed Spectrum	FoundationPressure	6	e96545c655c17dad
+shed Spectrum	GlobalDrift	2	8864c4fc0f02e46b
+shed Spectrum	SteelBeamColumn	6	6185b46e26874af1
+shed Spectrum	SteelFrameBeam	6	cdc03410246a0fb6
+shed Spectrum	SteelFrameColumn	28	0ca1857f3b2551dc
+shed Spectrum	SteelLateralTorsional	66	dfe8ca3693f03f3e
+shed Spectrum	SteelNodePanel	6	fbe100e874ad07dc
+shed Spectrum	SteelPlastic	220	8014e4d746f71884
+shed Spectrum	SteelSlenderness	6	f3f8c9f069f48d64
+shed Spectrum	SteelStability	66	b7249d290a15e514
+shed Spectrum	not verified	90	16b7cd8a7f3736e5
+shed Spectrum beams	all	1	f2bcc18e3722950a
+shed Spectrum beams	design	1	f2bcc18e3722950a
+shed Spectrum beams set	all	0	cbf29ce484222325
+shed LateralForces	all	506	d90b5b0606000ca5
+shed LateralForces	FoundationBearing	6	0283e43d484174ee
+shed LateralForces	FoundationEffective	6	7b5a52c9f989b157
+shed LateralForces	FoundationOverturning	6	b19ca688d29676e3
+shed LateralForces	FoundationPressure	6	d80277f86f531788
+shed LateralForces	GlobalDrift	2	0bae544f4440a1a5
+shed LateralForces	SteelBeamColumn	6	785cf04b92ad5f25
+shed LateralForces	SteelFrameBeam	6	3d7eb6da62b3bac9
+shed LateralForces	SteelFrameColumn	22	2cd000a9d6bb5b79
+shed LateralForces	SteelLateralTorsional	66	031c83f633f0f215
+shed LateralForces	SteelNodePanel	6	fbe100e874ad07dc
+shed LateralForces	SteelPlastic	220	a8b675317c0f470c
+shed LateralForces	SteelSlenderness	6	f3f8c9f069f48d64
+shed LateralForces	SteelStability	66	b7249d290a15e514
+shed LateralForces	not verified	82	d29bf6244cf2d5eb
+shed LateralForces beams	all	1	f2bcc18e3722950a
+shed LateralForces beams	design	1	f2bcc18e3722950a
+shed LateralForces beams set	all	0	cbf29ce484222325
+shed envelope	all	1	f2bcc18e3722950a
+shed envelope	design	1	f2bcc18e3722950a
+shed envelope set	all	0	cbf29ce484222325
+shed redesign	all	1	a4ca0e3ae610e324
+shed redesign	design	1	a4ca0e3ae610e324
+shed redesign set	all	0	cbf29ce484222325
+shed bars	all	1	2b87a767dbf894c0
+shed bars	detail	1	2b87a767dbf894c0
+house as drawn	all	4358	b27fb0ac801ea314
+house as drawn	Durability	40	f84cadb3b5735ca9
+house as drawn	MasonryFlexural	418	efed14488f988eed
+house as drawn	MasonryInPlane	440	624bb128639f9a94
+house as drawn	MasonryResistance	440	9c35c18b6b41a606
+house as drawn	RcDetailing	440	d6197212a6420a27
+house as drawn	RcFlexure	440	e5bba1712b8e11ae
+house as drawn	RcShear	440	d3f951c540e09741
+house as drawn	TimberCombined	770	aea539d9e98fff6a
+house as drawn	TimberShearTorsion	770	e84645b5f42f4356
+house as drawn	not verified	160	0e30e64109aa6f65
+house minimum	all	8	99b38f37c4e54b97
+house minimum	reinforcement	8	99b38f37c4e54b97
+house static	all	4358	b27fb0ac801ea314
+house static	Durability	40	f84cadb3b5735ca9
+house static	MasonryFlexural	418	efed14488f988eed
+house static	MasonryInPlane	440	624bb128639f9a94
+house static	MasonryResistance	440	9c35c18b6b41a606
+house static	RcDetailing	440	d6197212a6420a27
+house static	RcFlexure	440	e5bba1712b8e11ae
+house static	RcShear	440	d3f951c540e09741
+house static	TimberCombined	770	aea539d9e98fff6a
+house static	TimberShearTorsion	770	e84645b5f42f4356
+house static	not verified	160	0e30e64109aa6f65
+house Spectrum	all	899	4f40a24864288418
+house Spectrum	Durability	8	c112f6dd158a1501
+house Spectrum	GlobalDrift	2	8125e433d33bfec1
+house Spectrum	MasonryFlexural	88	7a1aafd0ecaf0fb1
+house Spectrum	MasonryInPlane	88	70c6be569e38e2fb
+house Spectrum	MasonryResistance	88	6959fd8534338a1b
+house Spectrum	RcDetailing	88	600186217986287b
+house Spectrum	RcFlexure	88	dfd0b07bbc17bd27
+house Spectrum	RcShear	88	20c664f70e35d98d
+house Spectrum	TimberCombined	154	af3915367f4ae7e1
+house Spectrum	TimberShearTorsion	154	272e2168d7e6a3d3
+house Spectrum	not verified	53	d4d222bf032ee6e4
+house Spectrum beams	all	1	7d2ff21d4b1033ca
+house Spectrum beams	design	1	7d2ff21d4b1033ca
+house Spectrum beams set	all	8	ae502135704cf645
+house Spectrum beams set	reinforcement	8	ae502135704cf645
+house LateralForces	all	897	53a79370d6a7afd4
+house LateralForces	Durability	8	c112f6dd158a1501
+house LateralForces	GlobalDrift	2	6d4bcb048475dd99
+house LateralForces	MasonryFlexural	88	d860341366e7d4fb
+house LateralForces	MasonryInPlane	88	3235447fc34b200a
+house LateralForces	MasonryResistance	88	3eda211d53addbb2
+house LateralForces	RcDetailing	88	600186217986287b
+house LateralForces	RcFlexure	88	6cf662bab2325fe8
+house LateralForces	RcShear	88	f78be6d754932d7c
+house LateralForces	TimberCombined	154	90f5534cf237766c
+house LateralForces	TimberShearTorsion	154	dbfbf5d5f47ded75
+house LateralForces	not verified	51	fa0027689a2c27c3
+house LateralForces beams	all	1	7d2ff21d4b1033ca
+house LateralForces beams	design	1	7d2ff21d4b1033ca
+house LateralForces beams set	all	8	ae502135704cf645
+house LateralForces beams set	reinforcement	8	ae502135704cf645
+house envelope	all	1	7d2ff21d4b1033ca
+house envelope	design	1	7d2ff21d4b1033ca
+house envelope set	all	8	ae502135704cf645
+house envelope set	reinforcement	8	ae502135704cf645
+house redesign	all	1	275460312027347c
+house redesign	design	1	275460312027347c
+house redesign set	all	8	99b38f37c4e54b97
+house redesign set	reinforcement	8	99b38f37c4e54b97
+house bars	all	1	e35903c3ab7c7e5c
+house bars	detail	1	e35903c3ab7c7e5c
+steel frame as drawn	all	1356	7d8b2028f8e6d835
+steel frame as drawn	SteelBeamColumn	28	0646f2e2164e44c8
+steel frame as drawn	SteelHierarchy	32	286acc5205568325
+steel frame as drawn	SteelLateralTorsional	176	0e117574f46fe93b
+steel frame as drawn	SteelPlastic	704	fb5e7ef59643c1f8
+steel frame as drawn	SteelSlenderness	28	bbe349ffe993012d
+steel frame as drawn	SteelStability	352	bac09d3085b2a085
+steel frame as drawn	not verified	36	a9abf8307fc10b53
+steel frame minimum	all	0	cbf29ce484222325
+steel frame static	all	1356	7d8b2028f8e6d835
+steel frame static	SteelBeamColumn	28	0646f2e2164e44c8
+steel frame static	SteelHierarchy	32	286acc5205568325
+steel frame static	SteelLateralTorsional	176	0e117574f46fe93b
+steel frame static	SteelPlastic	704	fb5e7ef59643c1f8
+steel frame static	SteelSlenderness	28	bbe349ffe993012d
+steel frame static	SteelStability	352	bac09d3085b2a085
+steel frame static	not verified	36	a9abf8307fc10b53
+steel frame Spectrum	all	471	f2488fb5f889f0d7
+steel frame Spectrum	GlobalDrift	2	96a7a9fe63b000a9
+steel frame Spectrum	SteelBeamColumn	8	10ce2875da8b937c
+steel frame Spectrum	SteelFrameBeam	16	1fb098b2384f1eb1
+steel frame Spectrum	SteelFrameColumn	28	26a14412b1ea291d
+steel frame Spectrum	SteelHierarchy	8	edbf58b5f5d5e6fd
+steel frame Spectrum	SteelLateralTorsional	88	2e6b7278e6e51d88
+steel frame Spectrum	SteelPlastic	176	8e23c7ffb33fcd89
+steel frame Spectrum	SteelSlenderness	8	475e86aca67cdddd
+steel frame Spectrum	SteelStability	88	09ee203784c877cd
+steel frame Spectrum	not verified	49	2b73974f3ecbd173
+steel frame Spectrum beams	all	1	f2bcc18e3722950a
+steel frame Spectrum beams	design	1	f2bcc18e3722950a
+steel frame Spectrum beams set	all	0	cbf29ce484222325
+steel frame LateralForces	all	466	00efaea147c3cade
+steel frame LateralForces	GlobalDrift	2	c412a6f3e88d5544
+steel frame LateralForces	SteelBeamColumn	8	9717174c568853bf
+steel frame LateralForces	SteelFrameBeam	16	90d6d99b64c3746b
+steel frame LateralForces	SteelFrameColumn	24	22e923ff0dc498f8
+steel frame LateralForces	SteelHierarchy	8	07013b7b64296d05
+steel frame LateralForces	SteelLateralTorsional	88	00f05d50e2fbbf1c
+steel frame LateralForces	SteelPlastic	176	23ab6c0d228ebd5b
+steel frame LateralForces	SteelSlenderness	8	475e86aca67cdddd
+steel frame LateralForces	SteelStability	88	09ee203784c877cd
+steel frame LateralForces	not verified	48	bef15d4495a7e76b
+steel frame LateralForces beams	all	1	f2bcc18e3722950a
+steel frame LateralForces beams	design	1	f2bcc18e3722950a
+steel frame LateralForces beams set	all	0	cbf29ce484222325
+steel frame envelope	all	1	f2bcc18e3722950a
+steel frame envelope	design	1	f2bcc18e3722950a
+steel frame envelope set	all	0	cbf29ce484222325
+steel frame redesign	all	1	a4ca0e3ae610e324
+steel frame redesign	design	1	a4ca0e3ae610e324
+steel frame redesign set	all	0	cbf29ce484222325
+steel frame bars	all	1	f6284100fc62b1fc
+steel frame bars	detail	1	f6284100fc62b1fc
+concrete frame as drawn	all	2852	1c01160f09752f63
+concrete frame as drawn	Durability	64	5c67347bf5f453e1
+concrete frame as drawn	RcDetailing	1152	1e26323edfd2a0a5
+concrete frame as drawn	RcFlexure	796	4a16e9c033d1bce8
+concrete frame as drawn	RcHierarchy	32	220bf81c1a04130b
+concrete frame as drawn	RcSeismicAxial	88	e1d5ecadfc52be22
+concrete frame as drawn	RcShear	704	8f2a2de77399ff6f
+concrete frame as drawn	not verified	16	576600424c17e96d
+concrete frame minimum	all	16	58bb595a8d3e4615
+concrete frame minimum	reinforcement	16	58bb595a8d3e4615
+concrete frame static	all	2852	1c01160f09752f63
+concrete frame static	Durability	64	5c67347bf5f453e1
+concrete frame static	RcDetailing	1152	1e26323edfd2a0a5
+concrete frame static	RcFlexure	796	4a16e9c033d1bce8
+concrete frame static	RcHierarchy	32	220bf81c1a04130b
+concrete frame static	RcSeismicAxial	88	e1d5ecadfc52be22
+concrete frame static	RcShear	704	8f2a2de77399ff6f
+concrete frame static	not verified	16	576600424c17e96d
+concrete frame Spectrum	all	782	4f1bbb9b4c3099cf
+concrete frame Spectrum	Durability	16	781b354f2f55afd9
+concrete frame Spectrum	GlobalDrift	2	ff3455d405e608b3
+concrete frame Spectrum	RcDetailing	288	5f4284b0aa2bf393
+concrete frame Spectrum	RcFlexure	200	ca50fa873690e2f6
+concrete frame Spectrum	RcHierarchy	8	1db2aafe098854a9
+concrete frame Spectrum	RcSeismicAxial	88	d9500f9ef035d84f
+concrete frame Spectrum	RcShear	176	ef71be7b61913212
+concrete frame Spectrum	not verified	4	6b9fbaaa37f6f9e9
+concrete frame Spectrum beams	all	1	8687239390c14a2a
+concrete frame Spectrum beams	design	1	8687239390c14a2a
+concrete frame Spectrum beams set	all	16	e67f08940ba1d7c1
+concrete frame Spectrum beams set	reinforcement	16	e67f08940ba1d7c1
+concrete frame LateralForces	all	794	bf0a77f1f8ca14f1
+concrete frame LateralForces	Durability	16	781b354f2f55afd9
+concrete frame LateralForces	GlobalDrift	2	59815991892d979a
+concrete frame LateralForces	RcDetailing	288	3ba7bf4b8dea1163
+concrete frame LateralForces	RcFlexure	212	211422b1735ae048
+concrete frame LateralForces	RcHierarchy	8	b7534188a1b2cfbd
+concrete frame LateralForces	RcSeismicAxial	88	1470ead426a9c803
+concrete frame LateralForces	RcShear	176	fe39178dfe909de9
+concrete frame LateralForces	not verified	4	6b9fbaaa37f6f9e9
+concrete frame LateralForces beams	all	1	a19a79c2e7944eb5
+concrete frame LateralForces beams	design	1	a19a79c2e7944eb5
+concrete frame LateralForces beams set	all	16	e67f08940ba1d7c1
+concrete frame LateralForces beams set	reinforcement	16	e67f08940ba1d7c1
+concrete frame envelope	all	1	92c8ce273be15a56
+concrete frame envelope	design	1	92c8ce273be15a56
+concrete frame envelope set	all	16	e67f08940ba1d7c1
+concrete frame envelope set	reinforcement	16	e67f08940ba1d7c1
+concrete frame redesign	all	1	a70e73916507697c
+concrete frame redesign	design	1	a70e73916507697c
+concrete frame redesign set	all	16	58bb595a8d3e4615
+concrete frame redesign set	reinforcement	16	58bb595a8d3e4615
+concrete frame bars	all	1	879d6ca3faf0fef2
+concrete frame bars	detail	1	879d6ca3faf0fef2
+wind	all	3332	ebefc623c4af7d81
+wind	normal	3280	7b055ab55274bc01
+wind	states	12	c15531ca04accaa9
+wind	tangential	40	4702fe09c9495525
+bolts	all	144	d9c3445c157678b4
+bolts	Exposed	48	f25f196658892aa9
+bolts	NotExposed	48	a8f941ae87529d65
+bolts	WeatheringSteel	48	d3336e32eac4fb58
+X frame static	all	529	44c45f7a04ac8c1b
+X frame static	SteelBeamColumn	14	6dfdf29d58be829c
+X frame static	SteelBraceHomogeneity	2	7054ba0fc0bae364
+X frame static	SteelBracedFrame	2	3a13832902be7cb5
+X frame static	SteelDuctility	55	413d1391c81d4cfb
+X frame static	SteelPlastic	220	c15e4667d40fa8e4
+X frame static	SteelSlenderness	14	d0b8436e8aa21fd3
+X frame static	SteelStability	220	85a1c17aaf55aa73
+X frame static	not verified	2	70060ceb130d1008
+X frame Spectrum	all	115	7a70ed441de41302
+X frame Spectrum	SteelBeamColumn	4	d096c3e460fc7702
+X frame Spectrum	SteelBraceHomogeneity	1	6ac7d91ce81ca8ba
+X frame Spectrum	SteelBracedFrame	3	9b2ceef45bdb1d24
+X frame Spectrum	SteelDuctility	11	83b0f95d3fdcb68c
+X frame Spectrum	SteelPlastic	44	821d34a1a4310cae
+X frame Spectrum	SteelSlenderness	4	0b56621ff417e56a
+X frame Spectrum	SteelStability	44	aaa8ebb1dbb262df
+X frame Spectrum	not verified	4	3c700c9e00391836
+X frame LateralForces	all	113	2adfbdb05ffbae3f
+X frame LateralForces	SteelBeamColumn	4	4aa8b56927afef8d
+X frame LateralForces	SteelBraceHomogeneity	1	482a66e900677962
+X frame LateralForces	SteelBracedFrame	2	1d8d9a964a152115
+X frame LateralForces	SteelDuctility	11	b1a49f8e407eb3a0
+X frame LateralForces	SteelPlastic	44	2ab93d5f3700613e
+X frame LateralForces	SteelSlenderness	4	feda9ed1e6119981
+X frame LateralForces	SteelStability	44	f0f2e90631c7df6f
+X frame LateralForces	not verified	3	8c1578949c6677b8
+X frame both static	all	707	ce447a391e8c40e0
+X frame both static	SteelBeamColumn	18	2c719c856e9ba186
+X frame both static	SteelBraceHomogeneity	2	00329dec77f2774a
+X frame both static	SteelBracedFrame	3	16a85cf6cf0e08e9
+X frame both static	SteelDuctility	110	e12567bae3408e14
+X frame both static	SteelPlastic	275	44f7e171bb9b394c
+X frame both static	SteelSlenderness	18	079593e56a8c7e2b
+X frame both static	SteelStability	275	4693009b65f95a99
+X frame both static	not verified	6	c828aafcaffae0f2
+X frame both Spectrum	all	149	3a03c353a74040a1
+X frame both Spectrum	SteelBeamColumn	4	a54081a43c0aa9a9
+X frame both Spectrum	SteelBraceHomogeneity	1	bca1ffdc02789c23
+X frame both Spectrum	SteelBracedFrame	2	9eae2812eede1932
+X frame both Spectrum	SteelDuctility	22	37fc80f5466dfa21
+X frame both Spectrum	SteelPlastic	55	92f578a66ba552f1
+X frame both Spectrum	SteelSlenderness	4	8c7a1e65d0d30d4b
+X frame both Spectrum	SteelStability	55	436a66a2170d27a9
+X frame both Spectrum	not verified	6	a909141a99ca24b4
+X frame both LateralForces	all	148	325acc5b3b4bf2cf
+X frame both LateralForces	SteelBeamColumn	4	80b296010529611b
+X frame both LateralForces	SteelBraceHomogeneity	1	f8db6e10e5d538a5
+X frame both LateralForces	SteelBracedFrame	2	2e9483c0fef7b717
+X frame both LateralForces	SteelDuctility	22	2e75a6098c87416d
+X frame both LateralForces	SteelPlastic	55	40ea5d5246632f08
+X frame both LateralForces	SteelSlenderness	4	ae9bc32b847bf566
+X frame both LateralForces	SteelStability	55	e82e800f7fb25f24
+X frame both LateralForces	not verified	5	503bf842fbf61d1e
+V frame static	all	821	1148213e951ad123
+V frame static	SteelBeamColumn	17	cdba53d0f9878afb
+V frame static	SteelBraceHomogeneity	2	06b61050b21ed754
+V frame static	SteelBracedFrame	1	cf399b37f4d1b970
+V frame static	SteelChevronBeam	10	179c9276b97aa424
+V frame static	SteelDuctility	110	8ddf18775e16ceb2
+V frame static	SteelElastic	12	b3095332c805aaca
+V frame static	SteelPlastic	318	29fcf52c5e13d15a
+V frame static	SteelSlenderness	17	317fb81d868a802c
+V frame static	SteelStability	330	a952175583867b08
+V frame static	not verified	4	4baf4dd20ef90bd9
+V frame Spectrum	all	179	745a4c5b06028dec
+V frame Spectrum	SteelBeamColumn	6	3a1a008f61f7851c
+V frame Spectrum	SteelBraceHomogeneity	1	8c230a6cddcff3fd
+V frame Spectrum	SteelBracedFrame	2	2a832e4fd5361329
+V frame Spectrum	SteelChevronBeam	2	43f9e306327732b3
+V frame Spectrum	SteelDuctility	22	1f282b20d0e270be
+V frame Spectrum	SteelElastic	2	8da11681c5f44e67
+V frame Spectrum	SteelPlastic	66	804b12226172730f
+V frame Spectrum	SteelSlenderness	6	ffb77a40a5b1c144
+V frame Spectrum	SteelStability	66	494dbe8eab017bf6
+V frame Spectrum	not verified	6	9a53d7bef06e9564
+V frame LateralForces	all	177	95fadaa1b368dca2
+V frame LateralForces	SteelBeamColumn	6	86ec3c3ffe52346e
+V frame LateralForces	SteelBraceHomogeneity	1	1e0eb88ffe3f0d10
+V frame LateralForces	SteelBracedFrame	2	3c8c3e168d063b85
+V frame LateralForces	SteelChevronBeam	2	c1540c835d7e51d3
+V frame LateralForces	SteelDuctility	22	da2cfc8a49c29886
+V frame LateralForces	SteelElastic	2	37308dd70844116d
+V frame LateralForces	SteelPlastic	66	c2b72001d412bee6
+V frame LateralForces	SteelSlenderness	6	12a83c312ce41765
+V frame LateralForces	SteelStability	66	f4622ea1a5e8eae9
+V frame LateralForces	not verified	4	358e31a6443ea1cc
+portal static	all	385	21813cc2e7b72c9e
+portal static	SteelBeamColumn	13	1bd3f088c663c0a2
+portal static	SteelFrameBeam	5	3fa2ef874694a9f3
+portal static	SteelFrameColumn	12	295a40b23e776d13
+portal static	SteelNodePanel	4	093942843fbf09db
+portal static	SteelPlastic	165	084f11b425414585
+portal static	SteelSlenderness	13	fe0e8522953de28c
+portal static	SteelStability	165	952a5087159ca4fc
+portal static	not verified	8	3735ad9b3f9ebb9d
+portal Spectrum	all	90	341cb5584c253f11
+portal Spectrum	SteelBeamColumn	3	dbd3476cdb9c45fa
+portal Spectrum	SteelFrameBeam	3	fca2805eccd752bf
+portal Spectrum	SteelFrameColumn	6	af4a866ab33e81e8
+portal Spectrum	SteelNodePanel	2	322a7f5a2ab2810a
+portal Spectrum	SteelPlastic	33	96dc4fe9c8682389
+portal Spectrum	SteelSlenderness	3	2f76ef8e1a9d0e67
+portal Spectrum	SteelStability	33	6975672b8ffd23e7
+portal Spectrum	not verified	7	9a44524bb885d0ee
+portal LateralForces	all	89	4f36684e26cf65c3
+portal LateralForces	SteelBeamColumn	3	c0baa43d622d4424
+portal LateralForces	SteelFrameBeam	3	9c7a1bcec85c9975
+portal LateralForces	SteelFrameColumn	6	6432dbe83ae762bf
+portal LateralForces	SteelNodePanel	2	322a7f5a2ab2810a
+portal LateralForces	SteelPlastic	33	cd490a05eb98c090
+portal LateralForces	SteelSlenderness	3	2f76ef8e1a9d0e67
+portal LateralForces	SteelStability	33	6975672b8ffd23e7
+portal LateralForces	not verified	6	b439b1f6987baed0
+eccentric frame static	all	849	03b51851486e14c8
+eccentric frame static	SteelBeamColumn	25	8be12648f583521d
+eccentric frame static	SteelElastic	3	d7b348f4bfbcc94e
+eccentric frame static	SteelLinkBuckling	2	a17103be8ace816a
+eccentric frame static	SteelLinkFrame	12	8503ce02276d9f02
+eccentric frame static	SteelLinkHomogeneity	2	0d38e9b633f678f4
+eccentric frame static	SteelLinkResistance	4	4123f9c7ce341c89
+eccentric frame static	SteelLinkRotation	3	24287ff73549acaa
+eccentric frame static	SteelPlastic	382	0f01e960cc393194
+eccentric frame static	SteelSlenderness	25	b5cc67b395596e57
+eccentric frame static	SteelStability	385	5b0680e5a83b18af
+eccentric frame static	not verified	6	ae9b20123a657fd6
+eccentric frame Spectrum	all	190	de6ef3ecc8d747dd
+eccentric frame Spectrum	SteelBeamColumn	7	e6f0694aa06b09d3
+eccentric frame Spectrum	SteelElastic	2	1f962b06d0cd7077
+eccentric frame Spectrum	SteelLinkBuckling	1	94f901b5d60d65bd
+eccentric frame Spectrum	SteelLinkFrame	9	1417349452540abe
+eccentric frame Spectrum	SteelLinkHomogeneity	1	d49a8c0ac242098b
+eccentric frame Spectrum	SteelLinkResistance	2	d0f4838b1321b9d6
+eccentric frame Spectrum	SteelLinkRotation	1	0e1f0b5476852474
+eccentric frame Spectrum	SteelPlastic	77	50095a63d9d99b4c
+eccentric frame Spectrum	SteelSlenderness	7	5bd71947a39f41f5
+eccentric frame Spectrum	SteelStability	77	632cf72ea01da2b4
+eccentric frame Spectrum	not verified	6	eec3cade4b3db608
+eccentric frame LateralForces	all	188	2635572ea80d8f2b
+eccentric frame LateralForces	SteelBeamColumn	7	55e642fd1284710c
+eccentric frame LateralForces	SteelElastic	2	663039dc0d2b7236
+eccentric frame LateralForces	SteelLinkBuckling	1	94f901b5d60d65bd
+eccentric frame LateralForces	SteelLinkFrame	9	e38ffba0dfbceb18
+eccentric frame LateralForces	SteelLinkHomogeneity	1	84fcbb8348a24097
+eccentric frame LateralForces	SteelLinkResistance	2	f5d2fd2c0be04b29
+eccentric frame LateralForces	SteelLinkRotation	1	4240a64b4853f091
+eccentric frame LateralForces	SteelPlastic	77	4479f40653859642
+eccentric frame LateralForces	SteelSlenderness	7	b5cbb604490957e9
+eccentric frame LateralForces	SteelStability	77	632cf72ea01da2b4
+eccentric frame LateralForces	not verified	4	11997c908a7c96e2

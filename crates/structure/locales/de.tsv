@@ -1,0 +1,1034 @@
+Acciaio	Stahl
+Acciaio per armature	Bewehrungsstahl
+Altezza [mm]	Höhe [mm]
+Altezza richiesta/presente [-]	Erforderliche/vorhandene Höhe [-]
+Amplificazione [-]	Verstärkung [-]
+Amplificazione del sisma [-]	Vergrößerung des Erdbebens [-]
+Angolo [°]	Winkel [°]
+Angolo asola [°]	Schlitzwinkel [°]
+Aperture saldate	Schweißöffnungen
+Aperture saldate: {count}	Schweißöffnungen: {count}
+Architrave rinforzato: momento della muratura sospesa/capacità	Verstärkter Sturz: Moment des hängenden Mauerwerks/Tragfähigkeit
+Architrave rinforzato: trazione dei carichi sovrastanti con il momento/capacità	Verstärkter Sturz: Zug der darüberliegenden Lasten mit dem Moment/Tragfähigkeit
+Area aperture saldate: {value} mm²	Fläche der Schweißöffnungen: {value} mm²
+Area di gola: {value} mm²	Kehlnahtfläche: {value} mm²
+Area di taglio Anv: {value} mm²	Schubfläche Anv: {value} mm²
+Area di taglio delle nervature: {value} mm²	Schubfläche der Versteifungen: {value} mm²
+Area efficace [m²]	Wirksame Fläche [m²]
+Area efficace fondazione	Wirksame Gründungsfläche
+Area netta: {value} mm²	Nettofläche: {value} mm²
+Area resistente/lorda [-]	Wirksame/Bruttofläche [-]
+Area tesa Ant: {value} mm²	Zugfläche Ant: {value} mm²
+Armatura longitudinale [m²]	Längsbewehrung [m²]
+Asola	Schlitzschweißung
+Asta governante: {name}	Maßgebender Stab: {name}
+Asta per compressione: {name}	Element für Druck: {name}
+Asta {index}: altezza geometrica non valida per theta	Element {index}: ungültige geometrische Höhe für Theta
+Asta {index}: estremi duplicati dell'asta {previous}	Stab {index}: Endpunkte von Stab {previous} dupliziert
+Asta {index}: fondazione elastica non valida	Stab {index}: ungültige elastische Gründung
+Asta {index}: lunghezza nulla	Stab {index}: Null-Länge
+Asta {index}: pre-deformazione su elemento non biella	Stab {index}: Vorverformung an einem Nicht-Fachwerkelement
+Asta {index}: riferimenti non validi	Stab {index}: ungültige Referenzen
+Asta {index}: spostamenti o sollecitazioni non validi per theta	Element {index}: ungültige Verschiebungen oder Schnittgrößen für Theta
+Asta {index}: taglio orizzontale nullo, theta non definito	Element {index}: horizontale Querkraft null, Theta nicht definiert
+Asta {member}: condizioni di estremità non supportate dal controllo di Eulero	Stab {member}: Endbedingungen werden von der Euler-Prüfung nicht unterstützt
+Asta {member}: lunghezza nulla	Stab {member}: Länge null
+Asta {member}: {error}	Stab {member}: {error}
+Asta {name}: ancoraggio alla base non disegnato, manca la fondazione sotto il nodo	Stab {name}: Verankerung am Fuß nicht gezeichnet, kein Fundament unter dem Knoten
+Asta {name}: dati del calcestruzzo o dell'acciaio mancanti, ferri non generati	Stab {name}: Beton- oder Stahldaten fehlen, keine Stäbe erzeugt
+Asta {name}: ferri piegati a taglio non disegnati, la loro posizione non è nei dati	Stab {name}: aufgebogene Querkraftstäbe nicht gezeichnet, ihre Lage ist nicht in den Daten
+Asta {name}: sezione non rettangolare o non valida, ferri non generati	Stab {name}: Querschnitt nicht rechteckig oder ungültig, keine Stäbe erzeugt
+Aste	Stäbe
+Avviso	Warnung
+Azioni combinate legno	Kombinierte Einwirkungen Holz
+Azioni nel piano muratura	Mauerwerksbeanspruchungen in der Ebene
+Base del pilastro: N–M con Mc,Rd della sommità	Stützenfuß: N–M mit Mc,Rd des Kopfes
+Biella	Fachwerkstab
+Diametro del vuoto [mm]	Durchmesser der Öffnung [mm]
+Blocco	Block
+Bottone	Rundlochschweißung
+Bullone {bolt}: fascia di rispetto interferente con la nervatura {rib}	Bolzen {bolt}: Lochrandbereich kollidiert mit Steife {rib}
+Bullone {index}: distanza dal bordo oltre il massimo	Bolzen {index}: Randabstand über dem Höchstwert
+Bullone {index}: fascia di rispetto oltre il bordo della piastra	Bolzen {index}: Lochrandbereich übersteigt den Plattenrand
+Bullone {index}: interasse insufficiente rispetto al foro precedente	Bolzen {index}: unzureichender Abstand zum vorherigen Loch
+Bullone {index}: interasse oltre il massimo	Bolzen {index}: Lochabstand über dem Höchstwert
+Bullone {index}: posizione fuori dalla piastra	Bolzen {index}: Position außerhalb der Platte
+C30/37 — valori dimostrativi	C30/37 — Demonstrationswerte
+Calcestruzzo	Beton
+Capacità [N·m]	Tragfähigkeit [N·m]
+Capacità [Pa]	Tragfähigkeit [Pa]
+Capacità assiale [N]	Axiale Tragfähigkeit [N]
+Capacità assiale palo	Pfahl Axialtragfähigkeit
+Capacità dei piatti di rinforzo [N]	Tragfähigkeit der Verstärkungsbleche [N]
+Capacità per instabilità [N]	Beultragfähigkeit [N]
+Capacità plastica [N]	Plastische Tragfähigkeit [N]
+Capacità richiesta [N]	Erforderliche Tragfähigkeit [N]
+Capacità richiesta [N·m]	Erforderliche Tragfähigkeit [N·m]
+Capriata 1	Fachwerk 1
+Carico concentrato muratura	Einzellast auf Mauerwerk
+Carico concentrato sull'elemento {element}: la posizione deve stare tra inizio e fine	Einzellast auf Element {element}: Die Position muss zwischen Anfang und Ende liegen
+Carico concentrato: l'elemento {element} non ha aste nel modello di calcolo	Einzellast: Element {element} hat keine Stäbe im Berechnungsmodell
+Carico concentrato: la condizione di carico {case} non esiste	Einzellast: Lastfall {case} existiert nicht
+Carico distribuito {index}: riferimento o valore non valido	Streckenlast {index}: ungültige Referenz oder Wert
+Carico nodale {index}: riferimento o valore non valido	Knotenlast {index}: ungültige Referenz oder Wert
+Carico sul bordo shell {index}: riferimento o valore non valido	Shell-Randlast {index}: ungültige Referenz oder Wert
+Carico superficiale {index}: riferimento o valore non valido	Flächenlast {index}: ungültige Referenz oder Wert
+Carico termico shell {index}: riferimento o valore non valido	Thermische Shell-Last {index}: ungültige Referenz oder Wert
+Carico termico {index}: riferimento o valore non valido	Thermische Last {index}: ungültige Referenz oder Wert
+Caso {n}	Lastfall {n}
+Cedimento differenziale	Unterschiedliche Setzung
+Cedimento fondazione	Gründungssetzung
+Cedimento {index}: grado di libertà non vincolato	Setzung {index}: nicht restringierter Freiheitsgrad
+Cedimento {index}: riferimento o valore non valido	Setzung {index}: ungültige Referenz oder Wert
+Cerniere dell'asta {member}: camicia in acciaio non contata nelle rotazioni: {reason}	Gelenke des Stabs {member}: Stahlummantelung in den Rotationen nicht angesetzt: {reason}
+Circolare	Kreisförmig
+Classe del bullone non riconosciuta: {class}	Unbekannte Bolzenklasse: {class}
+Classe della sezione [-]	Querschnittsklasse [-]
+Classe massima [-]	Größte Klasse [-]
+Coefficiente [-]	Koeffizient [-]
+Collegamenti bullonati: area resistente della diagonale	Geschraubte Anschlüsse: wirksame Fläche der Diagonale
+Collegamenti colonna-fondazione in acciaio	Stützenfußanschlüsse aus Stahl
+Collegamenti dei link in acciaio	Anschlüsse der Links
+Collegamenti del link: momento	Anschlüsse des Links: Moment
+Collegamenti del link: sforzo normale	Anschlüsse des Links: Normalkraft
+Collegamenti del link: taglio	Anschlüsse des Links: Querkraft
+Collegamenti delle diagonali	Anschlüsse der Diagonalen
+Collegamenti trave-colonna in acciaio	Träger-Stützen-Anschlüsse aus Stahl
+Collegamenti trave-colonna: cerniera della trave/capacità a flessione	Träger-Stützen-Anschlüsse: Gelenk des Trägers/Biegetragfähigkeit
+Collegamenti trave-colonna: cerniera della trave/capacità a taglio	Träger-Stützen-Anschlüsse: Gelenk des Trägers/Querkrafttragfähigkeit
+Collegamenti: plasticizzazione della diagonale/capacità	Anschlüsse: Fließen der Diagonale/Tragfähigkeit
+Collegamento colonna-fondazione: cerniera della colonna/capacità	Stützenfußanschluss: Gelenk der Stütze/Tragfähigkeit
+Colonna 1	Profil 1
+Colonne dei telai in acciaio	Stützen der Stahlrahmen
+Combinazione {index}: vuota o con riferimenti non validi	Kombination {index}: leer oder ungültige Referenzen
+Combinazione {n}	Kombination {n}
+Completo ripristino: taglio lordo	Vollpenaht: Schub brutto
+Completo ripristino: taglio netto	Vollpenaht: Schub netto
+Completo ripristino: trazione lorda	Vollpenaht: Zug brutto
+Completo ripristino: trazione netta	Vollpenaht: Zug netto
+Compressione nodo	Knotendruck
+Compressione sismica c.a.	Seismische Druckkraft Stahlbeton
+Compressione sismica: domanda/capacità	Seismischer Druck: Beanspruchung/Tragfähigkeit
+Compressione totale: {value} kN	Gesamtdruckkraft: {value} kN
+Condizione di carico non valida: {case}	Ungültiger Lastfall: {case}
+Condizione: {name}	Einwirkung: {name}
+Confinamento al posto della duttilità c.a.	Stahlbeton-Umschnürung statt Duktilität
+Confinamento parete	Wandumschnürung
+Confinamento: richiesta/capacità	Umschnürung: Bedarf/Tragfähigkeit
+Controventi eccentrici: sforzo normale quando i link si plasticizzano	Exzentrische Verbände: Normalkraft beim Fließen der Links
+Controvento	Verband
+Copriferro minimo [m]	Mindestbetondeckung [m]
+Cordolo di sommità con FRCM: flessione fuori piano	Ringbalken mit FRCM: Biegung aus der Ebene
+Cordolo di sommità con FRCM: sovrapposizione agli incroci	Ringbalken mit FRCM: Überlappung an den Ecken
+Cordolo di sommità con FRCM: taglio fuori piano	Ringbalken mit FRCM: Schub aus der Ebene
+Cordolo di sommità con FRCM: trazione	Ringbalken mit FRCM: Zug
+Corona circolare	Kreisring
+Curvatura parete	Wandkrümmung
+Curvatura: domanda/capacità	Krümmung: Bedarf/Tragfähigkeit
+Dati dell'armatura a taglio-punzonamento non validi	Ungültige Daten der Durchstanzbewehrung
+Dati dell'armatura di base non validi	Ungültige Grundbewehrungsdaten
+Dati dell'armatura parete non validi	Ungültige Wandbewehrungsdaten
+Dati dell'irrigiditore longitudinale non validi	Ungültige Daten der Längssteife
+Dati di calcolo del progetto non leggibili: {detail}	Die Berechnungsdaten des Projekts sind nicht lesbar: {detail}
+Dati di calcolo in formato {found}: questa versione legge il formato {supported}	Berechnungsdaten im Format {found}: Diese Version liest das Format {supported}
+Dati di calcolo non scrivibili nel progetto: {detail}	Berechnungsdaten können nicht ins Projekt geschrieben werden: {detail}
+Dati della zona di barre aggiuntive non validi	Ungültige Daten des Bereichs mit Zulagen
+Dati non validi per le verifiche dei bulloni	Ungültige Daten für Bolzennachweise
+Dato di domanda non disponibile nel report	Einwirkungsdaten im Bericht nicht verfügbar
+Deformabilità acciaio	Gebrauchstauglichkeit Stahl
+Deformabilità c.a.	Gebrauchstauglichkeit Stahlbeton
+Deformabilità legno	Gebrauchstauglichkeit Holz
+Deformabilità: freccia totale e finale	Gebrauchstauglichkeit: gesamte und endgültige Durchbiegung
+Dettagli di armatura c.a.	Stahlbeton-Bewehrungsdetails
+Dettagli di armatura della muratura	Bewehrungsdetails des Mauerwerks
+Dettagli di armatura: {rule}	Bewehrungsdetails: {rule}
+Diagonali cicliche c.a.	Zyklische Stahlbetondiagonalen
+Diagonali cicliche: richiesta e capacità	Zyklische Diagonalen: Bedarf und Tragfähigkeit
+Diagonali dissipative: Ω massimo/minimo su limite	Dissipative Diagonalen: Ω max/min zu Grenzwert
+Diagonali nell'analisi	Diagonalen in der Berechnung
+Diagonali tese in un verso, area sul piano [m²]	In einem Sinn gezogene Diagonalen, Fläche im Grundriss [m²]
+Diagonali tese nei due versi in direzione {way}, piano da {lower} a {upper} m	In beiden Sinnen gezogene Diagonalen in Richtung {way}, Geschoss von {lower} bis {upper} m
+Diagonali tese nell'altro verso, area sul piano [m²]	Im anderen Sinn gezogene Diagonalen, Fläche im Grundriss [m²]
+Diametro apertura [mm]	Öffnungsdurchmesser [mm]
+Diametro medio dm: {value} mm	Mittlerer Durchmesser dm: {value} mm
+Differenza massima [-]	Größte Differenz [-]
+Differenza sulla somma [-]	Differenz zur Summe [-]
+Disegno esecutivo	Ausführungszeichnung
+Distanza presente/massima [-]	Vorhandener/größter Abstand [-]
+Documento geometrico: le verifiche normative dei componenti non sono eseguite.	Geometrisches Dokument: Normative Komponentennachweise werden nicht ausgeführt.
+Domanda [N]	Einwirkung [N]
+Durabilità	Dauerhaftigkeit
+Durabilità 1	Dauerhaftigkeit 1
+Durabilità: copriferro minimo/copriferro	Dauerhaftigkeit: Mindestbetondeckung/Betondeckung
+Duttilità acciaio	Stahlduktilität
+Duttilità dei controventi: classe, snellezza e spessori	Duktilität der Verbände: Klasse, Schlankheit und Wanddicken
+Duttilità parete	Wandduktilität
+Duttilità: classe e rapporto assiale	Duktilität: Klasse und Normalkraftverhältnis
+Duttilità: fattore di curvatura richiesto	Duktilität: erforderlicher Krümmungsfaktor
+Duttilità: q0 dell'edificio/q0 dell'asta	Duktilität: q0 des Gebäudes/q0 des Stabs
+Eccentricità X [m]	Exzentrizität X [m]
+Eccentricità Y [m]	Exzentrizität Y [m]
+Eccentricità [m]	Exzentrizität [m]
+Edificio	Gebäude
+Edificio in muratura	Mauerwerksgebäude
+Elementi T-STUB	T-STUB-Elemente
+Elementi secondari	Sekundäre Bauteile
+Elementi secondari: i collegamenti con gli altri elementi non sono verificati	Sekundäre Bauteile: die Verbindungen mit den anderen Bauteilen sind nicht nachgewiesen
+Elementi secondari: in questa analisi hanno la loro rigidezza e resistono al sisma come gli altri	Sekundäre Bauteile: in dieser Berechnung haben sie ihre Steifigkeit und tragen Erdbeben wie die anderen
+Elementi secondari: in una costruzione esistente si trascurano solo se il loro contributo è favorevole, non verificato	Sekundäre Bauteile: in einem bestehenden Bauwerk nur vernachlässigbar, wenn ihr Beitrag günstig ist, nicht nachgewiesen
+Elementi secondari: la loro quota di resistenza alle azioni orizzontali non è calcolata	Sekundäre Bauteile: ihr Anteil am Widerstand gegen Horizontalkräfte ist nicht berechnet
+Elementi secondari: la regolarità dichiarata va giudicata contando anche loro, non verificato	Sekundäre Bauteile: die angegebene Regelmäßigkeit ist mit ihnen zu beurteilen, nicht nachgewiesen
+Elementi secondari: quota di rigidezza del piano a quota {lower} m non calcolabile	Sekundäre Bauteile: Steifigkeitsanteil des Geschosses auf Höhe {lower} m nicht berechenbar
+Elementi secondari: rigidezza/limite	Sekundäre Bauteile: Steifigkeit/Grenzwert
+Errore	Fehler
+Esercizio: ampiezza delle fessure	Gebrauchszustand: Rissbreite
+Esercizio: deformazione massima	Gebrauchszustand: maximale Durchbiegung
+Esercizio: tensioni di calcestruzzo e acciaio	Gebrauchszustand: Beton- und Stahlspannungen
+Esito: {result}	Ergebnis: {result}
+Eurocodici	Eurocodes
+Faccia inferiore	Unterseite
+Faccia superiore	Oberseite
+Falda	Dachneigung
+Fattore 1	Faktor 1
+Fattore di comportamento [-]	Verhaltensbeiwert [-]
+Fattore di comportamento massimo [-]	Größter Verhaltensbeiwert [-]
+Fessurazione c.a.	Stahlbetonrissbildung
+Fine cordone [%]	Schweißnahtende [%]
+Fondazione	Gründung
+Fondazione: area efficace (informativo)	Gründung: wirksame Fläche (Informativ)
+Fondazione: cedimento totale/limite	Gründung: Gesamtsetzung/Grenzwert
+Fondazione: coesione + sovraccarico + peso	Gründung: Kohäsion + Auflast + Eigengewicht
+Fondazione: eccentricità oltre il dominio efficace	Gründung: Exzentrizität außerhalb des wirksamen Bereichs
+Fondazione: momento ribaltante/stabilizzante	Fundament: Kippmoment/Standmoment
+Fondazione: momento senza compressione verticale	Gründung: Moment ohne vertikale Druckkraft
+Fondazione: pressione massima/capacità	Gründung: maximaler Druck/Tragfähigkeit
+Fondazione: pressione media/capacità	Gründung: mittlerer Druck/Tragfähigkeit
+Fondazione: scorrimento sul piano di posa	Fundament: Gleiten in der Sohlfuge
+Fondazione: sollevamento, il terreno non reagisce a trazione	Fundament: Abheben, der Boden nimmt keinen Zug auf
+Fondazioni: rotazione differenziale/limite	Gründungen: unterschiedliche Verdrehung/Grenzwert
+Forma della piastra	Plattenform
+Forza verticale delle diagonali [N]	Vertikalkraft der Diagonalen [N]
+Freccia massima	Maximale Verschiebung
+Geometria del disegno delle nervature non valida	Ungültige Geometrie der Rippenzeichnung
+Geometria della parete non valida per l'armatura	Ungültige Wandgeometrie für die Bewehrung
+Geometria della piastra non valida per l'anteprima	Ungültige Schalengeometrie für die Vorschau
+Gerarchia acciaio	Hierarchie Stahl
+Gerarchia c.a.	Hierarchie Stahlbeton
+Gerarchia delle resistenze: azione sismica non distinta dai carichi verticali in questa analisi	Kapazitätsbemessung: diese Berechnung trennt die Erdbebeneinwirkung nicht von den Vertikallasten
+Gerarchia: colonne e travi	Hierarchie: Stützen und Träger
+Gerarchia: colonne e travi in acciaio	Hierarchie: Stahlstützen und -träger
+Gruppo {n}	Gruppe {n}
+Guscio {index}: area nulla	Shell {index}: Nullfläche
+Guscio {index}: fondazione elastica non valida	Shell {index}: ungültige elastische Gründung
+Guscio {index}: riferimenti non validi	Shell {index}: ungültige Referenzen
+Guscio {index}: servono quattro nodi di una parete rettangolare verticale	Schale {index}: vier Knoten einer vertikalen rechteckigen Wand sind erforderlich
+Guscio {index}: spessore non valido	Shell {index}: ungültige Dicke
+Guscio {index}: vertici non complanari	Shell {index}: nicht ebene Eckpunkte
+Guscio {name}: geometria non valida, rete non generata	Schale {name}: ungültige Geometrie, kein Netz erzeugt
+Guscio {name}: zone rinforzate della parete non disegnate	Schale {name}: bewehrte Bereiche der Wand nicht dargestellt
+Guscio {name}: barre aggiuntive e a punzonamento non disegnate	Schale {name}: Zulagen und Durchstanzbewehrung nicht dargestellt
+H [N]	H [N]
+H resistente [N]	H Widerstand [N]
+I nodi di riferimento non definiscono un piano valido	Die Referenzknoten definieren keine gültige Ebene
+I nodi non individuano un piano non degenere	Die Knoten definieren keine nicht entartete Ebene
+I risultati combinati appartengono a modelli diversi	Die kombinierten Ergebnisse gehören zu unterschiedlichen Modellen
+Il confinamento non basta: serve la verifica di duttilità in curvatura	Die Umschnürung reicht nicht: der Nachweis der Krümmungsduktilität ist zu führen
+Il contenuto copiato non è compatibile con il modello corrente	Der kopierte Inhalt ist mit dem aktuellen Modell nicht kompatibel
+Il gruppo contiene riferimenti non validi	Die Gruppe enthält ungültige Referenzen
+Il modello non contiene condizioni di carico	Das Modell enthält keine Lastfälle
+Il modello non contiene elementi strutturali	Das Modell enthält keine Strukturelemente
+Il modello non contiene nodi	Das Modell enthält keine Knoten
+Il modello non contiene nodi o aste	Das Modell enthält keine Knoten oder Stäbe
+Il piano richiede due o tre nodi di riferimento	Die Ebene erfordert zwei oder drei Referenzknoten
+Il poligono della sezione si interseca	Das Querschnittspolygon überschneidet sich
+Il poligono della sezione è degenere	Das Querschnittspolygon ist entartet
+Il solutore sparse non ha raggiunto la convergenza in {iterations} iterazioni	Der Sparse-Löser konvergierte nicht innerhalb von {iterations} Iterationen
+Inizio cordone [%]	Schweißnahtanfang [%]
+Instabilità locale dei link in acciaio	Örtliches Beulen der Links
+Interazione Y [-]	Interaktion Y [-]
+Interazione Z [-]	Interaktion Z [-]
+Interpiano: deriva/limite	Geschoss: Drift/Grenzwert
+Irrigidimenti dei link in acciaio	Steifen der Links
+Istanza {index}: riferimenti non validi	Instanz {index}: ungültige Referenzen
+L'asse di rotazione deve avere lunghezza non nulla	Die Rotationsachse muss eine Länge ungleich null haben
+La combinazione di carico è vuota o contiene fattori non finiti	Die Lastkombination ist leer oder enthält nicht endliche Faktoren
+La forma della sezione non è descritta dai dati	Die Daten beschreiben die Querschnittsform nicht
+La mesh torsionale non converge	Das Torsionsnetz konvergiert nicht
+La norma chiama pendolo inverso una struttura con il {share}% della massa nel terzo superiore: qui sono verificati i telai e i controventi, non il fattore di comportamento di un pendolo	Die Norm nennt ein Tragwerk mit {share}% der Masse im oberen Drittel ein umgekehrtes Pendel: hier werden Rahmen und Verbände nachgewiesen, nicht der Verhaltensbeiwert eines Pendels
+La norma {id} di {file} è già nel programma	Die Norm {id} aus {file} ist bereits im Programm
+La parete non si può seguire dalla base alla sommità	Die Wand lässt sich nicht vom Fuß bis zum Kopf verfolgen
+La rotazione non conserva le zone di armatura piane dei gusci	Die Rotation erhält die ebenen Bewehrungszonen der Schalen nicht
+La rotazione porta vincoli, molle, masse, collegamenti o cerniere plastiche fuori dagli assi globali	Die Drehung führt Lager, Federn, Massen, Verbindungen oder plastische Gelenke aus den globalen Achsen
+La verifica dei cordoni non è disponibile per saldature a piena penetrazione	Kehlnahtnachweis für durchgängige Schweißnähte nicht verfügbar
+Larghezza efficace [m]	Wirksame Breite [m]
+Larghezza richiesta/presente [-]	Erforderliche/vorhandene Breite [-]
+Larghezza/spessore [-]	Breite/Dicke [-]
+Larghezza/spessore massimo [-]	Größtes Verhältnis Breite/Dicke [-]
+Lati richiesti/presenti [-]	Erforderliche/vorhandene Seiten [-]
+Le aste di un gruppo devono avere lo stesso tipo	Stäbe einer Gruppe müssen denselben Typ haben
+Le condizioni di carico {first} e {second} si escludono: una combinazione ne prende una sola	Die Lastfälle {first} und {second} schließen sich aus: eine Kombination nimmt nur einen
+Le coordinate della sezione devono essere finite	Querschnittskoordinaten müssen endlich sein
+Le sezioni e i pannelli non sono allineati	Abschnitte und Felder sind nicht ausgerichtet
+Le verifiche a taglio e trazione sono disponibili solo per bulloni e tirafondi	Schub- und Zugnachweise nur für Bolzen und Ankerstäbe verfügbar
+Legame rigido {index}: riferimento non valido	Starre Kopplung {index}: ungültige Referenz
+Legno	Holz
+Legno: compressione con instabilità	Holz: Druck mit Knickung
+Legno: frecce istantanea, finale e netta	Holz: sofortige, endgültige und Nettodurchbiegung
+Legno: interazione assiale e flessione	Holz: Interaktion Normalkraft-Biegung
+Legno: momento con instabilità flesso-torsionale	Holz: Moment mit Biegedrillknicken
+Legno: sbandamento e svergolamento insieme, somma lineare dei rapporti (scelta della libreria)	Holz: Knicken und Kippen zusammen, lineare Summe der Verhältnisse (Festlegung dieser Bibliothek)
+Legno: taglio² + torsione	Holz: Schub² + Torsion
+Limite [-]	Grenzwert [-]
+Limite [SI]	Grenzwert [SI]
+Link 1	Verbindung 1
+Link {index}: riferimento non valido	Link {index}: ungültige Referenz
+Link: instabilità locale prima della plasticizzazione	Link: örtliches Beulen vor der Plastizierung
+Link: irrigidimenti	Link: Steifen
+Link: irrigidimenti intermedi	Link: Zwischensteifen
+Link: lunghezza con sforzo normale	Link: Länge bei Normalkraft
+Link: omogeneità Ω	Link: Ω-Homogenität
+Link: rotazione richiesta/limite	Link: erforderliche Rotation/Grenzwert
+Link: taglio e momento all'estremità	Link: Querkraft und Moment am Ende
+Link: Ω massimo/minimo su limite	Links: größtes/kleinstes Ω zum Grenzwert
+Livello 1	Ebene 1
+Livello 2	Ebene 2
+Livello {level}: i vincoli o i collegamenti impediscono l'impalcato rigido	Ebene {level}: Lager oder Verbindungen verhindern die starre Scheibe
+Luce di riferimento [m]	Bezugsspannweite [m]
+Lunghezza [m]	Länge [m]
+Lunghezza compressa [m]	Druckzonenlänge [m]
+Lunghezza dell'asta non valida	Ungültige Stablänge
+Lunghezza massima [m]	Größte Länge [m]
+Lunghezza totale asola [mm]	Gesamte Schlitzlänge [mm]
+Lunghezze libere lette dal modello: {about_y} m attorno a y, tra gli impalcati a quota {low_y} e {high_y} m; {about_z} m attorno a z, tra quelli a quota {low_z} e {high_z} m. Valgono perché è dichiarato il controventamento che impedisce lo sbandamento dei piani	Freie Knicklängen aus dem Modell: {about_y} m um y, zwischen den Decken auf Höhe {low_y} und {high_y} m; {about_z} m um z, zwischen denen auf Höhe {low_z} und {high_z} m. Sie gelten, weil die Aussteifung, die das seitliche Ausweichen der Decken verhindert, angegeben ist
+M [N·m]	M [N·m]
+M capacità [N·m]	Tragfähigkeit M [N·m]
+Gioco del foro [mm]	Lochspiel [mm]
+Manca un dato necessario alla verifica	Eine für den Nachweis nötige Angabe fehlt
+Materiale piastra	Plattenmaterial
+Materiale uniassiale 1	Uniaxiales Material 1
+Materiale {index}: non assegnato	Material {index}: nicht zugewiesen
+Materiale {index}: proprietà non valide	Material {index}: ungültige Eigenschaften
+Meccanismo T-STUB: {mode}	T-STUB-Versagensmechanismus: {mode}
+Meccanismo locale: calcolare il periodo fondamentale prima della verifica	Lokaler Mechanismus: vor der Prüfung die Grundperiode berechnen
+Meccanismo locale: guscio {index} non valido	Lokaler Mechanismus: ungültige Schale {index}
+Meccanismo locale: tamponatura {index} non valida	Lokaler Mechanismus: ungültige Ausfachung {index}
+Membrature dei controventi eccentrici	Stäbe der exzentrischen Verbände
+Mezzi di unione	Verbindungsmittel
+Mezzo di unione 1	Verbindungsmittel 1
+Modello labile o matrice singolare al nodo {node}, direzione {direction}	Labile Struktur oder singuläre Matrix am Knoten {node}, Richtung {direction}
+Modello strutturale	Statisches Modell
+Momento X [N·m]	Moment X [N·m]
+Momento Y [N·m]	Moment Y [N·m]
+Momento [N·m]	Moment [N·m]
+Momento alla cerniera del piede [N·m]	Moment am Fußgelenk [N·m]
+Momento alla cerniera della sommità [N·m]	Moment am Gelenk des Kopfes [N·m]
+Momento assiale associato al taglio non disponibile	Zugehörige Normalkraft für Querkraft nicht verfügbar
+Momento fuori piano [N·m]	Moment quer zur Ebene [N·m]
+Momento resistente fuori piano [N·m]	Widerstandsmoment quer zur Ebene [N·m]
+Momento/capacità plastica [-]	Moment/plastische Tragfähigkeit [-]
+Muratura armata: N e M fuori piano	Bewehrtes Mauerwerk: N und M aus der Ebene
+Muratura armata: N e M nel piano	Bewehrtes Mauerwerk: N und M in der Ebene
+Muratura confinata: le sue verifiche non ci sono, i pannelli sono verificati senza gli elementi che li confinano	Eingefasstes Mauerwerk: seine Nachweise fehlen, die Wandscheiben werden ohne die einfassenden Bauteile nachgewiesen
+Muratura: N e M nel piano	Mauerwerk: N und M in der Ebene
+Muratura: carico concentrato/area efficace	Mauerwerk: Einzellast/wirksame Fläche
+Muratura: compressione e taglio	Mauerwerk: Druck und Schub
+Muratura: eccentricità esecuzione e mezzeria	Mauerwerk: Ausführungs- und Höhenmitteexzentrizität
+Muratura: flessione e taglio trave di accoppiamento	Mauerwerk: Biegung und Schub des Kopplungsträgers
+My [N·m]	My [N·m]
+My capacità [N·m]	My Tragfähigkeit [N·m]
+Mz [N·m]	Mz [N·m]
+Mz capacità [N·m]	Mz Tragfähigkeit [N·m]
+N [N]	N [N]
+N capacità [N]	Tragfähigkeit N [N]
+Nervatura {rib}: posizione non valida o duplicata	Versteifung {rib}: ungültige oder doppelte Position
+Nervature	Versteifungen
+Nervature attive: {count}	Aktive Versteifungen: {count}
+Nessun carico applicato: verifica peso proprio e condizioni	Keine Last zugewiesen: Eigengewicht und Lastfälle prüfen
+Nessun cordone di saldatura attivo	Keine aktiven Schweißnähte
+Nessun elemento T-STUB attivo	Kein aktives T-STUB-Element
+Nessun elemento in c.a. da riprogettare	Keine Stahlbetonelemente zur Neuauslegung
+Nessun mezzo di unione posizionato	Keine Verbindungsmittel positioniert
+Nessun modo di instabilità calcolabile con i carichi assegnati	Mit den zugewiesenen Lasten kann keine Knickfigur berechnet werden
+Nessun nodo nel campo di applicazione	Keine Knoten im Anwendungsbereich
+Nessun vincolo: il modello può avere moti rigidi liberi	Keine Lager: das Modell kann freie Starrkörperbewegungen ausführen
+Nessuna nervatura attiva per la verifica a taglio	Keine aktiven Versteifungen für den Schubnachweis
+Nessuna verifica {code} attiva per questa unione	Für diese Verbindung ist kein {code}-Nachweis aktiviert
+Neve	Schnee
+Nodi	Knoten
+Nodo	Knoten
+Nodo esistente	Bestehender Knoten
+Nodo esistente: capacità a trazione	Bestehender Knoten: Zugtragfähigkeit
+Nodo fessurato	Gerissener Knoten
+Nodo fessurato: tensione richiesta/disponibile	Gerissener Knoten: erforderliche/vorhandene Spannung
+Nodo non valido: {index}	Ungültiger Knoten: {index}
+Nodo {index}: coordinate o proprietà non valide	Knoten {index}: ungültige Koordinaten oder Eigenschaften
+Nodo {index}: elemento isolato	Knoten {index}: isoliertes Element
+Nodo {index}: posizione duplicata del nodo {previous}	Knoten {index}: Position von Knoten {previous} dupliziert
+Nodo {name}: armatura del plinto non definita	Knoten {name}: Bewehrung des Einzelfundaments nicht festgelegt
+Nodo {name}: armature dei pali non disegnate	Knoten {name}: Pfahlbewehrung nicht gezeichnet
+Nodo {name}: plinto su palo singolo, armature non disegnate	Knoten {name}: Fundament auf einem Einzelpfahl, Bewehrung nicht gezeichnet
+Nodo {name}: staffe di nodo senza pilastro o senza trave, non disegnate	Knoten {name}: Knotenbügel ohne Stütze oder Träger, nicht gezeichnet
+Nodo: armatura orizzontale a trazione	Knoten: horizontale Zugbewehrung
+Nodo: compressione diagonale	Knoten: diagonaler Druck
+Nome unione	Verbindungsname
+Non assegnato	Nicht zugewiesen
+Non soddisfatta	Nicht erfüllt
+Nucleo dentro la camicia: permanente presente alla posa	Kern in der Ummantelung: bei der Herstellung vorhandene ständige Last
+N–M con l'eccentricità minima: domanda/capacità	N–M mit Mindestausmitte: Einwirkung/Tragfähigkeit
+N–M: domanda/capacità	N–M: Beanspruchung/Tragfähigkeit
+Omogeneità delle diagonali	Homogenität der Diagonalen
+Omogeneità link acciaio	Homogenität Stahl-Links
+Palo	Pfahl
+Palo: capacità di punta Terzaghi e Lancellotta	Pfahl: Spitzentragfähigkeit nach Terzaghi und Lancellotta
+Palo: domanda assiale/capacità	Pfahl: Axialbeanspruchung/Tragfähigkeit
+Palo: forza orizzontale/capacità	Pfahl: Horizontalkraft/Tragfähigkeit
+Palo: integrazione adesione e attrito laterale	Pfahl: Integration von Manteladhäsion und -reibung
+Pannelli d'anima dei nodi in acciaio	Stegfelder der Stahlknoten
+Pannello a taglio acciaio	Stahlschubfeld
+Pannello a taglio: domanda/capacità	Schubfeld: Bedarf/Tragfähigkeit
+Pannello d'anima del nodo: cerniere delle travi/capacità	Stegfeld des Knotens: Gelenke der Träger/Tragfähigkeit
+Pannello non reticolabile: la dimensione della maglia deve essere positiva	Das Feld kann nicht vernetzt werden: Die Netzgröße muss positiv sein
+Pannello non reticolabile: materiale o spessore non validi	Das Feld kann nicht vernetzt werden: Material oder Dicke ungültig
+Pannello non reticolabile: servono quattro vertici distinti, complanari e in ordine	Das Feld kann nicht vernetzt werden: vier verschiedene, koplanare Ecken in Reihenfolge sind nötig
+Parametri di trasformazione non finiti	Nicht endliche Transformationsparameter
+Parete	Wand
+Parete rinforzata fuori piano	Verstärkte Wand quer zur Ebene
+Parete rinforzata: flessione della fascia di sommità tra i muri ortogonali	Verstärkte Wand: Biegung des Kopfstreifens zwischen den Querwänden
+Parete rinforzata: flessione fuori piano tra i solai	Verstärkte Wand: Biegung quer zur Ebene zwischen den Decken
+Parete rinforzata: muri ortogonali tirati dalla fascia di sommità	Verstärkte Wand: vom Kopfstreifen gezogene Querwände
+Parete rinforzata: ribaltamento con il cuneo dei muri ortogonali	Verstärkte Wand: Kippen mit dem Keil der Querwände
+Parete rinforzata: ribaltamento, distacco della fascia	Verstärkte Wand: Kippen, Ablösung des Bandes
+Parete rinforzata: ribaltamento, trazione della fascia	Verstärkte Wand: Kippen, Zug im Band
+Parete rinforzata: taglio della fascia di sommità ai muri ortogonali	Verstärkte Wand: Querkraft des Kopfstreifens an den Querwänden
+Parete rinforzata: taglio fuori piano tra i solai	Verstärkte Wand: Querkraft quer zur Ebene zwischen den Decken
+Parete: N–M con momento traslato e N dinamica	Wand: N–M mit versetztem Moment und dynamischem N
+Parete: taglio amplificato/capacità; scelte della libreria: γRd {whole},{cents} anche in {class}, q maggiore, piano lordo, ρl tese e ρv d'anima	Wand: verstärkte Querkraft/Tragfähigkeit; Festlegungen dieser Bibliothek: γRd {whole},{cents} auch in {class}, das größere q, Geschosshöhe brutto, ρl der Zugstäbe und ρv des Stegs
+Parete: taglio amplificato/capacità; scelte della libreria: q maggiore, piano lordo, ρl tese e ρv d'anima	Wand: verstärkte Querkraft/Tragfähigkeit; Festlegungen dieser Bibliothek: das größere q, Geschosshöhe brutto, ρl der Zugstäbe und ρv des Stegs
+Parete: taglio fuori piano senza staffe	Wand: Querkraft aus der Ebene ohne Bügel
+Parete: variazione locale e azione totale ridistribuita	Wand: lokale Änderung und umverteilte Gesamteinwirkung
+Passo presente/massimo [-]	Vorhandener/größter Abstand [-]
+Pendoli inversi in acciaio	Umgekehrte Pendel aus Stahl
+Pendolo inverso: colonna quando il piede si plasticizza	Umgekehrtes Pendel: Stütze beim Fließen des Fußes
+Pendolo inverso: effetti del secondo ordine	Umgekehrtes Pendel: Effekte zweiter Ordnung
+Pendolo inverso: fattore di comportamento in direzione {way}	Umgekehrtes Pendel: Verhaltensbeiwert in Richtung {way}
+Pendolo inverso: snellezza della colonna	Umgekehrtes Pendel: Schlankheit der Stütze
+Pendolo inverso: θ dei piani non calcolato in questa analisi	Umgekehrtes Pendel: θ der Geschosse in dieser Berechnung nicht ermittelt
+Penetrazione [mm]	Eindringtiefe [mm]
+Perimetro [m]	Umfang [m]
+Permanenti	Ständig
+Piano {n}	Ebene {n}
+Pilastro	Stütze
+Plastica: interazione N–M–V	Plastisch: N–M–V-Interaktion
+Plinto 1	Gründung 1
+Plinto {name}	Gründung {name}
+Portanza fondazione	Gründung Tragfähigkeit
+Distanza dal centro [mm]	Abstand von der Mitte [mm]
+Lati della piastra [mm]	Seiten der Platte [mm]
+Diametro della piastra [mm]	Durchmesser der Platte [mm]
+Posizione dei mezzi di unione	Anordnung der Verbindungsmittel
+Pre-deformazione {index}: riferimento o valore non valido	Vorverformung {index}: ungültige Referenz oder Wert
+Presente [SI]	Vorhanden [SI]
+Pressione [Pa]	Druck [Pa]
+Pressioni di contatto	Kontaktpressungen
+Pressoflessione c.a.	Stahlbeton Druck-Biegung
+Pressoflessione muratura	Mauerwerk: Normalkraft und Biegung
+Pressoflessione: nessuno stato ultimo trovato lungo la sollecitazione	Biegung mit Längskraft: kein Grenzzustand entlang der Beanspruchung gefunden
+Proprietà non valide: {entity} {index}	Ungültige Eigenschaften: {entity} {index}
+Punzonamento	Durchstanzen
+Punzonamento con staffe	Durchstanzen mit Bügeln
+Punzonamento faccia colonna	Durchstanzen an Stützenanschnitt
+Punzonamento: faccia colonna	Durchstanzen: Stützenanschnitt
+Punzonamento: perimetro 2d	Durchstanzen: Rundschnitt 2d
+Punzonamento: staffe e calcestruzzo	Durchstanzen: Bügel und Beton
+Pushover della muratura in direzione {axis}: forze principali {forces}, massa partecipante del modo fondamentale {mass}%	Pushover des Mauerwerks in Richtung {axis}: Hauptkräfte {forces}, mitwirkende Masse der Grundeigenform {mass}%
+Pushover della muratura: condizione su tutti i maschi di un piano omessa, solai infinitamente rigidi o parete singola dichiarati dal progettista	Pushover des Mauerwerks: Bedingung für alle Pfeiler eines Geschosses weggelassen, unendlich steife Decken oder Einzelwand vom Planer angegeben
+Pushover della muratura: la capacità è entro uno spostamento di interpiano di {drift} volte l'altezza del piano	Pushover des Mauerwerks: die Kapazität liegt innerhalb einer Stockwerksverschiebung vom {drift}-Fachen der Geschosshöhe
+Pushover della muratura: la capacità è dello spostamento dell'edificio; un pannello alla rotazione limite perde il taglio e conserva lo sforzo normale	Pushover des Mauerwerks: Maßgebend ist die Verschiebungskapazität des Gebäudes; eine Wandscheibe an der Grenzrotation verliert die Querkraft und behält die Normalkraft
+Pushover della muratura: q*/q* limite	Pushover des Mauerwerks: q*/Grenzwert q*
+Pushover: spostamenti di interpiano che limitano la capacità della muratura non verificati allo {state}	Pushover: Stockwerksverschiebungen, die die Kapazität des Mauerwerks begrenzen, bei {state} nicht nachgewiesen
+Quota X [-]	Anteil X [-]
+Quota Y [-]	Anteil Y [-]
+Quota del momento [-]	Anteil des Moments [-]
+Rapporto assiale [-]	Normalkraftverhältnis [-]
+Rapporto assiale massimo [-]	Größtes Normalkraftverhältnis [-]
+Rapporto di taglio [-]	Querkraftverhältnis [-]
+Rapporto di taglio massimo [-]	Größtes Querkraftverhältnis [-]
+Rapporto minimo [-]	Mindestverhältnis [-]
+Relazione geometrica e verifiche {code} disponibili; gli altri componenti non sono verificati.	Geometrischer Bericht und {code}-Nachweise verfügbar; andere Komponenten werden nicht nachgewiesen.
+Relazione geometrica: {name}	Geometrischer Bericht: {name}
+Residuo relativo	Relatives Residuum
+Resistenza Bp,Rd: {value} kN	Durchstanzwiderstand Bp,Rd: {value} kN
+Resistenza Fb,Rd: {value} kN	Lochleibungswiderstand Fb,Rd: {value} kN
+Resistenza Ft,Rd: {value} kN	Zugwiderstand Ft,Rd: {value} kN
+Resistenza Fv,Rd: {value} kN	Schubwiderstand Fv,Rd: {value} kN
+Resistenza Fw,Rd: {value} kN	Schweißnahtwiderstand Fw,Rd: {value} kN
+Resistenza Nnet,Rd: {value} kN	Nettoquerschnittswiderstand Nnet,Rd: {value} kN
+Resistenza Npl,Rd: {value} kN	Streckgrenzenwiderstand des Bruttoquerschnitts Npl,Rd: {value} kN
+Resistenza T-STUB: {value} kN	T-STUB-Widerstand: {value} kN
+Resistenza Veff,2,Rd: {value} kN	Blockrisswiderstand Veff,2,Rd: {value} kN
+Resistenza Vnet,Rd: {value} kN	Schubwiderstand des Nettoquerschnitts Vnet,Rd: {value} kN
+Resistenza Vpl,Rd: {value} kN	Schubwiderstand des Bruttoquerschnitts Vpl,Rd: {value} kN
+Resistenza [Pa]	Festigkeit [Pa]
+Resistenza a compressione Nc,Rd: {value} kN	Druckwiderstand Nc,Rd: {value} kN
+Resistenza a taglio delle nervature: {value} kN	Schubwiderstand der Versteifungen: {value} kN
+Resistenza dei link in acciaio	Tragfähigkeit der Stahl-Links
+Resistenza di aderenza Nb,Rd: {value} kN	Verbundwiderstand Nb,Rd: {value} kN
+Resistenza di punta palo	Pfahlspitzenwiderstand
+Resistenza elastica acciaio	Elastische Stahltragfähigkeit
+Resistenza laterale palo	Pfahlmantelwiderstand
+Resistenza muratura	Mauerwerk Tragfähigkeit
+Resistenza plastica acciaio	Plastische Stahltragfähigkeit
+Resistenze Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN	Widerstände Ft,1 / Ft,2 / Ft,3: {v1} / {v2} / {v3} kN
+Rettangolare	Rechteckig
+Ribaltamento fondazione	Kippen des Fundaments
+Ribaltamento globale: momento stabilizzante nullo	Globales Kippen: stabilisierendes Moment ist null
+Ribaltamento globale: nessuna reazione alla base disponibile	Globales Kippen: keine Auflagerreaktionen verfügbar
+Ribaltamento globale: punto o asse di rotazione non validi	Globales Kippen: ungültiger Drehpunkt oder Drehachse
+Ribaltamento globale: reazioni non valide o non finite	Globales Kippen: ungültige oder nicht endliche Reaktionen
+Ridistribuzione parete	Wandumverteilung
+Ridistribuzione trave di accoppiamento	Umverteilung Kopplungsträger
+Riduzione di gruppo [-]	Gruppenabminderung [-]
+Riferimento al nodo non valido	Ungültige Knotenreferenz
+Riferimento non valido: {entity} {index}	Ungültiger Verweis: {entity} {index}
+Riprogettazione barre piegate: dati di sezione o armatura non validi	Neuauslegung gebogener Stäbe: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione barre piegate: il puntone di calcestruzzo non è sufficiente; aumentare l'armatura non basta	Neuauslegung gebogener Stäbe: der Betondruckstab ist nicht ausreichend; mehr Bewehrung genügt nicht
+Riprogettazione barre piegate: nessun layout disponibile soddisfa la verifica	Neuauslegung gebogener Stäbe: keine verfügbare Anordnung erfüllt den Nachweis
+Riprogettazione confinamento: dati geometrici o materiali non validi	Neuauslegung der Umschnürung: ungültige Geometrie- oder Materialdaten
+Riprogettazione confinamento: nessun passo delle staffe disponibile soddisfa la verifica	Neuauslegung der Umschnürung: kein verfügbarer Bügelabstand erfüllt den Nachweis
+Riprogettazione diagonali cicliche: dati di sezione o armatura non validi	Neuauslegung zyklischer Diagonalen: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione diagonali cicliche: nessun layout di barre disponibile soddisfa la verifica	Neuauslegung zyklischer Diagonalen: keine verfügbare Stabanordnung erfüllt den Nachweis
+Riprogettazione longitudinale: dati di sezione, armatura o interferro non validi	Längsbewehrung-Neuauslegung: ungültige Querschnitts-, Bewehrungs- oder Abstandsdaten
+Riprogettazione longitudinale: nessun layout di barre compatibile con gli ingombri soddisfa la verifica	Längsbewehrung-Neuauslegung: kein mit den Abmessungen verträgliches Stab-Layout erfüllt den Nachweis
+Riprogettazione nodo esistente: dati geometrici o materiali non validi	Neuauslegung des bestehenden Knotens: ungültige Geometrie- oder Materialdaten
+Riprogettazione nodo esistente: nessun layout di barre normali disponibile soddisfa la verifica	Neuauslegung des bestehenden Knotens: keine verfügbare Anordnung normaler Stäbe erfüllt den Nachweis
+Riprogettazione nodo fessurato: dati geometrici o materiali non validi	Neuauslegung des gerissenen Knotens: ungültige Geometrie- oder Materialdaten
+Riprogettazione nodo fessurato: nessun layout di staffe disponibile soddisfa la verifica	Neuauslegung des gerissenen Knotens: kein verfügbares Bügellayout erfüllt den Nachweis
+Riprogettazione nodo: dati geometrici o materiali non validi	Knoten-Neuauslegung: ungültige Geometrie- oder Materialdaten
+Riprogettazione nodo: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Knoten-Neuauslegung: kein verfügbares horizontales Bügellayout erfüllt den Nachweis
+Riprogettazione parete: aumentare prima l'armatura verticale; le staffe orizzontali non governano	Wand-Neuauslegung: zuerst vertikale Bewehrung erhöhen; horizontale Bügel sind nicht maßgebend
+Riprogettazione parete: aumentare prima le staffe orizzontali; l'armatura verticale non governa	Wand-Neuauslegung: zuerst horizontale Bügel vergrößern; vertikale Bewehrung ist nicht maßgebend
+Riprogettazione parete: dati di sezione o armatura non validi	Wand-Neuauslegung: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione parete: nessun layout di staffe orizzontali disponibile soddisfa la verifica	Wand-Neuauslegung: kein verfügbares horizontales Bügellayout erfüllt den Nachweis
+Riprogettazione punzonamento: dati di sezione o armatura non validi	Neuauslegung des Durchstanzens: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione punzonamento: la faccia colonna non è sufficiente; aumentare le staffe non basta	Neuauslegung des Durchstanzens: die Stützenfläche ist nicht ausreichend; mehr Bügel genügen nicht
+Riprogettazione punzonamento: nessun layout di staffe disponibile soddisfa la verifica	Neuauslegung des Durchstanzens: kein verfügbares Bügellayout erfüllt den Nachweis
+Riprogettazione scorrimento: dati di sezione o armatura non validi	Neuauslegung des Schubgleitens: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione scorrimento: nessun layout di barre inclinate disponibile soddisfa la verifica	Neuauslegung des Schubgleitens: keine verfügbare Anordnung schräger Stäbe erfüllt den Nachweis
+Riprogettazione taglio ciclico: dati di sezione o armatura non validi	Neuauslegung der zyklischen Querkraft: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione taglio ciclico: nessun layout di staffe disponibile soddisfa la verifica	Neuauslegung der zyklischen Querkraft: kein verfügbares Bügellayout erfüllt den Nachweis
+Riprogettazione taglio: dati di sezione o armatura non validi	Querkraft-Neuauslegung: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione taglio: il puntone di calcestruzzo non è sufficiente; aumentare le staffe non basta	Querkraft-Neuauslegung: Betondruckstrebe unzureichend; mehr Bügel genügen nicht
+Riprogettazione taglio: nessun layout di staffe disponibile soddisfa la verifica	Querkraft-Neuauslegung: kein verfügbares Bügellayout erfüllt den Nachweis
+Riprogettazione torsione: aumentare prima l'armatura longitudinale; le staffe non governano	Torsion-Neuauslegung: zuerst Längsbewehrung erhöhen; Bügel sind nicht maßgebend
+Riprogettazione torsione: aumentare prima le staffe; l'armatura longitudinale non governa	Torsion-Neuauslegung: zuerst Bügel vergrößern; Längsbewehrung ist nicht maßgebend
+Riprogettazione torsione: dati di sezione o armatura non validi	Torsion-Neuauslegung: ungültige Querschnitts- oder Bewehrungsdaten
+Riprogettazione torsione: il calcestruzzo non è sufficiente; aumentare le armature non basta	Torsion-Neuauslegung: Beton unzureichend; mehr Bewehrung genügt nicht
+Riprogettazione torsione: nessun layout di staffe disponibile soddisfa la verifica	Torsion-Neuauslegung: kein verfügbares Bügellayout erfüllt den Nachweis
+Riprogettazione torsione: nessuna area longitudinale disponibile soddisfa la verifica	Torsion-Neuauslegung: keine verfügbare Längsbewehrungsfläche erfüllt den Nachweis
+Rotazione link acciaio	Stahl-Link-Rotation
+SLD	GZD
+SLE	GZG
+SLE frequente	GZG häufig
+SLE quasi permanente	GZG quasi ständig
+SLE rara	GZG selten
+SLO	GZB
+SLU	GZT
+SLV	SLV
+Saldatura a piena penetrazione	Durchgängige Schweißnaht
+Saldature	Schweißnähte
+Saldature all'anima, domanda/capacità [-]	Schweißnähte am Steg, Beanspruchung/Tragfähigkeit [-]
+Saldature alle piattabande, domanda/capacità [-]	Schweißnähte an den Flanschen, Beanspruchung/Tragfähigkeit [-]
+Sbalzo della piastra: {value} mm	Auskragung der Grundplatte: {value} mm
+Scala 1	Treppe 1
+Scorrimento fondazione	Gleiten des Fundaments
+Scorrimento globale: definire attrito, aderenza o spinta passiva	Globales Gleiten: Reibung, Adhäsion oder passiven Druck definieren
+Scorrimento globale: nessuna reazione alla base disponibile	Globales Gleiten: keine Auflagerreaktion verfügbar
+Scorrimento globale: parametri di contatto non validi	Globales Gleiten: ungültige Kontaktparameter
+Scorrimento globale: reazioni non valide o non finite	Globales Gleiten: ungültige oder nicht endliche Reaktionen
+Scorrimento parete	Wandgleiten
+Scorrimento: domanda/capacità	Gleiten: Bedarf/Tragfähigkeit
+Seleziona almeno un elemento per il gruppo	Mindestens ein Element für die Gruppe auswählen
+Seleziona almeno un nodo da allineare	Mindestens einen Knoten zum Ausrichten auswählen
+Servono almeno due sezioni per definire un pannello	Mindestens zwei Abschnitte sind zur Definition eines Felds erforderlich
+Servono almeno tre punti per la sezione poligonale	Mindestens drei Punkte für den Polygonquerschnitt erforderlich
+Sezione con la camicia: N–M	Querschnitt mit Ummantelung: N–M
+Sezione con la camicia: N–M senza il permanente del nucleo	Querschnitt mit Ummantelung: N–M ohne die ständige Last des Kerns
+Sezione con la camicia: taglio	Querschnitt mit Ummantelung: Querkraft
+Sezione di classe 4 senza sezione efficace	Querschnitt der Klasse 4 ohne wirksamen Querschnitt
+Sezione {index}: non assegnata	Querschnitt {index}: nicht zugewiesen
+Sezione {index}: proprietà non valide	Querschnitt {index}: ungültige Eigenschaften
+Sezione {section}: quota o spessore non valido	Abschnitt {section}: ungültige Position oder Dicke
+Shell	Shell
+Snellezza [-]	Schlankheit [-]
+Snellezza acciaio	Stahl-Schlankheit
+Snellezza adimensionale [-]	Bezogene Schlankheit [-]
+Snellezza adimensionale massima [-]	Größte bezogene Schlankheit [-]
+Snellezza dell'anima [-]	Schlankheit des Stegs [-]
+Snellezza massima [-]	Höchstschlankheit [-]
+Snellezza massima dell'anima [-]	Größte Schlankheit des Stegs [-]
+Snellezza minima [-]	Mindestschlankheit [-]
+Snellezza: valore/limite	Schlankheit: Wert/Grenzwert
+Soddisfatta	Erfüllt
+Solaio	Decke
+Sovrapposizione [m]	Überlappung [m]
+Sovrapposizione minima [m]	Mindestüberlappung [m]
+Spessore [mm]	Dicke [mm]
+Spessore disponibile: {value} mm	Vorhandene Dicke: {value} mm
+Spessore piastra [mm]	Plattendicke [mm]
+Spessore richiesto/presente [-]	Erforderliche/vorhandene Dicke [-]
+Spessore richiesto: {value} mm	Erforderliche Dicke: {value} mm
+Spostamento di interpiano	Geschossdrift
+Stabilità a pressoflessione acciaio	Stahl-Biegeknicken
+Stabilità a pressoflessione legno	Holz-Biegeknicken
+Stabilità a pressoflessione, metodo A: N, My e Mz	Biegeknicken, Verfahren A: N, My und Mz
+Stabilità acciaio	Stahlstabilität
+Stabilità c.a.	Stahlbetonstabilität
+Stabilità colonna legno	Stabilität Holzstütze
+Stabilità trave legno	Stabilität Holzträger
+Stabilità: carico assiale/capacità	Stabilität: Normalkraft/Tragfähigkeit
+Stabilità: momento di secondo ordine e N–M	Stabilität: Moment nach Theorie II. Ordnung und N–M
+Strato 1	Schicht 1
+Supporto: area efficace di compressione non definita	Lager: wirksame Druckfläche nicht definiert
+Supporto: resistenza di progetto non definita	Lager: Bemessungsfestigkeit nicht definiert
+Supporto: sbalzo della piastra non definito	Lager: Auskragung der Grundplatte nicht definiert
+Svergolamento acciaio	Biegedrillknicken Stahl
+Svergolamento: momento/capacità	Biegedrillknicken: Moment/Tragfähigkeit
+T-STUB governante: {index}	Maßgebendes T-STUB: {index}
+Taglio c.a.	Stahlbeton Querkraft
+Taglio ciclico c.a.	Zyklischer Schub Stahlbeton
+Taglio ciclico: contributi calcestruzzo, assiale e staffe	Zyklischer Schub: Beton-, Normalkraft- und Bügelanteile
+Taglio e torsione c.a.	Schub und Torsion Stahlbeton
+Taglio e torsione legno	Schub und Torsion Holz
+Taglio e torsione: interazione	Schub und Torsion: Interaktion
+Taglio fuori piano [N]	Querkraft quer zur Ebene [N]
+Taglio nel pannello [N]	Querkraft im Stegfeld [N]
+Taglio parete	Wand Querkraft
+Taglio per bullone: {value} kN	Schubkraft je Bolzen: {value} kN
+Taglio per tirafondo: {value} kN	Schub je Ankerstab: {value} kN
+Taglio resistente fuori piano [N]	Querkrafttragfähigkeit quer zur Ebene [N]
+Taglio senza staffe: domanda/capacità	Schub ohne Bügel: Bedarf/Tragfähigkeit
+Taglio totale: {value} kN	Gesamtschubkraft: {value} kN
+Taglio-compressione parete	Wand Schub-Druck
+Taglio-compressione: domanda/capacità	Schub-Druck: Bedarf/Tragfähigkeit
+Taglio/capacità [-]	Querkraft/Tragfähigkeit [-]
+Taglio: domanda/capacità	Querkraft: Beanspruchung/Tragfähigkeit
+Tamponatura 1	Ausfachung 1
+Tamponatura {index}: spessore connesso, peso o resistenza non validi	Ausfachung {index}: ungültige verbundene Dicke, Gewicht oder Festigkeit
+Telai controventati: stabilità quando le diagonali si plasticizzano	Ausgesteifte Rahmen: Stabilität beim Fließen der Diagonalen
+Telai: colonna quando le travi si plasticizzano	Rahmen: Stütze beim Fließen der Träger
+Telai: momento, sforzo normale e taglio alla cerniera della trave	Rahmen: Moment, Normalkraft und Querkraft am Gelenk des Trägers
+Telai: stabilità della trave con la cerniera plastica	Rahmen: Stabilität des Trägers mit Fließgelenk
+Telai: taglio della colonna quando le travi si plasticizzano	Rahmen: Querkraft der Stütze beim Fließen der Träger
+Telaio	Rahmen
+Telaio dimostrativo	Demonstrationsrahmen
+Telaio {n}	Rahmen {n}
+Tensione di distacco [Pa]	Ablösespannung [Pa]
+Tensione equivalente [Pa]	Vergleichsspannung [Pa]
+Tensione resistente al distacco [Pa]	Widerstand gegen Ablösen [Pa]
+Tensioni in esercizio c.a.	Stahlbetonspannungen im Gebrauchszustand
+Termine My [-]	My-Anteil [-]
+Termine Mz [-]	Mz-Anteil [-]
+Termine assiale [-]	Normalkraftanteil [-]
+Theta geometrico: asta {index} non valida	Geometrisches Theta: ungültiges Element {index}
+Tipo apertura	Öffnungstyp
+Collegamento	Verbindungsmittel
+Tirafondi: estrazione solo per aderenza; rifollamento non è simulato.	Ankerstäbe: Herausziehen nur über Verbund; Lochleibungsdruck wird nicht simuliert.
+Tirafondi: resistenza di aderenza non definita	Ankerstäbe: Verbundfestigkeit nicht definiert
+Torsione c.a.	Stahlbetontorsion
+Torsione: domanda/capacità	Torsion: Bedarf/Tragfähigkeit
+Trave	Balken
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali	Träger des V-Verbands: nach dem Fließen der Diagonalen
+Trave dei controventi a V: dopo la plasticizzazione delle diagonali, momenti d'estremità dell'analisi	Träger des V-Verbands: nach dem Fließen der Diagonalen, Endmomente aus der Berechnung
+Trave dei controventi a V: senza il sostegno delle diagonali	Träger des V-Verbands: ohne die Stützung der Diagonalen
+Trave dei controventi a V: senza il sostegno delle diagonali, momenti d'estremità dell'analisi	Träger des V-Verbands: ohne die Stützung der Diagonalen, Endmomente aus der Berechnung
+Trave di accoppiamento muratura	Kopplungsträger Mauerwerk
+Trave di accoppiamento: variazione e assiale alla base	Kopplungsträger: Änderung und Normalkraft am Fuß
+Travi	Träger
+Travi dei controventi a V	Träger der V-Verbände
+Travi dei telai in acciaio	Träger der Stahlrahmen
+Travi e colonne dei telai controventati	Träger und Stützen ausgesteifter Rahmen
+Trazione [N]	Zug [N]
+Trazione nel muro ortogonale [N]	Zug in der Querwand [N]
+Trazione nella fascia [N]	Zugkraft im Band [N]
+Trazione nodo	Knotenzug
+Trazione per T-STUB: {value} kN	Zugkraft pro T-STUB: {value} kN
+Trazione per bullone: {value} kN	Zugkraft je Bolzen: {value} kN
+Trazione per tirafondo: {value} kN	Zugkraft je Ankerstab: {value} kN
+Trazione resistente [N]	Zugwiderstand [N]
+Trazione resistente del muro ortogonale [N]	Zugwiderstand der Querwand [N]
+Trazione resistente della fascia [N]	Zugtragfähigkeit des Bandes [N]
+Trazione totale: {value} kN	Gesamtzugkraft: {value} kN
+Trinomio portanza	Tragfähigkeitstrinom
+Troppe barre nell'anteprima: aumenta il passo	Zu viele Stäbe in der Vorschau: Abstand vergrößern
+Troppe barre nell'armatura a taglio-punzonamento	Zu viele Stäbe in der Durchstanzbewehrung
+Troppe barre nell'armatura parete	Zu viele Stäbe in der Wandbewehrung
+Troppe barre nella zona di barre aggiuntive	Zu viele Stäbe im Bereich mit Zulagen
+Unione 1	Verbindung 1
+Unione di forza 1	Kraftverbindung 1
+Unione {index}: riferimento non valido	Verbindung {index}: ungültige Referenz
+Utilizzo T-STUB: {value}	T-STUB-Ausnutzung: {value}
+Utilizzo compressione: {value}	Druckausnutzung: {value}
+Utilizzo estrazione: {value}	Ausnutzung Herausziehen: {value}
+Utilizzo flessione piastra: {value}	Biegeausnutzung der Grundplatte: {value}
+Utilizzo punzonamento: {value}	Durchstanzausnutzung: {value}
+Utilizzo rifollamento: {value}	Lochleibungsausnutzung: {value}
+Utilizzo saldature: {value}	Schweißnahtausnutzung: {value}
+Utilizzo sezione netta: {value}	Nettoquerschnittsausnutzung: {value}
+Utilizzo snervamento sezione lorda: {value}	Ausnutzung durch Fließen des Bruttoquerschnitts: {value}
+Utilizzo strappo di blocco: {value}	Blockrissausnutzung: {value}
+Utilizzo taglio nervature: {value}	Schubausnutzung der Versteifungen: {value}
+Utilizzo taglio sezione lorda: {value}	Schubausnutzung des Bruttoquerschnitts: {value}
+Utilizzo taglio sezione netta: {value}	Schubausnutzung des Nettoquerschnitts: {value}
+Utilizzo verticale [-]	Vertikale Ausnutzung [-]
+Utilizzo: {value}	Ausnutzung: {value}
+V [N]	V [N]
+V amplificato [N]	Verstärkte V [N]
+V capacità [N]	Tragfähigkeit V [N]
+V dalla progettazione in capacità [N]	V aus der Kapazitätsbemessung [N]
+V fessurazione diagonale [N]	V des Diagonalrisses [N]
+V massima [N]	Maximale Querkraft [N]
+V minima [N]	Minimale Querkraft [N]
+Valore non finito: {entity} {index}	Nicht endlicher Wert: {entity} {index}
+Vento	Wind
+Vento: coefficienti globali, per la struttura; rivestimenti e fissaggi richiedono i coefficienti locali cpe,10 e cpe,1, non applicati	Wind: globale Beiwerte, für das Tragwerk; Bekleidungen und Befestigungen erfordern die lokalen Beiwerte cpe,10 und cpe,1, nicht angesetzt
+Vento: cono o piramide senza coefficienti, gusci senza carico: {shells}	Wind: Kegel oder Pyramide ohne Beiwerte, Schalen ohne Last: {shells}
+Vento: cupola o cono con la sommità piana senza coefficienti, gusci senza carico: {shells}	Wind: Kuppel oder Kegel mit ebener Spitze ohne Beiwerte, Schalen ohne Last: {shells}
+Vento: cupola su pianta poligonale senza coefficienti, gusci senza carico: {shells}	Wind: Kuppel über vieleckigem Grundriss ohne Beiwerte, Schalen ohne Last: {shells}
+Vento: gusci senza carico: {shells}	Wind: Schalen ohne Last: {shells}
+Vento: senza pressione interna, mancano le aperture o un coefficiente	Wind: ohne Innendruck, Öffnungen oder ein Beiwert fehlen
+Verifica non disponibile per questa forma di sezione	Nachweis für diese Querschnittsform nicht verfügbar
+Verifiche {code}	{code}-Nachweise
+Vincolo piastra {index}: riferimento non valido	Plattenlager {index}: ungültige Referenz
+Volta rinforzata: distacco per curvatura alla fessurazione della matrice	Verstärktes Gewölbe: Ablösen durch Krümmung bei Rissbildung der Matrix
+Volta rinforzata: distacco sotto i carichi	Verstärktes Gewölbe: Ablösen unter den Lasten
+Volta rinforzata: flessione con sforzo normale	Verstärktes Gewölbe: Biegung mit Normalkraft
+Volta rinforzata: taglio sulla parte compressa	Verstärktes Gewölbe: Schub auf dem gedrückten Teil
+Von Mises: tensione equivalente/resistenza	Von Mises: Vergleichsspannung/Festigkeit
+Vy capacità [N]	Vy Tragfähigkeit [N]
+Zone rinforzate fuori dalla parete	Bewehrte Bereiche außerhalb der Wand
+Zona di barre aggiuntive inesistente	Bereich mit Zulagen nicht vorhanden
+Zona {n}	Zone {n}
+altezza del cordolo di sommità	Höhe des Ringbalkens am Wandkopf
+altezza del plinto	Fundamenthöhe
+altezza della sezione	Höhe des Querschnitts
+ancoraggio della rete alle estremità dell'architrave	Verankerung des Netzes an den Enden des Sturzes
+ancoraggio della rete oltre gli estremi del tratto di volta	Verankerung des Netzes über die Enden des Gewölbeabschnitts hinaus
+ancoraggio insufficiente oltre il punto verificato	unzureichende Verankerung hinter dem nachgewiesenen Punkt
+angolo d'attrito dei giunti	Reibungswinkel der Fugen
+armatura a taglio	Querkraftbewehrung
+armatura longitudinale	Längsbewehrung
+armatura longitudinale della camicia	Längsbewehrung der Ummantelung
+armatura orizzontale	Horizontalbewehrung
+asta	Stab
+barre delle zone rinforzate non contate	Stäbe der bewehrten Bereiche nicht angesetzt
+blocco	Block
+braccio interno dell'architrave, entro la luce e l'altezza della fascia	innerer Hebelarm des Sturzes, innerhalb der Spannweite und der Höhe des Riegels
+capacità a flessione del collegamento colonna-fondazione	Biegetragfähigkeit des Stützenfußanschlusses
+capacità a flessione del collegamento del link	Biegetragfähigkeit des Anschlusses des Links
+capacità a flessione del collegamento trave-colonna	Biegetragfähigkeit des Träger-Stützen-Anschlusses
+capacità a sforzo normale del collegamento del link	Normalkrafttragfähigkeit des Anschlusses des Links
+capacità a taglio del collegamento del link	Querkrafttragfähigkeit des Anschlusses des Links
+capacità a taglio del collegamento trave-colonna	Querkrafttragfähigkeit des Träger-Stützen-Anschlusses
+capacità a trazione dell'elemento teso della fascia	Zugtragfähigkeit des Zugglieds des Riegels
+capacità dei collegamenti della diagonale	Tragfähigkeit der Anschlüsse der Diagonale
+capacità del palo	Pfahltragfähigkeit
+capacità delle saldature degli irrigidimenti	Tragfähigkeit der Schweißnähte der Steifen
+capacità portante	Tragfähigkeit
+carico di pre-deformazione	Last durch Vorverformung
+carico di progetto sull'architrave	Bemessungslast auf dem Sturz
+carico distribuito	Streckenlast
+carico nodale	Knotenlast
+carico sul bordo shell	Shell-Randlast
+carico superficiale	Flächenlast
+carico termico	Temperaturlast
+carico termico shell	Shell-Temperaturlast
+centro di curvatura della volta, fuori dal suo spessore	Krümmungsmittelpunkt des Gewölbes, außerhalb seiner Dicke
+classe di duttilità e q0 del link	Duktilitätsklasse und q0 des Links
+coefficiente del distacco intermedio	Beiwert der Zwischenablösung
+compressione nel tratto di volta	Druckkraft im Gewölbeabschnitt
+compressione permanente presente alla posa della camicia	ständige Druckkraft bei Herstellung der Ummantelung
+condizione di carico	Lastfall
+confinamento, duttilità e scorrimento non verificati per le pareti di gusci	Umschnürung, Duktilität und Gleiten für Wände aus Schalen nicht nachgewiesen
+cordoli o catene ai piani	Ringbalken oder Zuganker in den Geschossen
+cordolo o architrave resistente a flessione e ammorsato alle estremità, per il taglio della fascia	Ringbalken oder biegefester, an den Enden eingebundener Sturz, für den Querkraftwiderstand des Riegels
+dati mancanti o fuori dai limiti della norma	Angaben fehlen oder liegen außerhalb der Grenzen der Norm
+dell'analisi statica lineare	der linearen statischen Berechnung
+di piano dell'analisi dinamica lineare	der Geschosse aus der linearen dynamischen Berechnung
+dimensione dei blocchi attraverso le strisce	Steinabmessung quer zu den Streifen
+distanza degli irrigidimenti dall'estremità	Abstand der Steifen vom Ende
+distanza minima tra le barre non definita	Mindestabstand der Stäbe nicht definiert
+distanza tra i muri ortogonali	Abstand der Querwände
+edificio esistente, per la camicia in cemento armato	bestehendes Gebäude, für die Stahlbetonummantelung
+effetto dei compositi insieme a ciò che regge la fascia	Wirkung der Verbundwerkstoffe zusammen mit dem, was den Riegel hält
+effetto dei compositi insieme ad altri interventi sulla parete	Wirkung der Verbundwerkstoffe zusammen mit anderen Maßnahmen an der Wand
+elemento shell	Shell-Element
+faccia della volta con la rete	Seite des Gewölbes mit dem Netz
+fascia in muratura alta {height} m, luce {span} m, sorretta da un cordolo o da un architrave ammorsato alle estremità	Mauerwerksriegel, Höhe {height} m, Spannweite {span} m, getragen von einem Ringbalken oder einem an den Enden eingebundenen Sturz
+fascia in muratura alta {height} m, luce {span} m: conta solo se la sorregge un cordolo o un architrave ammorsato alle estremità	Mauerwerksriegel {height} m hoch, Spannweite {span} m: er zählt nur, wenn ihn ein Ringbalken oder ein an den Enden eingebundener Sturz trägt
+fascia in sommità della parete e sua altezza	Band am Wandkopf und seine Höhe
+fascia tagliata da un livello, o senza una mesh regolare	Riegel von einer Ebene geschnitten oder ohne regelmäßiges Netz
+fascia tra aperture sfalsate: la sua luce non è definita	Riegel zwischen versetzten Öffnungen: seine Spannweite ist nicht bestimmt
+fattore di comportamento	Verhaltensbeiwert
+fuori dal suo piano una parete in muratura non ha cerniere	außerhalb ihrer Ebene hat eine Mauerwerkswand keine Gelenke
+geometria del nucleo di confinamento non definita	Geometrie des Umschnürten Kerns nicht definiert
+i dati della fascia non contano su un'asta che non è una trave di accoppiamento	die Angaben zum Riegel zählen nicht bei einem Stab, der kein Koppelriegel ist
+i dati della fascia non contano: il guscio non è tra due aperture né sopra una	die Angaben zum Riegel zählen nicht: die Schale liegt weder zwischen zwei Öffnungen noch über einer
+il testo non dà una legge per la muratura con un rinforzo composito	der Text gibt kein Gesetz für Mauerwerk mit einer Verbundverstärkung
+imperniature verticali del cordolo di sommità	senkrechte Verdübelung des Ringbalkens am Wandkopf
+impostazioni del solutore	Lösereinstellungen
+irrigidimenti del link	Steifen des Links
+irrigidimenti intermedi del link	Zwischensteifen des Links
+istanza di blocco	Blockinstanz
+kmod [-]	kmod [-]
+l'elemento teso della fascia non è tenuto alle estremità e non conta	das Zugglied des Riegels ist an den Enden nicht gehalten und zählt nicht
+la compressione è quella a metà altezza di ogni fila di gusci	die Druckkraft ist die auf halber Höhe jeder Schalenreihe
+la parete in muratura non è, tra due livelli, un rettangolo di gusci a quattro nodi con aperture rettangolari	zwischen zwei Ebenen ist die Mauerwerkswand kein Rechteck aus Schalen mit vier Knoten und rechteckigen Öffnungen
+la parete non è un rettangolo pieno di gusci a quattro nodi con armatura da parete	die Wand ist kein volles Rechteck aus Schalen mit vier Knoten und Wandbewehrung
+la sovrapposizione delle barre non è trattenuta come chiede la norma	der Übergreifungsstoß wird nicht gehalten, wie es die Norm verlangt
+la tensione verticale dei maschi accanto alla fascia è letta dai gusci, la minore dei due: {stress} MPa	die vertikale Spannung der Pfeiler neben dem Mauerwerksriegel ist aus den Schalen gelesen, die kleinere der beiden: {stress} MPa
+larghezza della fascia in sommità	Breite des Bandes am Wandkopf
+le ali delle pareti che la incontrano non sono contate	die Flansche der anschließenden Wände werden nicht angerechnet
+le verifiche dei gusci in muratura sono delle sole pareti verticali	Schalen aus Mauerwerk werden nur als lotrechte Wände nachgewiesen
+legame rigido	starre Bindung
+lo sforzo normale non lascia resistenza a flessione alla muratura	die Normalkraft lässt dem Mauerwerk keinen Biegewiderstand
+lunghezza della fascia sui muri ortogonali e loro spessore	Länge des Bandes auf den Querwänden und deren Dicke
+lunghezza efficace di svergolamento tra i ritegni torsionali	wirksame Kipplänge zwischen den Gabellagerungen
+lunghezza libera di inflessione	Knicklänge
+lunghezza nulla	Länge null
+lunghezze libere di inflessione	Knicklängen
+lunghezze libere di inflessione, o controventamento che impedisce lo sbandamento dei piani	Knicklängen, oder Aussteifung, die das seitliche Ausweichen der Geschosse verhindert
+manca la faccia su cui stanno	die Seite, auf der sie liegen, fehlt
+manca la resistenza τ0 della muratura, o l'ingranamento e la resistenza dei blocchi se è regolare	es fehlt die Festigkeit τ0 des Mauerwerks oder, wenn es regelmäßig ist, die Verzahnung und die Steinfestigkeit
+manca la tipologia della muratura esistente	der Typ des bestehenden Mauerwerks fehlt
+mancano dati dell'armatura della muratura, o il testo non ne dà la legge	Angaben zur Bewehrung des Mauerwerks fehlen, oder der Text gibt kein Gesetz dafür
+mancano dati di ciò che regge la fascia	es fehlen Daten zu dem, was den Mauerwerksriegel hält
+mancano le resistenze medie della muratura nuova	die mittleren Festigkeiten des neuen Mauerwerks fehlen
+materiale	Material
+materiale delle fibre sulla parete	Fasermaterial auf der Wand
+materiale esistente, per la camicia in acciaio	bestehender Baustoff, für die Stahlummantelung
+materiale esistente, per lo stato della muratura	bestehender Baustoff, für den Zustand des Mauerwerks
+materiali in esercizio	Baustoffe im Gebrauchszustand
+mezzo di unione	Verbindungsmittel
+misure del plinto	Fundamentmaße
+interventi del rinforzo della parete	Maßnahmen der Wandverstärkung
+modulo plastico intorno all'asse debole	plastisches Widerstandsmoment um die schwache Achse
+modulo plastico intorno all'asse forte	plastisches Widerstandsmoment um die starke Achse
+momento di progetto della muratura sospesa sull'architrave	Bemessungsmoment des am Sturz hängenden Mauerwerks
+muratura sotto un'apertura che poggia a terra: non è una fascia	Mauerwerk unter einer Öffnung, das auf dem Boden steht: kein Riegel
+nella forma del modo fondamentale	in der Form der Grundeigenform
+nodo	Knoten
+oblique alla rete	schräg zur Matte
+parete in muratura di {count} gusci, altezza libera {height} m	Mauerwerkswand aus {count} Schalen, freie Höhe {height} m
+passo degli irrigidimenti intermedi	Abstand der Zwischensteifen
+pressione laterale limite del terreno sul palo	seitlicher Grenzdruck des Bodens auf den Pfahl
+q* limite [-]	Grenzwert q* [-]
+q0 dell'asta [-]	q0 des Stabs [-]
+q0 dell'edificio [-]	q0 des Gebäudes [-]
+rapporto tra carichi orizzontali e verticali	Verhältnis der waagerechten zu den lotrechten Lasten
+resistenza a compressione data oltre la massima della tipologia: controllare che non contenga già i miglioramenti	angegebene Druckfestigkeit über dem Höchstwert des Typs: prüfen, ob sie die Verbesserungen schon enthält
+resistenza a compressione dei blocchi	Druckfestigkeit der Steine
+resistenza a compressione della muratura lungo i giunti	Druckfestigkeit des Mauerwerks entlang der Fugen
+resistenza a trazione minima tra la matrice e il supporto della volta	kleinste Zugfestigkeit von Matrix und Untergrund des Gewölbes
+resistenza dei muri ortogonali tirati dal pannello	Widerstand der von der Wandscheibe gezogenen Querwände
+resistenza media dei blocchi	mittlere Steinfestigkeit
+resistenze, copriferro e barre del pilastro dentro la camicia	Festigkeiten, Betondeckung und Stäbe der Stütze in der Ummantelung
+riduzione di gruppo dei pali alla forza orizzontale, tra 0 e 1	Gruppenabminderung der Pfähle unter Horizontalkraft, zwischen 0 und 1
+rinforzo composito non contato: non prosegue uguale fino ai due livelli, o il tratto è più basso che lungo	Verbundverstärkung nicht berücksichtigt: sie läuft nicht gleich bis zu beiden Ebenen durch, oder der Abschnitt ist länger als hoch
+rinforzo uguale sulle due facce	gleiche Verstärkung auf beiden Seiten
+schema dei controventi	Anordnung der Verbände
+sezione	Querschnitt
+sezione rettangolare non valida	ungültiger rechteckiger Querschnitt
+sovrapposizione del tessuto agli incroci del cordolo di sommità	Überlappung des Gewebes an den Ecken des Ringbalkens am Wandkopf
+spessore della camicia in cemento armato	Dicke der Stahlbetonummantelung
+spessore della parete rettangolare	Dicke der rechteckigen Wand
+spessore e modulo elastico dello strato di regolarizzazione	Dicke und Elastizitätsmodul der Ausgleichsschicht
+spessore e resistenza della camicia in acciaio	Dicke und Festigkeit der Stahlummantelung
+spessore, materiale o copriferro cambiano lungo la stessa fila di gusci	Dicke, Material oder Betondeckung wechseln in derselben Schalenreihe
+spessore, materiale, stato o interventi cambiano nella stessa fascia	Dicke, Baustoff, Zustand oder Maßnahmen wechseln im selben Riegel
+spettro di risposta	Antwortspektrum
+spinta orizzontale sulla parete e sua altezza	Horizontalschub auf die Wand und seine Höhe
+staffe della camicia	Bügel der Ummantelung
+strisce di rinforzo della parete	Verstärkungsstreifen der Wand
+strisce lungo l'asse dell'architrave	Streifen längs der Achse des Sturzes
+strisce orizzontali o diagonali, non entrambe	waagerechte oder diagonale Streifen, nicht beide
+strisce verticali che chiudono il traliccio	lotrechte Streifen, die das Fachwerk schließen
+tensione di rottura	Zugfestigkeit
+tipo di blocco della muratura	Steinart des Mauerwerks
+tipologia materiale	Materialtyp
+coefficienti parziali del materiale	Teilsicherheitsbeiwerte des Materials
+fattore di confidenza	Konfidenzbeiwert
+resistenza a taglio τ0 della muratura esistente	Schubfestigkeit τ0 des bestehenden Mauerwerks
+spessore, materiale, stato o interventi cambiano nella stessa parete in muratura lungo una linea spezzata	Dicke, Baustoff, Zustand oder Maßnahmen wechseln in derselben Mauerwerkswand entlang einer geknickten Linie
+tensione verticale media nei maschi accanto alla fascia	mittlere vertikale Spannung in den Pfeilern neben dem Riegel
+tipologia plinto	Fundamenttyp
+tratto di parete in muratura di {count} gusci tra le quote {low} e {high} m, altezza libera {height} m	Abschnitt der Mauerwerkswand aus {count} Schalen zwischen den Höhen {low} und {high} m, freie Höhe {height} m
+trazione di progetto dei carichi sopra l'architrave	Bemessungszugkraft der Lasten über dem Sturz
+un livello taglia un guscio con carichi o vincoli tra il piede e la testa	eine Ebene schneidet eine Schale mit Lasten oder Auflagern zwischen Fuß und Kopf
+vincolo piastra	Plattenlagerung
+{count} bulloni	{count} Bolzen
+{element} e {other}: lavorano insieme nel modello, la norma considera le sole diagonali tese	{element} und {other}: im Modell wirken beide, die Norm berücksichtigt nur die Zugdiagonalen
+{element}: dati non validi per la verifica	{element}: ungültige Daten für den Nachweis
+{element}: diagonale di un controvento a K, che incontra le altre su una colonna tra i suoi estremi: {clause} non lo ammette in una struttura dissipativa	{element}: Diagonale eines K-Verbands, die die anderen an einer Stütze zwischen deren Enden trifft: {clause} lässt ihn in einem dissipativen Tragwerk nicht zu
+{element}: diametri, ancoraggi, sovrapposizioni e barre intermedie dell'armatura della muratura non verificati, non sono nei dati	{element}: Durchmesser, Verankerungen, Stöße und Zwischenstäbe der Mauerwerksbewehrung nicht nachgewiesen, sie sind nicht in den Daten
+{element}: fasciatura sopra una camicia in cemento armato non considerata	{element}: Umwicklung über einer Stahlbetonummantelung nicht berücksichtigt
+{element}: fasciatura «{name}» non considerata: {reason}	{element}: Umwicklung „{name}“ nicht berücksichtigt: {reason}
+{element}: fessure calcolate con il rapporto dei moduli dato, {given}, maggiore di {code} della norma: risultano più strette	{element}: Risse mit dem angegebenen Verhältnis der Elastizitätsmoduln {given} berechnet, größer als {code} der Norm: sie ergeben sich schmaler
+{element}: flessione e taglio nel piano sono nelle leggi delle sue cerniere	{element}: Biegung und Schub in der Ebene stecken in den Gesetzen seiner Gelenke
+{element}: guscio secondario, i carichi verticali nella configurazione spostata non sono verificati	{element}: sekundäre Schale, die Vertikallasten in der verschobenen Lage sind nicht nachgewiesen
+{element}: i carichi verticali superano la capacità della cerniera	{element}: die Vertikallasten überschreiten die Tragfähigkeit des Gelenks
+{element}: i coefficienti degli interventi vanno confermati con prove sulla parete	{element}: die Beiwerte der Maßnahmen sind durch Versuche an der Wand zu bestätigen
+{element}: i dati non dicono la tipologia della struttura, q0 è confrontato con il massimo di tutte	{element}: die Daten nennen den Tragwerkstyp nicht, q0 wird mit dem Höchstwert aller Typen verglichen
+{element}: il fattore q in direzione {axis} è di un materiale che il modello non ha	{element}: der Verhaltensbeiwert q in Richtung {axis} gehört zu einem Baustoff, den das Modell nicht hat
+{element}: l'altra diagonale della croce non è nel modello, e il piano non si confronta nei due versi	{element}: die andere Diagonale des Kreuzes ist nicht im Modell, und das Geschoss wird in den beiden Richtungssinnen nicht verglichen
+{element}: l'armatura della muratura non conta in queste verifiche, conta per i maschi nuovi sotto sisma con la resistenza caratteristica delle barre	{element}: Die Bewehrung des Mauerwerks zählt in diesen Nachweisen nicht, sie zählt für neue Pfeiler unter Erdbeben mit der charakteristischen Festigkeit der Stäbe
+{element}: la camicia in cemento armato non è riprogettata	{element}: die Stahlbetonummantelung wird nicht neu bemessen
+{element}: la camicia in cemento armato è verificata solo sui pilastri	{element}: eine Stahlbetonummantelung wird nur an Stützen nachgewiesen
+{element}: la duttilità dell'acciaio si verifica per travi, colonne e controventi	{element}: die Duktilität des Stahls wird für Träger, Stützen und Verbände nachgewiesen
+{element}: le colonne non hanno momento resistente al nodo	{element}: Die Stützen haben am Knoten kein Widerstandsmoment
+{element}: le verifiche dei gusci valgono solo per il cemento armato	{element}: Die Schalennachweise gelten nur für Stahlbeton
+{element}: manca la posizione delle barre nello spessore, fuori piano conta la sola muratura	{element}: Die Lage der Stäbe in der Wanddicke fehlt, aus der Ebene zählt das Mauerwerk allein
+{element}: mancano le legature tra le due reti	{element}: Verbindungsbügel zwischen den beiden Netzen fehlen
+{element}: muratura esistente, le resistenze date sono prese come valori medi e divise per il fattore di confidenza {factor}	{element}: bestehendes Mauerwerk, die angegebenen Festigkeiten gelten als Mittelwerte und werden durch den Konfidenzbeiwert {factor} geteilt
+{element}: muratura «{name}», resistenza a compressione per {compression} e a taglio per {shear}; l'analisi tiene i moduli elastici dati, che il codice moltiplica per {moduli}	{element}: Mauerwerk «{name}», Druckfestigkeit mal {compression} und Schubfestigkeit mal {shear}; die Berechnung behält die angegebenen Elastizitätsmoduln, die die Norm mit {moduli} multipliziert
+{element}: nessun'altra diagonale con cui formare una V	{element}: keine zweite Diagonale, die ein V bildet
+{element}: nessuna trave in acciaio al vertice della V	{element}: kein Stahlträger an der Spitze des V
+{element}: nessuna trazione sismica nella diagonale	{element}: keine Zugkraft aus Erdbeben in der Diagonale
+{element}: q = {q} in direzione {axis} di una costruzione esistente supera {greatest}: va giustificato con la duttilità disponibile	{element}: q = {q} in Richtung {axis} eines bestehenden Bauwerks liegt über {greatest}: mit der verfügbaren Duktilität zu begründen
+{element}: q è dato già composto, senza q0 e αu/α1: non è confrontato con quelli della norma	{element}: q ist bereits zusammengesetzt angegeben, ohne q0 und αu/α1: nicht mit denen der Norm abgeglichen
+{element}: resistenza dei blocchi non data, il limite del taglio è preso sulla resistenza della muratura	{element}: Festigkeit der Steine nicht angegeben, die Schubgrenze folgt der Festigkeit des Mauerwerks
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto senza la tipologia della muratura	{element}: Verstärkung «{name}» zugewiesen, ohne den Mauerwerkstyp berücksichtigt sie kein Nachweis
+{element}: secondario, la duttilità per seguire gli spostamenti non è verificata	{element}: sekundär, die Duktilität zum Mitgehen der Verschiebungen ist nicht nachgewiesen
+{element}: taglio fuori piano di una fascia senza compressione, la sua resistenza non è definita	{element}: Querkraft aus der Ebene eines Riegels ohne Druck, ihr Widerstand ist nicht definiert
+{element}: trave al vertice della V senza un appoggio per lato	{element}: Träger an der Spitze des V ohne ein Auflager je Seite
+{element}: verifica non prevista per un pilastro con camicia in cemento armato	{element}: Nachweis für eine Stütze mit Stahlbetonummantelung nicht vorgesehen
+{element}: zona {n}: barre aggiuntive non contate: {reason}	{element}: Zone {n}: Zulagestäbe nicht angerechnet: {reason}
+{element}: {clause} chiede il confronto tra colonne e travi a ogni nodo, anche in sommità dell'ultima colonna	{element}: {clause} verlangt den Vergleich von Stützen und Trägern an jedem Knoten, auch am Kopf der letzten Stütze
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica non regge	{element}: {clause} ergäbe {capacity} kN, der gedruckte Text {printed} kN: mit dieser Lesart ist der Nachweis nicht erfüllt
+{element}: {clause} darebbe {capacity} kN, il testo stampato {printed} kN: con questa lettura la verifica regge	{element}: {clause} ergäbe {capacity} kN, der gedruckte Text {printed} kN: mit dieser Lesart ist der Nachweis erfüllt
+{element}: {data} non definito	{element}: {data} nicht definiert
+{element}: {other} arriva sull'anima della colonna e il nodo non ha un pannello d'anima da verificare	{element}: {other} trifft auf den Steg der Stütze, und der Knoten hat kein nachzuweisendes Stegfeld
+{element}: è di un altro materiale e il suo momento resistente al nodo non è calcolato	{element}: aus einem anderen Material, sein Widerstandsmoment am Knoten wird nicht berechnet
+{element}: è inclinata tra due piani e non è di tipo controvento: le verifiche dei controventi non la vedono	{element}: geneigt zwischen zwei Geschossen und nicht vom Typ Verband: die Nachweise der Verbände erfassen ihn nicht
+{face}, direzione {direction} dell'armatura	{face}, Bewehrungsrichtung {direction}
+{file} non contiene una norma utilizzabile: {why}	{file} enthält keine verwendbare Norm: {why}
+{name} [masse: {cases}]	{name} [Massen: {cases}]
+{name} — copia	{name} — Kopie
+Analisi sismica	Erdbebenberechnung
+Analisi modale: manca il {missing}% della massa in direzione {axis}, tra i modi non calcolati possono essercene di dovuti	Modalanalyse: {missing}% der Masse in Richtung {axis} fehlen, unter den nicht berechneten Eigenformen können erforderliche sein
+Analisi modale: massa partecipante {total}% in direzione {axis}, meno di quanto richiede la norma	Modalanalyse: mitwirkende Masse {total}% in Richtung {axis}, weniger als die Norm verlangt
+Analisi statica lineare non ammessa in direzione {axis}: T1 = {period} s o edificio irregolare in altezza	Lineare statische Analyse in Richtung {axis} nicht zulässig: T1 = {period} s oder Gebäude im Aufriss unregelmäßig
+Periodo proprio {period} s in direzione {axis}, oltre i {last} s dello spettro: l'azione sismica non è definita	Eigenperiode {period} s in Richtung {axis}, über den {last} s des Spektrums: die Erdbebeneinwirkung ist nicht definiert
+La norma non dà i limiti di spostamento di interpiano: non verificati	Die Norm gibt keine Grenzwerte der Stockwerksverschiebung: nicht nachgewiesen
+La norma non dice se allo stato limite {state} si verifica la resistenza: non verificata	Die Norm sagt nicht, ob im Grenzzustand {state} die Tragfähigkeit nachgewiesen wird: nicht nachgewiesen
+La norma non dice quando è dovuta la componente verticale del sisma: non considerata	Die Norm sagt nicht, wann die Vertikalkomponente des Erdbebens anzusetzen ist: nicht berücksichtigt
+Secondo ordine in direzione {axis}, piano a quota {lower} m: θ = {theta}, serve un'analisi non lineare	Theorie II. Ordnung in Richtung {axis}, Geschoss auf {lower} m: θ = {theta}, nichtlineare Analyse erforderlich
+Piano a quota {lower} m: spostamento di interpiano o θ non calcolabili	Geschoss auf {lower} m: Stockwerksverschiebung oder θ nicht berechenbar
+Nessun piano riconosciuto: spostamenti di interpiano e θ non verificati	Kein Geschoss erkannt: Stockwerksverschiebungen und θ nicht nachgewiesen
+Manca lo spettro dello stato limite per gli spostamenti di interpiano	Das Spektrum des Grenzzustands für die Stockwerksverschiebungen fehlt
+Manca lo spettro {state}: resistenza sismica non verificata	Das Spektrum {state} fehlt: Erdbebenwiderstand nicht nachgewiesen
+Condizione di carico {case}: ha carichi e manca tra le azioni dell'analisi sismica, non considerata	Lastfall {case}: enthält Lasten und fehlt unter den Einwirkungen der Erdbebenberechnung, nicht berücksichtigt
+Isolatori: non considerati nelle verifiche	Isolatoren: in den Nachweisen nicht berücksichtigt
+Pushover: risultati non riportati nelle verifiche	Pushover: Ergebnisse nicht in die Nachweise übernommen
+Analisi nel tempo: risultati non riportati nelle verifiche	Zeitverlaufsanalyse: Ergebnisse nicht in die Nachweise übernommen
+Analisi nel tempo	Zeitverlaufsanalyse
+smorzamento	Dämpfung
+{name}: la norma del progetto non dà ancoraggi e uncini, ferri non generati	{name}: Die Norm des Projekts gibt keine Verankerungen und Haken an, Stäbe nicht erzeugt
+Ω massimo, {element} [-]	Ω max, {element} [-]
+Ω massimo/minimo [-]	Ω max/min [-]
+Ω minimo [-]	Ω min [-]
+Ω minimo {least} in direzione {way} e {own} in direzione {other}: tutta la struttura cresce con {least}, e le colonne che servono la direzione {other} crescono meno di quanto chiedono i suoi elementi dissipativi	Kleinstes Ω {least} in Richtung {way} und {own} in Richtung {other}: das ganze Tragwerk wächst mit {least}, und die Stützen der Richtung {other} wachsen weniger, als ihre dissipativen Bauteile verlangen
+Ω minimo, {element} [-]	Ω min, {element} [-]
+θ [-]	θ [-]
+θ massimo [-]	Größtes θ [-]
+χ minimo [-]	Kleinstes χ [-]
+χLT [-]	χLT [-]
+SLC	SLC
+Manca lo spettro SLC: duttilità non verificata	Das Spektrum SLC fehlt: Duktilität nicht nachgewiesen
+Pushover in direzione {axis}: curva di capacità non determinabile	Pushover in Richtung {axis}: Kapazitätskurve nicht bestimmbar
+Pushover in direzione {axis}: nessun collasso entro un decimo dell'altezza	Pushover in Richtung {axis}: kein Versagen bis zu einem Zehntel der Höhe
+Pushover in direzione {axis}: servono le forze di piano dell'analisi dinamica, non determinabili	Pushover in Richtung {axis}: die Geschosskräfte der dynamischen Berechnung sind nötig, aber nicht bestimmbar
+Pushover in direzione {axis}, piano a quota {lower} m: θ = {theta}, effetti del secondo ordine non inclusi	Pushover in Richtung {axis}, Geschoss auf {lower} m: θ = {theta}, Effekte zweiter Ordnung nicht enthalten
+Pushover: componente verticale non considerata	Pushover: Vertikalkomponente nicht berücksichtigt
+Pushover: struttura deformabile torsionalmente, manca la distribuzione adattiva	Pushover: torsionsweiches Tragwerk, die adaptive Verteilung fehlt
+La norma non dà le regole dell'analisi statica non lineare: non eseguita	Die Norm gibt keine Regeln für die nichtlineare statische Berechnung: nicht durchgeführt
+Pushover: la norma non dice quando serve la distribuzione adattiva, non verificato	Pushover: die Norm sagt nicht, wann die adaptive Verteilung nötig ist, nicht nachgewiesen
+Pushover: spostamento richiesto/ultimo	Pushover: erforderliche/Grenzverschiebung
+Cerniera plastica: rotazione/rotazione ultima	Fließgelenk: Rotation/Grenzrotation
+Spostamento richiesto [m]	Erforderliche Verschiebung [m]
+Spostamento ultimo [m]	Grenzverschiebung [m]
+Periodo T* [s]	Periode T* [s]
+Rotazione [rad]	Rotation [rad]
+Rotazione ultima [rad]	Grenzrotation [rad]
+q* [-]	q* [-]
+Norma	Norm
+Pushover in direzione {axis}: un'estremità della pianta non segue il moto dell'edificio, curva non determinabile	Pushover in Richtung {axis}: ein Rand des Grundrisses folgt der Bewegung des Gebäudes nicht, Kurve nicht bestimmbar
+Pushover: livello a quota {level} m considerato torrino, non usato come punto di controllo	Pushover: Ebene auf {level} m als Dachaufbau betrachtet, nicht als Kontrollpunkt verwendet
+Punto di controllo x [m]	Kontrollpunkt x [m]
+Punto di controllo y [m]	Kontrollpunkt y [m]
+il testo non dà una legge completa per questo elemento	der Text gibt kein vollständiges Gesetz für dieses Element
+asse di flessione fuori dagli assi globali	Biegeachse außerhalb der globalen Achsen
+luce di taglio non determinabile	Schubspannweite nicht bestimmbar
+la norma non dà le deformazioni limite del calcestruzzo	die Norm gibt keine Grenzdehnungen des Betons
+la norma non dà le rotazioni delle cerniere	die Norm gibt keine Rotationen der Gelenke
+la sezione non ha riserva plastica dopo lo snervamento	der Querschnitt hat nach dem Fließen keine plastische Reserve
+Cerniere dell'asta {member} non ricavabili dalla sezione: {reason}	Gelenke des Stabs {member} nicht aus dem Querschnitt ableitbar: {reason}
+Cerniere dell'asta {member}: legge del verso più debole usata in entrambi i versi	Gelenke des Stabs {member}: Gesetz der schwächeren Richtung in beiden Richtungen verwendet
+Rotazione rispetto alla corda: domanda/capacità	Sehnenverdrehung: Beanspruchung/Kapazität
+Cerniere dell'asta {member}: con N = {force} kN nel pushover My o θu variano del {change}%, legge ricavata per i carichi verticali	Gelenke des Stabs {member}: mit N = {force} kN im Pushover ändern sich My oder θu um {change}%, das Gesetz gilt für die Vertikallasten
+Cerniere dell'asta {member}: con N = {force} kN nel pushover la sezione non dà una legge, usata quella dei carichi verticali	Gelenke des Stabs {member}: mit N = {force} kN im Pushover liefert der Querschnitt kein Gesetz, verwendet wird das der Vertikallasten
+Materiali diversi con lo stesso nome, valori salvati non riportati: {names}	Verschiedene Materialien mit demselben Namen, gespeicherte Werte nicht übernommen: {names}
+tipologia rinforzo parete	Typ der Wandverstärkung
+materiale FRCM	FRCM-Material
+strati e facce del rinforzo FRCM	Lagen und Seiten der FRCM-Verstärkung
+coefficiente di amplificazione FRCM	FRCM-Erhöhungsfaktor
+livello	Ebene
+Dati salvati non riportati, elementi cambiati o non più nel progetto: {names}	Gespeicherte Daten nicht übernommen, Elemente geändert oder nicht mehr im Projekt: {names}
+Elementi allungati, dati estesi con i valori dell'estremo più vicino: {names}	Verlängerte Elemente, Daten mit den Werten des nächsten Endes fortgesetzt: {names}
+{element}: rinforzo «{name}» assegnato, nessuna verifica ne tiene conto	{element}: Verstärkung „{name}“ zugewiesen, kein Nachweis berücksichtigt sie
+Fasciatura 1	Umwicklung 1
+tipologia della fasciatura	Typ der Umwicklung
+materiale della fasciatura	Material der Umwicklung
+strati della fasciatura	Lagen der Umwicklung
+larghezza e passo delle strisce	Breite und Abstand der Streifen
+Resistenza del nucleo confinato [Pa]	Festigkeit des umschnürten Kerns [Pa]
+V della fasciatura [N]	V der Umwicklung [N]
+Vy della fasciatura [N]	Vy der Umwicklung [N]
+{element}: fasciatura «{name}» con dati mancanti o fuori dai limiti di applicazione; la verifica è quella senza	{element}: Umwicklung „{name}“ mit fehlenden Daten oder außerhalb der Anwendungsgrenzen; der Nachweis gilt ohne sie
+La norma non dice quanta massa devono avere i modi: non verificata	Die Norm sagt nicht, wie viel Masse die Eigenformen haben müssen: nicht nachgewiesen
+La norma non dice quando è ammessa l'analisi statica lineare: non verificato	Die Norm sagt nicht, wann die lineare statische Berechnung zulässig ist: nicht nachgewiesen
+La norma non dà i limiti di θ: effetti del secondo ordine non verificati	Die Norm gibt keine Grenzen für θ: Effekte zweiter Ordnung nicht nachgewiesen
+Legno: frecce istantanea, finale e netta; scelta della libreria: L/250 per la netta, che la norma non limita	Holz: sofortige, endgültige und Nettodurchbiegung; Festlegung dieser Bibliothek: L/250 für die Nettodurchbiegung, die die Norm nicht begrenzt
+Scorrimento, quota delle barre inclinate: manca l'altezza della parete	Gleiten, Anteil der Schrägstäbe: die Wandhöhe fehlt
+Inclinate sufficienti [-]	Schrägstäbe ausreichend [-]
+Inclinate richieste [-]	Schrägstäbe erforderlich [-]
+lw data, sostituita da quella del modello [m]	Angegebenes lw, durch den Wert des Modells ersetzt [m]
+bw dato, sostituito da quello del modello [m]	Angegebenes bw, durch den Wert des Modells ersetzt [m]
+Passo dei giunti della muratura non dato: tensione di distacco ridotta al {percent} %	Abstand der Mauerwerksfugen nicht angegeben: Verbundspannung auf {percent} % abgemindert
+{element}: {clause} non dà γRd per il taglio delle pareti in questa classe di duttilità: {factor} è una scelta della libreria	{element}: {clause} gibt kein γRd für den Querkraftnachweis der Wände in dieser Duktilitätsklasse an: {factor} ist eine Wahl der Bibliothek
+{element}: nessuna verifica per il suo materiale	{element}: keine Nachweise für seinen Werkstoff
+{element}: interazione fra taglio e torsione non scritta per le pareti dissipative	{element}: Interaktion von Querkraft und Torsion für dissipative Wände nicht vorhanden
+{element}: flessione fuori piano senza compressione, l'eccentricità non è definita	{element}: Biegung aus der Ebene ohne Druck, die Ausmitte ist nicht definiert
+{element}: rotazione differenziale fra plinti non calcolata	{element}: Setzungsdifferenz zwischen Fundamenten nicht berechnet
+curva di instabilità	Knicklinie
+stratigrafia	Bodenprofil
+tensione di snervamento	Streckgrenze
+dati di cedimento	Setzungsdaten
+modulo edometrico	Steifemodul
+Capacità orizzontale palo	Horizontale Pfahltragfähigkeit
+{element}: non richiesta: {check}	{element}: nicht angefordert: {check}
+{element}: palo inclinato, resistenza alla forza orizzontale non calcolata	{element}: geneigter Pfahl, Widerstand gegen die Horizontalkraft nicht berechnet
+{element}: palo diviso in più elementi, resistenza alla forza orizzontale non calcolata	{element}: Pfahl in mehrere Stäbe geteilt, Widerstand gegen die Horizontalkraft nicht berechnet
+{element}: terreno non uniforme lungo il palo, resistenza alla forza orizzontale non calcolata	{element}: Boden entlang des Pfahls nicht einheitlich, Widerstand gegen die Horizontalkraft nicht berechnet
+dati geotecnici del palo	geotechnische Daten des Pfahls
+vincolo di testa del palo	Einspannung des Pfahlkopfs
+momento plastico del palo	plastisches Moment des Pfahls
+peso efficace del terreno	effektive Wichte des Bodens
+coesione non drenata del terreno	undränierte Kohäsion des Bodens
+Palo corto [N]	Kurzer Pfahl [N]
+Palo intermedio [N]	Mittlerer Pfahl [N]
+Palo lungo [N]	Langer Pfahl [N]
+Braccio [m]	Hebelarm [m]
+Capacità [N]	Tragfähigkeit [N]
+{element}: taglio dell'analisi, la progettazione in capacità della muratura armata non è dichiarata	{element}: Querkraft aus der Berechnung, die Kapazitätsbemessung des bewehrten Mauerwerks ist nicht angegeben
+{element}: taglio fuori piano di una muratura armata fessurata, la sua resistenza non è definita	{element}: Querkraft aus der Ebene eines gerissenen bewehrten Mauerwerks, ihr Widerstand ist nicht definiert
+{element}: αu/α1 = {ratio}, oltre {limit} deve venire da un'analisi statica non lineare	{element}: αu/α1 = {ratio}, über {limit} muss der Wert aus einer nichtlinearen statischen Berechnung stammen
